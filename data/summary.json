@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-26T21:40:02.543Z",
+  "generatedAt": "2026-11-28T20:13:24.724Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-11-19",
-  "windowTo": "2026-11-26",
+  "windowFrom": "2026-11-21",
+  "windowTo": "2026-11-28",
   "paragraphs": [
-    "A Class I recall is underway for Wow Bao cheeseburger bao buns sold in eight states due to undeclared allergens [1]. The 10-ounce boxes with \"USE BY 10.01.27 LOT #26243 EST 40001\" were distributed in Alabama, Colorado, Connecticut, Georgia, Iowa, Maine, Massachusetts, and Michigan; consumers with this product should not eat it [1].",
-    "Grand Strand Sandwich Company is recalling four frozen breakfast sandwich products—Lunch Box Bacon Egg and Cheese Biscuit, Lunch Box Sausage Egg and Cheese Biscuit, Lunch Box Jumbo Sausage Biscuit, and Lunch Box Chicken Sausage Biscuit—due to potential Listeria monocytogenes contamination [5]. Prime Food Processing LLC is recalling 225 cases of Dried Herring Fish because the product was not adequately eviscerated, which violates New York State regulations and poses a risk of Clostridium botulinum spores [2].",
-    "Shanghai San Niu Food Co., Ltd. is recalling Sanniu Evergreen Biscuits and Sanniu Salt and Pepper Soda Biscuits because they may contain undeclared milk, and the soda biscuits may also contain undeclared shrimp [4]. As the holiday season continues, the USDA reminds consumers that leftovers require careful handling to stay safe [7]."
+    "Brett Anthony Foods is recalling 10-ounce boxes of WOW BAO CHEESEBURGER BAO BUNS with a use-by date of October 1, 2027, lot #26243, EST 40001 due to undeclared allergens [1]. This is a Class I recall, meaning there is a serious health risk [1]. The affected product was distributed in Alabama, Colorado, Connecticut, Georgia, Iowa, Maine, Massachusetts, and Michigan [1]. Consumers should not eat this product [1].",
+    "Abdallah Candies is voluntarily recalling a specific lot of Plain Chocolate Fudge due to an undeclared walnut allergen [2]. People with walnut allergies or sensitivities who consume this product face the risk of serious or life-threatening allergic reaction [2]. Advanced Nutritional Supplements LLC is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, nationwide due to undeclared DMAA [3]. Laboratory testing by the FDA confirmed the presence of this ingredient [3].",
+    "Prime Food Processing LLC of Brooklyn, New York is voluntarily recalling 225 cases of Dried Herring Fish because the product was not adequately eviscerated [4]. Uneviscerated fish can contain Clostridium botulinum spores and the sale of such fish is prohibited under New York State Agriculture and Markets regulations [4]. Fifteen people were hospitalized after eating catered food at a staff luncheon at a medical center in Miami-Dade, Florida [7]."
   ],
   "sources": [
     {
@@ -20,40 +20,40 @@
     {
       "n": 2,
       "kind": "agency-notice",
+      "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+      "publishedAt": "2026-11-27T18:45:00.000Z"
+    },
+    {
+      "n": 3,
+      "kind": "agency-notice",
+      "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
+      "publishedAt": "2026-11-25T05:00:00.000Z"
+    },
+    {
+      "n": 4,
+      "kind": "agency-notice",
       "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish”",
       "source": "FDA recall notice",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
       "publishedAt": "2026-11-23T23:57:00.000Z"
     },
     {
-      "n": 4,
-      "kind": "agency-notice",
-      "title": "Shanghai San Niu Food Co., LTD. Is Recalling Sanniu Evergeen Biscuits Due to Undeclared Milk and Sanniu Salt and Pepper Soda Biscuits Due to Undeclared Milk and Shrimp",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
-      "publishedAt": "2026-11-20T17:58:00.000Z"
-    },
-    {
-      "n": 5,
-      "kind": "agency-notice",
-      "title": "Grand Strand Sandwich Company Recalls Lunch Box Bacon Egg and Cheese Biscuit, Lunch Box Jumbo Sausage Biscuit, Lunch Box Sausage Egg and Cheese Biscuit, Lunch Box Chicken Sausage Biscuit Due to Listeria Monocytogenes Contamination",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/grand-strand-sandwich-company-recalls-lunch-box-bacon-egg-and-cheese-biscuit-lunch-box-jumbo-sausage",
-      "publishedAt": "2026-11-19T05:00:00.000Z"
-    },
-    {
       "n": 7,
       "kind": "news",
-      "title": "Leftovers can be dangerous; prolong the feast safely",
+      "title": "More than a dozen hospitalized after medical center luncheon",
       "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/11/leftovers-can-be-dangerous-prolong-the-feast-safely/",
-      "publishedAt": "2026-11-26T05:04:00.000Z"
+      "url": "https://www.foodsafetynews.com/2026/11/more-than-a-dozen-hospitalized-after-medical-center-luncheon/",
+      "publishedAt": "2026-11-28T05:31:56.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 2583,
-    "outputTokens": 341
+    "inputTokens": 5053,
+    "outputTokens": 718
   }
 }
