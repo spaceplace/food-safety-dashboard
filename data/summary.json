@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T20:13:24.724Z",
+  "generatedAt": "2026-11-29T20:38:52.444Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-11-21",
-  "windowTo": "2026-11-28",
+  "windowFrom": "2026-11-22",
+  "windowTo": "2026-11-29",
   "paragraphs": [
-    "Brett Anthony Foods is recalling 10-ounce boxes of WOW BAO CHEESEBURGER BAO BUNS with a use-by date of October 1, 2027, lot #26243, EST 40001 due to undeclared allergens [1]. This is a Class I recall, meaning there is a serious health risk [1]. The affected product was distributed in Alabama, Colorado, Connecticut, Georgia, Iowa, Maine, Massachusetts, and Michigan [1]. Consumers should not eat this product [1].",
-    "Abdallah Candies is voluntarily recalling a specific lot of Plain Chocolate Fudge due to an undeclared walnut allergen [2]. People with walnut allergies or sensitivities who consume this product face the risk of serious or life-threatening allergic reaction [2]. Advanced Nutritional Supplements LLC is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, nationwide due to undeclared DMAA [3]. Laboratory testing by the FDA confirmed the presence of this ingredient [3].",
-    "Prime Food Processing LLC of Brooklyn, New York is voluntarily recalling 225 cases of Dried Herring Fish because the product was not adequately eviscerated [4]. Uneviscerated fish can contain Clostridium botulinum spores and the sale of such fish is prohibited under New York State Agriculture and Markets regulations [4]. Fifteen people were hospitalized after eating catered food at a staff luncheon at a medical center in Miami-Dade, Florida [7]."
+    "Brett Anthony Foods has recalled frozen cheeseburger buns sold in eight states due to undeclared allergens, making this a Class I recall [1]. The affected product is 10-ounce boxes of \"WOW BAO CHEESEBURGER BAO BUNS PACKED WITH ALL-NATURAL BEEF\" with a use-by date of 10.01.27 and lot number 26243 EST 40001, sold in Alabama, Colorado, Connecticut, Georgia, Iowa, Maine, Massachusetts, and Michigan [1]. Abdallah Candies is voluntarily recalling Chocolate Fudge due to undeclared walnut allergen, which can cause serious or life-threatening allergic reactions in sensitive individuals [2]. Advanced Nutritional Supplements LLC is recalling all lots of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout supplement, nationwide because it contains undeclared DMAA [3].",
+    "Prime Food Processing LLC is recalling 225 cases of \"Dried Herring Fish\" from Brooklyn because the product was not adequately eviscerated [4]. Under New York regulations, uneviscerated fish is prohibited because it poses a risk of Clostridium botulinum contamination [4].",
+    "Fifteen people were hospitalized after eating catered food at a medical center staff luncheon in Florida [7]."
   ],
   "sources": [
     {
@@ -50,10 +50,10 @@
       "publishedAt": "2026-11-28T05:31:56.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 5053,
-    "outputTokens": 718
+    "inputTokens": 4808,
+    "outputTokens": 635
   }
 }
