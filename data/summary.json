@@ -1,24 +1,88 @@
 {
-  "generatedAt": "2026-11-29T20:38:52.444Z",
+  "generatedAt": "2026-12-01T02:23:10.483Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-11-22",
-  "windowTo": "2026-11-29",
+  "windowFrom": "2026-11-24",
+  "windowTo": "2026-12-01",
   "paragraphs": [
-    "Brett Anthony Foods has recalled frozen cheeseburger buns sold in eight states due to undeclared allergens, making this a Class I recall [1]. The affected product is 10-ounce boxes of \"WOW BAO CHEESEBURGER BAO BUNS PACKED WITH ALL-NATURAL BEEF\" with a use-by date of 10.01.27 and lot number 26243 EST 40001, sold in Alabama, Colorado, Connecticut, Georgia, Iowa, Maine, Massachusetts, and Michigan [1]. Abdallah Candies is voluntarily recalling Chocolate Fudge due to undeclared walnut allergen, which can cause serious or life-threatening allergic reactions in sensitive individuals [2]. Advanced Nutritional Supplements LLC is recalling all lots of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout supplement, nationwide because it contains undeclared DMAA [3].",
-    "Prime Food Processing LLC is recalling 225 cases of \"Dried Herring Fish\" from Brooklyn because the product was not adequately eviscerated [4]. Under New York regulations, uneviscerated fish is prohibited because it poses a risk of Clostridium botulinum contamination [4].",
-    "Fifteen people were hospitalized after eating catered food at a medical center staff luncheon in Florida [7]."
+    "Great Value Organic Blueberries (10 oz, UPC 78742-11213) distributed nationwide by Walmart are recalled due to potential E. coli O145:H28 contamination and should not be consumed [1]. Broccoli Seeds Green Sprouting Calabrese (Item GS070, UPC 023077-007017) sold in Texas have potential Salmonella contamination [5]. Rocky Mountain Nutrition's Pineapple Caffeine (Item 2606161) sold nationwide via Amazon contains undeclared milk allergen [4]. Ever Fresh Fruit Co. Salted Caramel Popcorn Base (Item FCPB1861, 5-gallon pails) distributed in Oregon has undeclared sesame [3]. Eros Apothecary's Candy Power for Man (60-piece boxes) sold on eBay contains undeclared tadalafil [2].",
+    "Additional Class II recalls include Smith Teamaker Wellness Tea Assortment nationwide and in Canada, which contains Ashwagandha, an unsafe food additive [6]. Vitamin Cottage Organic Mung Beans (2lb bags, UPC 000080112600) distributed across 22 states may contain glass fragments approximately 5 mm in diameter [7]. Duritos Ruedas snacks (8 oz, UPC 032327008902) distributed nationwide contain undeclared FD&C Yellow 6 [8].",
+    "Voluntary recalls this week include KIND Oats & Honey with Toasted Coconut Granola, which may contain undeclared peanuts [10]. Abdallah Candies Plain Chocolate Fudge may contain undeclared walnuts [11]. Advanced Nutritional Supplements LLC is recalling United Nutra PRE-FORMANCE BLACK nationwide due to undeclared DMAA [12]."
   ],
   "sources": [
     {
       "n": 1,
       "kind": "recall",
-      "title": "Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Misbranding And Undeclared Allergens",
-      "source": "USDA FSIS recall notice",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/brett-anthony-foods-recalls-frozen-fully-cooked-cheeseburger-products-due",
-      "publishedAt": "2026-11-22"
+      "title": "Frutas y Hortalizas del Sur S.A. recalls Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Rese…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Frutas%20y%20Hortalizas%20del%20Sur%20S.A.",
+      "publishedAt": "2026-11-25"
     },
     {
       "n": 2,
+      "kind": "recall",
+      "title": "Eros Apothecary recalls Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retai…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Eros%20Apothecary",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 3,
+      "kind": "recall",
+      "title": "Ever Fresh Fruit Company LLC recalls Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated,…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Ever%20Fresh%20Fruit%20Company%20LLC",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 4,
+      "kind": "recall",
+      "title": "Rocky Mountain Nutrition, LLC recalls Pineapple Caffeine / 2606161",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Rocky%20Mountain%20Nutrition%2C%20LLC",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 5,
+      "kind": "recall",
+      "title": "BWI Companies, Inc recalls Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=BWI%20Companies%2C%20Inc",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 6,
+      "kind": "recall",
+      "title": "Smith Teamaker, LLC recalls Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Smith%20Teamaker%2C%20LLC",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 7,
+      "kind": "recall",
+      "title": "Vitamin Cottage Natural Foods Market, Inc recalls ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Vitamin%20Cottage%20Natural%20Foods%20Market%2C%20Inc",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 8,
+      "kind": "recall",
+      "title": "La Fiesta Food Products, LLC recalls Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=La%20Fiesta%20Food%20Products%2C%20LLC",
+      "publishedAt": "2026-11-25"
+    },
+    {
+      "n": 10,
+      "kind": "agency-notice",
+      "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "publishedAt": "2026-11-30T12:20:00.000Z"
+    },
+    {
+      "n": 11,
       "kind": "agency-notice",
       "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
       "source": "FDA recall notice",
@@ -26,34 +90,18 @@
       "publishedAt": "2026-11-27T18:45:00.000Z"
     },
     {
-      "n": 3,
+      "n": 12,
       "kind": "agency-notice",
       "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
       "source": "FDA recall notice",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
       "publishedAt": "2026-11-25T05:00:00.000Z"
-    },
-    {
-      "n": 4,
-      "kind": "agency-notice",
-      "title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated “Dried Herring Fish”",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
-      "publishedAt": "2026-11-23T23:57:00.000Z"
-    },
-    {
-      "n": 7,
-      "kind": "news",
-      "title": "More than a dozen hospitalized after medical center luncheon",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/11/more-than-a-dozen-hospitalized-after-medical-center-luncheon/",
-      "publishedAt": "2026-11-28T05:31:56.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 4808,
-    "outputTokens": 635
+    "inputTokens": 7359,
+    "outputTokens": 861
   }
 }

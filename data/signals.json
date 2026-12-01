@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T08:34:14.541Z",
+  "generatedAt": "2026-12-01T02:22:19.203Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-11-30T08:34:14.593Z",
+      "fetchedAt": "2026-12-01T02:22:19.299Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,16 +15,16 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-11-30T08:34:38.925Z",
+      "fetchedAt": "2026-12-01T02:23:00.000Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-11-18",
-      "itemCount": 2727
+      "upstreamUpdated": "2026-11-25",
+      "itemCount": 2737
     },
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-11-30T08:34:42.402Z",
+      "fetchedAt": "2026-12-01T02:23:08.490Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-11-25",
@@ -32,6 +32,711 @@
     }
   },
   "items": [
+    {
+      "id": "fda:100037",
+      "slug": "fda-100037",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100037",
+      "title": "Frutas y Hortalizas del Sur S.A. recalls Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Rese…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Frutas%20y%20Hortalizas%20del%20Sur%20S.A.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100037",
+      "firm": "Frutas y Hortalizas del Sur S.A.",
+      "product": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+      "productCategory": "produce",
+      "foodKeys": [
+        "berries"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "E. coli (STEC)",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Nationwide"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Letter"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-01",
+        "reported": "2026-11-25",
+        "updated": "2026-11-19",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential E. coli O145:H28 Contamination",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100106",
+      "slug": "fda-100106",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100106",
+      "title": "Smith Teamaker, LLC recalls Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Smith%20Teamaker%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100106",
+      "firm": "Smith Teamaker, LLC",
+      "product": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are Lullaby Blend No. 40 Lullaby; 10 sachets are No. 54 Golden Lights; 10 sachets are No…",
+      "productCategory": "produce",
+      "foodKeys": [],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": "Class II",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": true,
+        "description": "Nationwide and in Canada."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-07",
+        "reported": "2026-11-25",
+        "updated": "2026-11-17",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Tea products containing Ashwagandha (an unsafe food additive).",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100147",
+      "slug": "fda-100147",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100147",
+      "title": "BWI Companies, Inc recalls Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=BWI%20Companies%2C%20Inc",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100147",
+      "firm": "BWI Companies, Inc",
+      "product": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.0 LB. UPC 023077-007017. Sold as 24 (1-lb bags) per case.",
+      "productCategory": "nuts-and-seeds",
+      "foodKeys": [
+        "seeds"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Salmonella",
+          "group": "organism"
+        },
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "TX"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "TX only."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Telephone"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-13",
+        "reported": "2026-11-25",
+        "updated": "2026-11-16",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential Salmonella contamination.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100167",
+      "slug": "fda-100167",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100167",
+      "title": "Vitamin Cottage Natural Foods Market, Inc recalls ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Vitamin%20Cottage%20Natural%20Foods%20Market%2C%20Inc",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100167",
+      "firm": "Vitamin Cottage Natural Foods Market, Inc",
+      "product": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228",
+      "productCategory": "produce",
+      "foodKeys": [],
+      "hazardType": "physical",
+      "agents": [
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        },
+        {
+          "name": "Glass",
+          "group": "physical"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AR",
+          "AZ",
+          "CO",
+          "IA",
+          "ID",
+          "KS",
+          "LA",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "ND",
+          "NE",
+          "NM",
+          "NV",
+          "OK",
+          "OR",
+          "SD",
+          "TX",
+          "UT",
+          "WA",
+          "WI",
+          "WY"
+        ],
+        "stateCount": 23,
+        "international": false,
+        "description": "Recalled product was distributed in the following states: AR, AZ, CO, IA, ID, KS, LA, MN, MO, MS, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WI, and WY."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-19",
+        "reported": "2026-11-25",
+        "updated": "2026-11-13",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product may contain glass fragments approximately 5 mm in diameter.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100180",
+      "slug": "fda-100180",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100180",
+      "title": "Ever Fresh Fruit Company LLC recalls Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated,…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Ever%20Fresh%20Fruit%20Company%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100180",
+      "firm": "Ever Fresh Fruit Company LLC",
+      "product": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC. Ingredients: Water, Sugar, Brown Sugar, Natural and…",
+      "productCategory": "dairy",
+      "foodKeys": [
+        "dairy",
+        "beverages"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Sesame",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "OR"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "Distributed in OR."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "closed",
+        "agency": "Terminated"
+      },
+      "dates": {
+        "event": "2025-01-30",
+        "reported": "2026-11-25",
+        "updated": "2026-11-16",
+        "closed": "2026-11-19"
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "undeclared sesame.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100266",
+      "slug": "fda-100266",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100266",
+      "title": "Rocky Mountain Nutrition, LLC recalls Pineapple Caffeine / 2606161",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Rocky%20Mountain%20Nutrition%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100266",
+      "firm": "Rocky Mountain Nutrition, LLC",
+      "product": "Pineapple Caffeine / 2606161",
+      "productCategory": "produce",
+      "foodKeys": [],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Nationwide via Amazon"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-30",
+        "reported": "2026-11-25",
+        "updated": "2026-11-18",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared milk allergen",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100313",
+      "slug": "fda-100313",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100313",
+      "title": "Eros Apothecary recalls Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retai…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Eros%20Apothecary",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100313",
+      "firm": "Eros Apothecary",
+      "product": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. U…",
+      "productCategory": "snacks-and-confectionery",
+      "foodKeys": [
+        "chocolate"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Unspecified allergen",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "unspecified",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Distributed via eBay within the United States."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-03",
+        "reported": "2026-11-25",
+        "updated": "2026-11-19",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared tadalafil",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100334",
+      "slug": "fda-100334",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100334",
+      "title": "La Fiesta Food Products, LLC recalls Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=La%20Fiesta%20Food%20Products%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100334",
+      "firm": "La Fiesta Food Products, LLC",
+      "product": "Duritos Ruedas (Wheels); NET WT 8 oz (226.8g); UPC: 032327008902",
+      "productCategory": "other",
+      "foodKeys": [],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Unspecified allergen",
+          "group": "allergen"
+        },
+        {
+          "name": "Unapproved additive or color",
+          "group": "chemical"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Product was distributed nationwide to 56 unique customers."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-09",
+        "reported": "2026-11-25",
+        "updated": "2026-11-18",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared FD&C Yellow 6",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100345",
+      "slug": "fda-100345",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100345",
+      "title": "Shanghai Sanniu Food Co., Ltd recalls Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Shanghai%20Sanniu%20Food%20Co.%2C%20Ltd",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100345",
+      "firm": "Shanghai Sanniu Food Co., Ltd",
+      "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+      "productCategory": "produce",
+      "foodKeys": [
+        "peppers"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        },
+        {
+          "name": "Shellfish",
+          "group": "allergen"
+        }
+      ],
+      "classification": null,
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CA",
+          "IL",
+          "MA",
+          "NY"
+        ],
+        "stateCount": 4,
+        "international": false,
+        "description": "Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-07",
+        "reported": "2026-11-25",
+        "updated": null,
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+      "missing": [
+        "classification",
+        "updatedDate",
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fsis:028-2026",
       "slug": "fsis-028-2026",
@@ -478,19 +1183,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-08-23",
         "reported": "2026-11-18",
         "updated": "2026-11-09",
-        "closed": null
+        "closed": "2026-11-24"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "Potential E. coli and Salmonella contamination",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -502,8 +1206,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-11-25T08:43:48.578Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -1557,6 +2261,84 @@
       "record": {
         "firstSeen": "2026-11-17T08:00:23.537Z",
         "lastChanged": "2026-11-17T08:00:23.537Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100230",
+      "slug": "fda-100230",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100230",
+      "title": "Slate Craft Goods, Inc. recalls Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Slate%20Craft%20Goods%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100230",
+      "firm": "Slate Craft Goods, Inc.",
+      "product": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+      "productCategory": "dairy",
+      "foodKeys": [
+        "baked goods"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "FL",
+          "MA",
+          "NJ"
+        ],
+        "stateCount": 3,
+        "international": false,
+        "description": "MA, NJ, FL with further downstream distribution to other states"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-21",
+        "reported": "2026-11-11",
+        "updated": "2026-11-25",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Inaccurate Nutrition Facts label declaration on the outer shrink wrap of the case.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-01T02:22:19.203Z",
+        "lastChanged": "2026-12-01T02:22:19.203Z",
         "revisions": 0,
         "backfilled": false
       }
@@ -2831,14 +3613,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-09-30",
         "reported": "2026-10-28",
         "updated": "2026-10-22",
-        "closed": null
+        "closed": "2026-11-25"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -2855,8 +3637,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-11-03T01:02:05.289Z",
-        "lastChanged": "2026-11-03T01:02:05.289Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -9866,14 +10648,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Other"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-07-17",
         "reported": "2026-09-02",
         "updated": "2026-08-26",
-        "closed": null
+        "closed": "2026-11-24"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -9890,8 +10672,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -20685,19 +21467,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-05-06",
         "reported": "2026-06-10",
         "updated": "2026-06-04",
-        "closed": null
+        "closed": "2026-11-24"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "Product contains dry milk powder ingredient recalled by the supplier due to potential Salmonella contamination",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -20710,8 +21491,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -51924,19 +52705,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2025-09-27",
         "reported": "2025-10-22",
         "updated": "2025-10-24",
-        "closed": null
+        "closed": "2026-11-24"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "Fish is un-eviscerated (may be contaminated with Clostridia botulinum), is contaminated with mold, and contains filth (insect larvae)",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -51948,8 +52728,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-01T02:22:19.203Z",
+        "revisions": 2,
         "backfilled": true
       }
     },
