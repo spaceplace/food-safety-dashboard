@@ -1,71 +1,24 @@
 {
-  "generatedAt": "2026-12-02T02:49:29.795Z",
+  "generatedAt": "2026-12-03T07:37:51.191Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-11-25",
-  "windowTo": "2026-12-02",
+  "windowFrom": "2026-11-26",
+  "windowTo": "2026-12-03",
   "paragraphs": [
-    "Great Value Organic Blueberries (10 oz, UPC 78742-11213) distributed nationwide by Walmart are recalled for potential E. coli O145:H28 contamination [1]. Broccoli Seeds Green Sprouting Calabrese (Item GS070, UPC 023077-007017) sold in Texas only are recalled for potential Salmonella [5]. Rocky Mountain Nutrition's Pineapple Caffeine (Item 2606161) sold nationwide via Amazon contains undeclared milk allergen [4]. Ever Fresh Fruit Co. Salted Caramel Popcorn Base (Item FCPB1861) distributed in Oregon contains undeclared sesame [3]. Candy Power for Man (60-piece boxes sold on eBay) contains undeclared tadalafil [2].",
-    "KIND voluntarily recalls its Oats & Honey with Toasted Coconut Granola for undeclared peanuts, which pose serious or life-threatening allergic reactions [10]. Abdallah Candies voluntarily recalls Chocolate Fudge for undeclared walnut allergen [11]. Advanced Nutritional Supplements LLC is recalling all United Nutra PRE-FORMANCE BLACK pre-workout supplement nationwide due to undeclared DMAA [12]. Smith Teamaker Wellness Tea Assortment nationwide and in Canada contains ashwagandha, an unsafe food additive [6]. Vitamin Cottage Organic Mung Beans (2 lb bags, UPC 000080112600) may contain glass fragments and were distributed across 22 states [7]."
+    "A Class I recall of chicken Vienna sausage products is underway after Century Packing Corp. discovered an ineligible ingredient imported from China [1]. The recalled product is BRUSHY CREEK Hot Chicken Vienna Sausage in 5oz pouches with expiration dates between October 2027 and July 2028, sold in Maryland, Missouri, and Texas [1]. Consumers should not eat this product [1].",
+    "The FDA is investigating a new outbreak of E. coli O145:H28 infections, with 35 confirmed patients as of December 2 [5]. The source of the outbreak has not yet been identified [5].",
+    "KIND is voluntarily recalling Oats & Honey with Toasted Coconut Granola because it may contain undeclared peanuts, posing a risk of serious or life-threatening allergic reactions to those with peanut allergies [2]. Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared walnuts, which similarly poses a serious allergic reaction risk [3]. Prime Food Processing LLC is recalling Dried Croaker Fish under two item numbers because the products were not adequately eviscerated, creating a botulism risk [9]."
   ],
   "sources": [
     {
       "n": 1,
       "kind": "recall",
-      "title": "Frutas y Hortalizas del Sur S.A. recalls Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Rese…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Frutas%20y%20Hortalizas%20del%20Sur%20S.A.",
-      "publishedAt": "2026-11-25"
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+      "source": "USDA FSIS recall notice",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "publishedAt": "2026-12-02"
     },
     {
       "n": 2,
-      "kind": "recall",
-      "title": "Eros Apothecary recalls Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retai…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Eros%20Apothecary",
-      "publishedAt": "2026-11-25"
-    },
-    {
-      "n": 3,
-      "kind": "recall",
-      "title": "Ever Fresh Fruit Company LLC recalls Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated,…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Ever%20Fresh%20Fruit%20Company%20LLC",
-      "publishedAt": "2026-11-25"
-    },
-    {
-      "n": 4,
-      "kind": "recall",
-      "title": "Rocky Mountain Nutrition, LLC recalls Pineapple Caffeine / 2606161",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Rocky%20Mountain%20Nutrition%2C%20LLC",
-      "publishedAt": "2026-11-25"
-    },
-    {
-      "n": 5,
-      "kind": "recall",
-      "title": "BWI Companies, Inc recalls Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags. Item GS070, Net 1.…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=BWI%20Companies%2C%20Inc",
-      "publishedAt": "2026-11-25"
-    },
-    {
-      "n": 6,
-      "kind": "recall",
-      "title": "Smith Teamaker, LLC recalls Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Smith%20Teamaker%2C%20LLC",
-      "publishedAt": "2026-11-25"
-    },
-    {
-      "n": 7,
-      "kind": "recall",
-      "title": "Vitamin Cottage Natural Foods Market, Inc recalls ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Vitamin%20Cottage%20Natural%20Foods%20Market%2C%20Inc",
-      "publishedAt": "2026-11-25"
-    },
-    {
-      "n": 10,
       "kind": "agency-notice",
       "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
       "source": "FDA recall notice",
@@ -73,7 +26,7 @@
       "publishedAt": "2026-11-30T12:20:00.000Z"
     },
     {
-      "n": 11,
+      "n": 3,
       "kind": "agency-notice",
       "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
       "source": "FDA recall notice",
@@ -81,18 +34,26 @@
       "publishedAt": "2026-11-27T18:45:00.000Z"
     },
     {
-      "n": 12,
-      "kind": "agency-notice",
-      "title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-      "publishedAt": "2026-11-25T05:00:00.000Z"
+      "n": 5,
+      "kind": "news",
+      "title": "New E. coli outbreak identified; investigations into other outbreaks closed",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed/",
+      "publishedAt": "2026-12-03T05:06:00.000Z"
+    },
+    {
+      "n": 9,
+      "kind": "news",
+      "title": "Dried fish recalled because of botulism risk",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/dried-fish-recalled-because-of-botulism-risk/",
+      "publishedAt": "2026-12-03T03:29:21.000Z"
     }
   ],
   "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 7293,
-    "outputTokens": 756
+    "inputTokens": 4831,
+    "outputTokens": 579
   }
 }

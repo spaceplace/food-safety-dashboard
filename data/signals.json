@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T02:48:56.858Z",
+  "generatedAt": "2026-12-03T07:37:24.657Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-02T02:48:56.909Z",
+      "fetchedAt": "2026-12-03T07:37:24.712Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-02T02:49:24.835Z",
+      "fetchedAt": "2026-12-03T07:37:47.461Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-11-25",
@@ -24,14 +24,86 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-02T02:49:27.763Z",
+      "fetchedAt": "2026-12-03T07:37:49.511Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-11-25",
-      "itemCount": 504
+      "upstreamUpdated": "2026-12-02",
+      "itemCount": 505
     }
   },
   "items": [
+    {
+      "id": "fsis:029-2026",
+      "slug": "fsis-029-2026",
+      "kind": "recall",
+      "source": "FSIS",
+      "sourceId": "029-2026",
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+      "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+      "firm": "Century Packing Corp",
+      "product": "5oz (142g) pouches of BRUSHY CREEK Hot Chicken Vienna Sausage in Chicken Broth and expiration dates of 10DEC2027, 19MAY2028, 22JUN2028, 22JUL2028, and 23JUL2028 on the product.",
+      "productCategory": "poultry",
+      "foodKeys": [
+        "chicken",
+        "pork"
+      ],
+      "hazardType": "labeling-regulatory",
+      "agents": [],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "MD",
+          "MO",
+          "TX"
+        ],
+        "stateCount": 3,
+        "international": false,
+        "description": "MD, MO, TX"
+      },
+      "rootCause": {
+        "category": "import-or-inspection-violation",
+        "basis": "agency-coded",
+        "detail": "Import Violation"
+      },
+      "detection": {
+        "category": "agency-sampling-or-inspection",
+        "basis": "inferred",
+        "detail": "The problem was discovered during routine FSIS inspection activities."
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "FSIS recall (all FSIS recalls are voluntary)"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Active Recall"
+      },
+      "dates": {
+        "event": "2026-12-02",
+        "reported": "2026-12-02",
+        "updated": "2026-12-02",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": false,
+      "reasonText": "Import Violation",
+      "missing": [],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "detection"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-03T07:37:24.657Z",
+        "lastChanged": "2026-12-03T07:37:24.657Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fda:100037",
       "slug": "fda-100037",

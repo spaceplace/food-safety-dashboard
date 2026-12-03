@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-02T02:48:56.858Z",
+  "generatedAt": "2026-12-03T07:37:24.657Z",
   "entries": [
+    {
+      "at": "2026-12-03T07:37:24.657Z",
+      "change": "added",
+      "id": "fsis:029-2026",
+      "slug": "fsis-029-2026",
+      "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
+      "source": "FSIS",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
     {
       "at": "2026-12-01T02:22:19.203Z",
       "change": "added",
