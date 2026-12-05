@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-04T07:59:43.454Z",
+  "generatedAt": "2026-12-05T20:37:17.455Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-11-27",
-  "windowTo": "2026-12-04",
+  "windowFrom": "2026-11-28",
+  "windowTo": "2026-12-05",
   "paragraphs": [
-    "A Class I recall of chicken Vienna sausage products is underway because of an ineligible ingredient imported from China [1]. Century Packing Corp is recalling 5oz pouches of BRUSHY CREEK Hot Chicken Vienna Sausage in Chicken Broth with expiration dates between October 2027 and July 2028, sold in Maryland, Missouri, and Texas [1]. Consumers should not eat these products and should dispose of them [1].",
-    "Raw Shrooms is recalling all Rest Blend Gummies because they contain Amanita muscaria, which is not authorized for use in food and may cause poisoning [2][10]. The FDA has also identified a new E. coli O145:H28 outbreak with 35 confirmed patients as of December 2, though the source has not yet been determined [14].",
-    "KIND is voluntarily recalling Oats & Honey with Toasted Coconut Granola due to possible undeclared peanuts that could cause serious or life-threatening allergic reactions [3]. Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge because of undeclared walnuts, posing a similar risk to people with walnut allergies [4]. Prime Food Processing LLC is also recalling Dried Croaker Fish sold under two item numbers because they were not adequately eviscerated, creating a botulism risk [18]."
+    "A Class I recall is underway for BRUSHY CREEK Hot Chicken Vienna Sausage in 5-ounce pouches with expiration dates between October 2027 and July 2028, sold in Maryland, Missouri, and Texas [1]. The product contains an ineligible ingredient imported from China and should not be consumed [1]. The FDA is also investigating a new E. coli O145:H28 outbreak with 35 confirmed patients as of December 2, though the source has not yet been identified [18].",
+    "A public health alert has been issued for Amylu Foods ORGANIC Chicken Sausages Sweet Italian in 12-ounce packages with a \"use or freeze by\" date of February 4, 2027, sold in North Carolina, due to misbranding and undeclared allergens [2]. KIND is voluntarily recalling Oats & Honey with Toasted Coconut Granola because it may contain undeclared peanuts [6]. Blue Chip Group is recalling Augason Farms Vegetable Medley canned products for undeclared wheat [3]. Raw Shrooms is recalling all Rest Blend Gummies because they contain Amanita muscaria, an unauthorized substance that may cause poisoning [4]. Novacab S.A.P.I. de C.V. is recalling multiple cake products distributed through Suspiros Cake locations in Arizona and California due to potential Listeria monocytogenes contamination [5][7]. Prime Food Processing is recalling Dried Croaker Fish under two item numbers because they were not adequately eviscerated, creating a botulism risk [22]."
   ],
   "sources": [
     {
@@ -19,6 +18,22 @@
     },
     {
       "n": 2,
+      "kind": "recall",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "source": "USDA FSIS recall notice",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "n": 3,
+      "kind": "agency-notice",
+      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "publishedAt": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "n": 4,
       "kind": "agency-notice",
       "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
       "source": "FDA recall notice",
@@ -26,7 +41,15 @@
       "publishedAt": "2026-12-03T21:04:00.000Z"
     },
     {
-      "n": 3,
+      "n": 5,
+      "kind": "agency-notice",
+      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "publishedAt": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "n": 6,
       "kind": "agency-notice",
       "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
       "source": "FDA recall notice",
@@ -34,23 +57,15 @@
       "publishedAt": "2026-11-30T12:20:00.000Z"
     },
     {
-      "n": 4,
-      "kind": "agency-notice",
-      "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
-      "publishedAt": "2026-11-27T18:45:00.000Z"
-    },
-    {
-      "n": 10,
+      "n": 7,
       "kind": "news",
-      "title": "Raw Shrooms recalls gummies because of Amanita muscaria",
+      "title": "Cakes recalled because of Listeria contamination",
       "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/raw-shrooms-recalls-gummies-because-of-amanita-muscaria/",
-      "publishedAt": "2026-12-04T03:38:21.000Z"
+      "url": "https://www.foodsafetynews.com/2026/12/cakes-recalled-because-of-listeria-contamination/",
+      "publishedAt": "2026-12-05T05:15:48.000Z"
     },
     {
-      "n": 14,
+      "n": 18,
       "kind": "news",
       "title": "New E. coli outbreak identified; investigations into other outbreaks closed",
       "source": "Food Safety News",
@@ -58,7 +73,7 @@
       "publishedAt": "2026-12-03T05:06:00.000Z"
     },
     {
-      "n": 18,
+      "n": 22,
       "kind": "news",
       "title": "Dried fish recalled because of botulism risk",
       "source": "Food Safety News",
@@ -66,10 +81,10 @@
       "publishedAt": "2026-12-03T03:29:21.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 2327,
-    "outputTokens": 319
+    "inputTokens": 2622,
+    "outputTokens": 376
   }
 }
