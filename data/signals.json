@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T20:55:57.618Z",
+  "generatedAt": "2026-12-05T07:56:25.745Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-04T20:55:57.709Z",
+      "fetchedAt": "2026-12-05T07:56:25.820Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-04T20:56:23.604Z",
+      "fetchedAt": "2026-12-05T07:56:44.248Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-11-25",
@@ -24,14 +24,96 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-04T20:56:28.457Z",
+      "fetchedAt": "2026-12-05T07:56:47.732Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-02",
-      "itemCount": 505
+      "upstreamUpdated": "2026-12-04",
+      "itemCount": 506
     }
   },
   "items": [
+    {
+      "id": "fsis:PHA-120222025-001",
+      "slug": "fsis-pha-120222025-001",
+      "kind": "public-health-alert",
+      "source": "FSIS",
+      "sourceId": "PHA-120222025-001",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due",
+      "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+      "firm": "Amylu Foods, LLC",
+      "product": "12-oz. plastic vacuum-sealed packages with a cardboard label containing “SAUSAGES BY amylu ORGANIC Chicken Sausages Sweet Italian” and “USE OR FREEZE BY: 02/04/2027” printed on the plastic packaging.",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "chicken",
+        "pork",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        },
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        }
+      ],
+      "classification": null,
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "NC"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "NC"
+      },
+      "rootCause": {
+        "category": "labeling-or-packaging-error",
+        "basis": "agency-coded",
+        "detail": "Misbranding"
+      },
+      "detection": {
+        "category": "consumer-complaint",
+        "basis": "inferred",
+        "detail": "The problem was discovered when the establishment received two consumer complaints reporting the presence of cheese in product labeled as sweet Italian chicken sausage."
+      },
+      "correctiveAction": {
+        "category": "public-health-alert",
+        "detail": "FSIS issued a public health alert instead of requesting a recall"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Public Health Alert (active)"
+      },
+      "dates": {
+        "event": "2026-12-04",
+        "reported": "2026-12-04",
+        "updated": "2026-12-04",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": false,
+      "reasonText": "Misbranding; Unreported Allergens",
+      "missing": [
+        "classification"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "detection"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-05T07:56:25.745Z",
+        "lastChanged": "2026-12-05T07:56:25.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fsis:029-2026",
       "slug": "fsis-029-2026",

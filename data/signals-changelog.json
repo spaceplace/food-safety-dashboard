@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T20:55:57.618Z",
+  "generatedAt": "2026-12-05T07:56:25.745Z",
   "entries": [
+    {
+      "at": "2026-12-05T07:56:25.745Z",
+      "change": "added",
+      "id": "fsis:PHA-120222025-001",
+      "slug": "fsis-pha-120222025-001",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "source": "FSIS",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
     {
       "at": "2026-12-03T07:37:24.657Z",
       "change": "added",
