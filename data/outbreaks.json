@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T02:11:40.745Z",
+  "generatedAt": "2026-12-08T18:39:37.220Z",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -13,7 +13,7 @@
     "cdc-active-counts": {
       "name": "CDC active multistate investigation counts",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-08T02:12:09.525Z",
+      "fetchedAt": "2026-12-08T18:40:06.821Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-02",
@@ -120,7 +120,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -189,7 +189,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -241,7 +241,7 @@
       "declaredOverAt": "2026-11-04",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -333,7 +333,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -497,7 +497,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -597,7 +597,7 @@
       "declaredOverAt": "2026-09-03",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -709,7 +709,7 @@
       "declaredOverAt": "2026-09-11",
       "recallIssued": null,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -745,7 +745,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -785,7 +785,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -829,7 +829,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -945,7 +945,7 @@
       "declaredOverAt": "2026-07-16",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -986,7 +986,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1046,7 +1046,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1226,7 +1226,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1346,7 +1346,7 @@
       "declaredOverAt": "2026-02-24",
       "recallIssued": false,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1442,7 +1442,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1496,7 +1496,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1574,7 +1574,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1658,7 +1658,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1728,7 +1728,7 @@
       "declaredOverAt": "2025-09-25",
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1830,7 +1830,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1866,7 +1866,7 @@
       "declaredOverAt": "2025-08-21",
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -1934,7 +1934,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -2046,7 +2046,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -2082,7 +2082,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     },
     {
@@ -2194,7 +2194,7 @@
       "declaredOverAt": "2025-05-16",
       "recallIssued": true,
       "year": 2025,
-      "fetchedAt": "2026-12-08T02:11:40.812Z",
+      "fetchedAt": "2026-12-08T18:39:37.305Z",
       "parseWarnings": []
     }
   ]
