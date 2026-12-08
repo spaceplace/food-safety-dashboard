@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T08:25:08.159Z",
+  "generatedAt": "2026-12-08T02:11:40.745Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-07T08:25:08.233Z",
+      "fetchedAt": "2026-12-08T02:11:40.812Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,16 +15,16 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-07T08:25:29.583Z",
+      "fetchedAt": "2026-12-08T02:12:10.447Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-11-25",
-      "itemCount": 2737
+      "upstreamUpdated": "2026-12-02",
+      "itemCount": 2747
     },
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-07T08:25:32.306Z",
+      "fetchedAt": "2026-12-08T02:12:13.394Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-04",
@@ -110,6 +110,657 @@
       "record": {
         "firstSeen": "2026-12-05T07:56:25.745Z",
         "lastChanged": "2026-12-05T07:56:25.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100264",
+      "slug": "fda-100264",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100264",
+      "title": "ONCE UPON A FARM PBC recalls Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars) UPC 5 bars/c…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=ONCE%20UPON%20A%20FARM%20PBC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100264",
+      "firm": "ONCE UPON A FARM PBC",
+      "product": "Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars) UPC 5 bars/carton: 810003512611 UPC 10 bars/carton: 810003512932",
+      "productCategory": "infant-and-baby",
+      "foodKeys": [
+        "spinach",
+        "berries",
+        "apples",
+        "cereal",
+        "chocolate",
+        "beverages"
+      ],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AL",
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "IA",
+          "ID",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "ME",
+          "MI",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "NC",
+          "NE",
+          "NH",
+          "NJ",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "PR",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI"
+        ],
+        "stateCount": 46,
+        "international": true,
+        "description": "Domestic: AL, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, NE, NH, NJ, NV, NY, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, and Puerto Rico. Foreign: Not applicable."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-30",
+        "reported": "2026-12-02",
+        "updated": "2026-12-01",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential choking hazard due to product formulation.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100272",
+      "slug": "fda-100272",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100272",
+      "title": "NATURAL FOOD INGREDIENTS INC recalls Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=NATURAL%20FOOD%20INGREDIENTS%20INC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100272",
+      "firm": "NATURAL FOOD INGREDIENTS INC",
+      "product": "Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 92878; NO UPC",
+      "productCategory": "other",
+      "foodKeys": [],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Salmonella",
+          "group": "organism"
+        },
+        {
+          "name": "Fish",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CA",
+          "IL",
+          "MN",
+          "NC"
+        ],
+        "stateCount": 4,
+        "international": false,
+        "description": "Product was packaged in bulk containers and distributed to 6 direct accounts located in North Carolina, California, Illinois, and Minnesota, and used for further processing."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-10",
+        "reported": "2026-12-02",
+        "updated": "2026-11-24",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Organic Date Powder positive for Salmonella",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100284",
+      "slug": "fda-100284",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100284",
+      "title": "Salazar Tortilleria, LLC recalls Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption.…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Salazar%20Tortilleria%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100284",
+      "firm": "Salazar Tortilleria, LLC",
+      "product": "Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption. Refrigerated. Packaged in a Flexible plastic bag. 24oz (12 tortillas). UPC: 7 503007 867025",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "flour",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Wheat or gluten",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "CO"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "Recalled product was distributed to retail and restaurant consignees in CO."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "closed",
+        "agency": "Completed"
+      },
+      "dates": {
+        "event": "2026-10-31",
+        "reported": "2026-12-02",
+        "updated": "2026-11-24",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "The ingredients statement declares flour but not wheat.",
+      "missing": [
+        "closedDate",
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100383",
+      "slug": "fda-100383",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100383",
+      "title": "ALDI INC. recalls Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=ALDI%20INC.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100383",
+      "firm": "ALDI INC.",
+      "product": "Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+      "productCategory": "dairy",
+      "foodKeys": [
+        "herbs",
+        "dairy"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Clostridium botulinum",
+          "group": "organism"
+        },
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AL",
+          "GA",
+          "NC",
+          "SC"
+        ],
+        "stateCount": 4,
+        "international": false,
+        "description": "The recalled products were sold at select ALDI stores in Alabama, Georgia, North Carolina and South Carolina"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Other"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-13",
+        "reported": "2026-12-02",
+        "updated": "2026-12-03",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100384",
+      "slug": "fda-100384",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100384",
+      "title": "REPUBLIC OF TEA recalls The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=REPUBLIC%20OF%20TEA",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100384",
+      "firm": "REPUBLIC OF TEA",
+      "product": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
+      "productCategory": "condiments-and-spices",
+      "foodKeys": [],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": "Class II",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": true,
+        "description": "Nationwide and Canada"
+      },
+      "rootCause": {
+        "category": "labeling-or-packaging-error",
+        "basis": "inferred",
+        "detail": "This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside."
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Letter"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-16",
+        "reported": "2026-12-02",
+        "updated": "2026-11-25",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "May contain Cranberry Spice Hibiscus herbal tea instead of the tea blend labeled on the tin. This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside. The herbal tea that could be in the tin contains hibiscus, cinnamon, ginger, carob bits, apple bits, sweet blackberry leaves, cardamom seeds, natural flavors, chicory root, pepper, cloves, cranberry bits and star anise.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography",
+        "rootCause"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100385",
+      "slug": "fda-100385",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100385",
+      "title": "Ethel's Bakery, LLC recalls Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units p…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Ethel's%20Bakery%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100385",
+      "firm": "Ethel's Bakery, LLC",
+      "product": "Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units per case, case labeled as Turtle Dandy",
+      "productCategory": "nuts-and-seeds",
+      "foodKeys": [
+        "nuts"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Tree nuts",
+          "group": "allergen"
+        },
+        {
+          "name": "Soy",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "WY"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "AR AZ CA CO CT FL GA HI IL IN KY MI MN MO NC NE NH NJ NV NY OH OK PA TX UT WI WY"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-13",
+        "reported": "2026-12-02",
+        "updated": "2026-11-25",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared soy lecithin",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:99494",
+      "slug": "fda-99494",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "99494",
+      "title": "Gear Isle recalls ilum Sex Chocolate, UPC 1002448578911",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Gear%20Isle",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:99494",
+      "firm": "Gear Isle",
+      "product": "ilum Sex Chocolate, UPC 1002448578911",
+      "productCategory": "snacks-and-confectionery",
+      "foodKeys": [
+        "chocolate"
+      ],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": "Class I",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "The products were distribution nationwide through internet sales"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Press Release"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-03-19",
+        "reported": "2026-12-02",
+        "updated": "2026-11-20",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "FDA analysis has found the product to be tainted with tadalafil.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:99809",
+      "slug": "fda-99809",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "99809",
+      "title": "Ana Salazar Modela Tu Cuerpo recalls Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tab…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Ana%20Salazar%20Modela%20Tu%20Cuerpo",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:99809",
+      "firm": "Ana Salazar Modela Tu Cuerpo",
+      "product": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM tablet at night before bedtime with 8 oz. of water; never exce…",
+      "productCategory": "beverages",
+      "foodKeys": [
+        "supplements",
+        "beverages"
+      ],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": "Class I",
+      "geography": {
+        "scope": "unspecified",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Sold in the United States through direct-to-consumer online sales, according to the reconciled customer list."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Press Release"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-08-27",
+        "reported": "2026-12-02",
+        "updated": "2026-11-23",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product label.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
         "revisions": 0,
         "backfilled": false
       }
@@ -657,6 +1308,94 @@
       }
     },
     {
+      "id": "fda:100275",
+      "slug": "fda-100275",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100275",
+      "title": "Seattle's Favorites LLC recalls SKU #20-1604, Sausage Cheddar Biscuit Sandwich, 9.7oz. Product is frozen and packaged in…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Seattle's%20Favorites%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100275",
+      "firm": "Seattle's Favorites LLC",
+      "product": "SKU #20-1604, Sausage Cheddar Biscuit Sandwich, 9.7oz. Product is frozen and packaged in a kraft paper bag (8 sandwiches per box). UPC 698840201604. Sandwich product label states: ***Keep Refrigerate…",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "tomatoes",
+        "eggs",
+        "pork",
+        "dairy",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AZ",
+          "CA",
+          "CO",
+          "ID",
+          "MD",
+          "MT",
+          "NV",
+          "OR",
+          "WA"
+        ],
+        "stateCount": 9,
+        "international": false,
+        "description": "Distributed in AZ, ID, CA, CO, MD, MT, NV, OR, and WA"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-31",
+        "reported": "2026-11-25",
+        "updated": "2026-12-01",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Possible Listeria monocytogenes contamination.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
       "id": "fda:100313",
       "slug": "fda-100313",
       "kind": "recall",
@@ -812,11 +1551,11 @@
       "kind": "recall",
       "source": "FDA",
       "sourceId": "100345",
-      "title": "Shanghai Sanniu Food Co., Ltd recalls Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926…",
+      "title": "Shanghai Sanniu Food Co., Ltd recalls Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC…",
       "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Shanghai%20Sanniu%20Food%20Co.%2C%20Ltd",
       "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100345",
       "firm": "Shanghai Sanniu Food Co., Ltd",
-      "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+      "product": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
       "productCategory": "produce",
       "foodKeys": [
         "peppers"
@@ -832,7 +1571,7 @@
           "group": "allergen"
         }
       ],
-      "classification": null,
+      "classification": "Class I",
       "geography": {
         "scope": "multi-state",
         "states": [
@@ -866,15 +1605,13 @@
       "dates": {
         "event": "2026-11-07",
         "reported": "2026-11-25",
-        "updated": null,
+        "updated": "2026-11-30",
         "closed": null
       },
       "outbreak": null,
       "relatedToOutbreak": null,
-      "reasonText": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+      "reasonText": "Undeclared allergen ingredients (milk, shellfish)",
       "missing": [
-        "classification",
-        "updatedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -886,8 +1623,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-12-01T02:22:19.203Z",
-        "lastChanged": "2026-12-01T02:22:19.203Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -4900,6 +5637,7 @@
       "geography": {
         "scope": "multi-state",
         "states": [
+          "AZ",
           "CO",
           "CT",
           "FL",
@@ -4912,11 +5650,13 @@
           "NJ",
           "NY",
           "PA",
+          "SC",
+          "TN",
           "VA"
         ],
-        "stateCount": 13,
+        "stateCount": 16,
         "international": false,
-        "description": "13 states"
+        "description": "16 states"
       },
       "rootCause": {
         "category": "not-stated",
@@ -4939,16 +5679,16 @@
       "dates": {
         "event": "2026-10-19",
         "reported": "2026-10-19",
-        "updated": "2026-10-30",
+        "updated": "2026-12-07",
         "closed": null
       },
       "outbreak": {
         "pathogen": "Salmonella Telelkebir",
-        "cases": 28,
-        "hospitalizations": 5,
+        "cases": 37,
+        "hospitalizations": 9,
         "deaths": 0,
         "illnessOnsetFrom": "2026-05-29",
-        "illnessOnsetTo": "2026-10-06"
+        "illnessOnsetTo": "2026-11-03"
       },
       "relatedToOutbreak": true,
       "reasonText": null,
@@ -4961,8 +5701,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-20T21:41:21.954Z",
-        "lastChanged": "2026-10-30T22:25:53.178Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 2,
         "backfilled": false
       }
     },
@@ -5166,14 +5906,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-10-01",
         "reported": "2026-10-14",
         "updated": "2026-10-07",
-        "closed": null
+        "closed": "2026-12-03"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -5190,8 +5930,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-21T04:56:26.808Z",
-        "lastChanged": "2026-10-21T04:56:26.808Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -6492,8 +7232,8 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Press Release"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Completed"
       },
       "dates": {
         "event": "2026-08-29",
@@ -6505,6 +7245,7 @@
       "relatedToOutbreak": null,
       "reasonText": "Product contains garlic essential oil not approved for culinary use",
       "missing": [
+        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -6516,8 +7257,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-13T00:46:47.199Z",
-        "lastChanged": "2026-10-13T00:46:47.199Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -8394,14 +9135,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-08-25",
         "reported": "2026-09-23",
         "updated": "2026-09-15",
-        "closed": null
+        "closed": "2026-12-03"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -8418,8 +9159,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-29T05:48:55.836Z",
-        "lastChanged": "2026-09-29T05:48:55.836Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -11031,19 +11772,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-08-07",
         "reported": "2026-09-02",
         "updated": "2026-09-08",
-        "closed": null
+        "closed": "2026-11-30"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "Product has the potential to be spoiled.",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -11055,9 +11795,111 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 2,
         "backfilled": true
+      }
+    },
+    {
+      "id": "fda:99616",
+      "slug": "fda-99616",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "99616",
+      "title": "Hodo Inc. recalls hodo CHILI CRISP LIGHTLY FRIED TOFU. NET WT 8oz. KEEP REFRIGERATED. Manufactured by: Hodo…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Hodo%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:99616",
+      "firm": "Hodo Inc.",
+      "product": "hodo CHILI CRISP LIGHTLY FRIED TOFU. NET WT 8oz. KEEP REFRIGERATED. Manufactured by: Hodo Inc., Oakland, CA 94608. UPC: 850565007842",
+      "productCategory": "other",
+      "foodKeys": [],
+      "hazardType": "chemical",
+      "agents": [
+        {
+          "name": "Unspecified chemical",
+          "group": "chemical"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "FL",
+          "GA",
+          "IL",
+          "IN",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "MI",
+          "MN",
+          "MT",
+          "NC",
+          "NH",
+          "NJ",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "TX",
+          "VA",
+          "WA",
+          "WI"
+        ],
+        "stateCount": 29,
+        "international": false,
+        "description": "Domestic: AZ, CA, CO, CT, FL, GA, IL, IN, KY, LA, MA, MD, MI, MN, MT, NC, NH, NJ, NY, OH, OK, OR, PA, RI, SC, TX, VA, WA, WI. Foreign: Not applicable."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Letter"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-08-07",
+        "reported": "2026-09-02",
+        "updated": "2026-12-03",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential chemical contamination (ink).",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-08T02:11:40.745Z",
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 0,
+        "backfilled": false
       }
     },
     {
@@ -16117,14 +16959,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-05-15",
         "reported": "2026-07-22",
         "updated": "2026-07-14",
-        "closed": null
+        "closed": "2026-12-02"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -16141,8 +16983,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -33204,10 +34046,10 @@
       "kind": "recall",
       "source": "FDA",
       "sourceId": "98335",
-      "title": "Navitas, LLC. recalls NAVITAS ORGANICS ORGANIC CHIA SEEDS NET WT 8 OZ (227g) INGREDIENTS: CERTIFIED ORGANIC CHI…",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Navitas%2C%20LLC.",
+      "title": "Laird Superfood Inc recalls NAVITAS ORGANICS ORGANIC CHIA SEEDS NET WT 8 OZ (227g) INGREDIENTS: CERTIFIED ORGANIC CHI…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Laird%20Superfood%20Inc",
       "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:98335",
-      "firm": "Navitas, LLC.",
+      "firm": "Laird Superfood Inc",
       "product": "NAVITAS ORGANICS ORGANIC CHIA SEEDS NET WT 8 OZ (227g) INGREDIENTS: CERTIFIED ORGANIC CHIA SEED (SALVIA HISPANICA). Product of Mexico/Argentina/Paraguay. Distributed by Navitas Organics Novato, CA US…",
       "productCategory": "nuts-and-seeds",
       "foodKeys": [
@@ -33270,14 +34112,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-01-23",
         "reported": "2026-03-04",
         "updated": "2026-02-26",
-        "closed": null
+        "closed": "2026-12-03"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -33294,8 +34136,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -36893,19 +37735,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-01-18",
         "reported": "2026-02-11",
         "updated": "2026-02-03",
-        "closed": null
+        "closed": "2026-12-01"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "Potential contamination with Salmonella.",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -36917,8 +37758,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 2,
         "backfilled": true
       }
     },
@@ -64913,14 +65754,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Press Release"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2025-06-18",
         "reported": "2025-07-23",
         "updated": "2025-07-11",
-        "closed": null
+        "closed": "2026-12-01"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -64937,8 +65778,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-08T02:11:40.745Z",
+        "revisions": 2,
         "backfilled": true
       }
     },

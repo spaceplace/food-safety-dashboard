@@ -1,15 +1,55 @@
 {
-  "generatedAt": "2026-12-06T20:38:20.234Z",
+  "generatedAt": "2026-12-08T02:12:15.154Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-11-29",
-  "windowTo": "2026-12-06",
+  "windowFrom": "2026-12-01",
+  "windowTo": "2026-12-08",
   "paragraphs": [
-    "A Class I recall of BRUSHY CREEK Hot Chicken Vienna Sausage is underway due to an ineligible imported ingredient [1]. The affected product is 5-ounce pouches with expiration dates between October 2027 and July 2028, distributed in Maryland, Missouri, and Texas [1]. Consumers who have this product should not eat it and should return it to the place of purchase [1].",
-    "The FDA is investigating a new E. coli O145:H28 outbreak with 35 confirmed patients as of December 2 [21]. The source has not yet been identified, and the agency has not released patient location or age information [21]. In separate recalls, Raw Shrooms Rest Blend Gummies contain unauthorized Amanita muscaria, which may cause poisoning [4], and Augason Farms Vegetable Medley cans may contain undeclared wheat allergen [3]. A USDA public health alert warns of undeclared allergens in Amylu Foods Organic Chicken Sausages Sweet Italian sold in North Carolina [2]. Additionally, Novacab cake products from Mexico distributed through Suspiros Cake locations in Arizona and California are being recalled due to potential Listeria monocytogenes contamination [5], and KIND Oats & Honey with Toasted Coconut Granola may contain undeclared peanuts [6]."
+    "An ongoing Salmonella outbreak linked to raw oysters has sickened 37 people across 16 states, with 9 hospitalizations and no deaths reported as of December 7 [1]. Natural Food Ingredients Inc. recalled Organic Fine Date Powder after testing found Salmonella contamination; the bulk product was distributed to accounts in North Carolina, California, Illinois, and Minnesota for further processing [2]. Once Upon A Farm recalled Tractor Wheels Strawberry, Pumpkin & Beet bars nationwide due to a potential choking hazard [4]. Century Packing Corp. recalled BRUSHY CREEK Hot Chicken Vienna Sausage products sold in Maryland, Missouri, and Texas for containing an ineligible ingredient imported from China [6]. Gear Isle recalled ilum Sex Chocolate nationwide sold online after FDA found it tainted with tadalafil [5]. Ana Salazar Modela Tu Cuerpo recalled Lipofit Extreme Fat Burner 2.0 tablets sold online because they contain undeclared fluoxetine and 2,4-dinitrophenol [3].",
+    "Additional recalls issued this week include Priano Protein Carbonara Tortelloni sold at select Alabama, Georgia, North Carolina, and South Carolina Aldi stores for potential pathogen growth [10]. Post Consumer Brands recalled 22 cereal products, including Walmart Great Value and Malt-O-Meal brands, targeting children because of consumer complaints about choking and dental injuries [17]. Sunflower Food Company recalled Rabbit Creek Butterscotch Cookie Mix for undeclared peanuts [12]. Blue Chip Group recalled Augason Farms Vegetable Medley cans for undeclared wheat [14]. Raw Shrooms recalled Rest Blend Gummies containing Amanita muscaria, which is unauthorized in food and may cause poisoning [15]."
   ],
   "sources": [
     {
       "n": 1,
+      "kind": "outbreak",
+      "title": "Salmonella Outbreak Linked to Raw Oysters",
+      "source": "CDC outbreak notice",
+      "url": "https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/index.html",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "n": 2,
+      "kind": "recall",
+      "title": "NATURAL FOOD INGREDIENTS INC recalls Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=NATURAL%20FOOD%20INGREDIENTS%20INC",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "n": 3,
+      "kind": "recall",
+      "title": "Ana Salazar Modela Tu Cuerpo recalls Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tab…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Ana%20Salazar%20Modela%20Tu%20Cuerpo",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "n": 4,
+      "kind": "recall",
+      "title": "ONCE UPON A FARM PBC recalls Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars) UPC 5 bars/c…",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=ONCE%20UPON%20A%20FARM%20PBC",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "n": 5,
+      "kind": "recall",
+      "title": "Gear Isle recalls ilum Sex Chocolate, UPC 1002448578911",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Gear%20Isle",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "n": 6,
       "kind": "recall",
       "title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
       "source": "USDA FSIS recall notice",
@@ -17,15 +57,23 @@
       "publishedAt": "2026-12-02"
     },
     {
-      "n": 2,
+      "n": 10,
       "kind": "recall",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
-      "source": "USDA FSIS recall notice",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due",
-      "publishedAt": "2026-12-04"
+      "title": "ALDI INC. recalls Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+      "source": "FDA enforcement report",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=ALDI%20INC.",
+      "publishedAt": "2026-12-02"
     },
     {
-      "n": 3,
+      "n": 12,
+      "kind": "agency-notice",
+      "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+      "publishedAt": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "n": 14,
       "kind": "agency-notice",
       "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
       "source": "FDA recall notice",
@@ -33,7 +81,7 @@
       "publishedAt": "2026-12-04T05:00:00.000Z"
     },
     {
-      "n": 4,
+      "n": 15,
       "kind": "agency-notice",
       "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
       "source": "FDA recall notice",
@@ -41,34 +89,18 @@
       "publishedAt": "2026-12-03T21:04:00.000Z"
     },
     {
-      "n": 5,
-      "kind": "agency-notice",
-      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "n": 6,
-      "kind": "agency-notice",
-      "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-      "publishedAt": "2026-11-30T12:20:00.000Z"
-    },
-    {
-      "n": 21,
+      "n": 17,
       "kind": "news",
-      "title": "New E. coli outbreak identified; investigations into other outbreaks closed",
+      "title": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints",
       "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed/",
-      "publishedAt": "2026-12-03T05:06:00.000Z"
+      "url": "https://www.foodsafetynews.com/2026/12/post-recalling-22-varieties-of-cereal-including-walmart-brand-because-of-choking-dental-injury-complaints/",
+      "publishedAt": "2026-12-08T01:59:28.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 2613,
-    "outputTokens": 314
+    "inputTokens": 9359,
+    "outputTokens": 869
   }
 }

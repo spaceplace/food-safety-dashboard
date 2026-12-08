@@ -1,6 +1,386 @@
 {
-  "generatedAt": "2026-12-07T08:25:08.159Z",
+  "generatedAt": "2026-12-08T02:11:40.745Z",
   "entries": [
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100272",
+      "slug": "fda-100272",
+      "title": "NATURAL FOOD INGREDIENTS INC recalls Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:99809",
+      "slug": "fda-99809",
+      "title": "Ana Salazar Modela Tu Cuerpo recalls Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tab…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100284",
+      "slug": "fda-100284",
+      "title": "Salazar Tortilleria, LLC recalls Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption.…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100384",
+      "slug": "fda-100384",
+      "title": "REPUBLIC OF TEA recalls The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100264",
+      "slug": "fda-100264",
+      "title": "ONCE UPON A FARM PBC recalls Once Upon A Farm Tractor Wheels Strawberry, Pumpkin & Beet (5 bars; 10 bars) UPC 5 bars/c…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100385",
+      "slug": "fda-100385",
+      "title": "Ethel's Bakery, LLC recalls Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units p…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100383",
+      "slug": "fda-100383",
+      "title": "ALDI INC. recalls Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:99494",
+      "slug": "fda-99494",
+      "title": "Gear Isle recalls ilum Sex Chocolate, UPC 1002448578911",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "updated",
+      "id": "fda:100345",
+      "slug": "fda-100345",
+      "title": "Shanghai Sanniu Food Co., Ltd recalls Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "classification",
+          "from": null,
+          "to": "Class I"
+        },
+        {
+          "field": "updated date",
+          "from": null,
+          "to": "2026-11-30"
+        },
+        {
+          "field": "product",
+          "from": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+          "to": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)"
+        },
+        {
+          "field": "reason",
+          "from": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+          "to": "Undeclared allergen ingredients (milk, shellfish)"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:100275",
+      "slug": "fda-100275",
+      "title": "Seattle's Favorites LLC recalls SKU #20-1604, Sausage Cheddar Biscuit Sandwich, 9.7oz. Product is frozen and packaged in…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "closed",
+      "id": "fda:100043",
+      "slug": "fda-100043",
+      "title": "Saint Francis Apizza LLC recalls Saint Francis Apizza Frozen Pepperoni Pizza, Net Weight: 17 oz. (482g), packaged individu…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-03"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "closed",
+      "id": "fda:99805",
+      "slug": "fda-99805",
+      "title": "LMSI, LLC recalls Kofinas Garlic Mediterranean Infused Extra Virgin Olive Oil, packaged in 3.4 fl oz (100mL…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Completed"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "closed",
+      "id": "fda:99755",
+      "slug": "fda-99755",
+      "title": "Quality Dairy Farms Inc. recalls Mercer's brand 6 ICE CREAM SANDWICHES TO GO; packaged in clear plastic; ice cream sandwic…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-03"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "added",
+      "id": "fda:99616",
+      "slug": "fda-99616",
+      "title": "Hodo Inc. recalls hodo CHILI CRISP LIGHTLY FRIED TOFU. NET WT 8oz. KEEP REFRIGERATED. Manufactured by: Hodo…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "updated",
+      "id": "fda:99605",
+      "slug": "fda-99605",
+      "title": "Horizon Organic Dairy, LLC recalls Horizon Organic ORG ASEP CHOC MILK 1% 8OZ 12 CT (Item 136990, UPC 742365002700) and 18 CT…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "agency status",
+          "from": "Completed",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-11-30"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "closed",
+      "id": "fda:99055",
+      "slug": "fda-99055",
+      "title": "GELLERT GLOBAL GROUP recalls Ruby, Artichoke Hearts Quartered, 5 LB 8 OZ (2500 G) DRAINED WT 3 LBS 6 OZ (1550G), Can,…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-02"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "closed",
+      "id": "fda:98335",
+      "slug": "fda-98335",
+      "title": "Laird Superfood Inc recalls NAVITAS ORGANICS ORGANIC CHIA SEEDS NET WT 8 OZ (227g) INGREDIENTS: CERTIFIED ORGANIC CHI…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-03"
+        },
+        {
+          "field": "firm",
+          "from": "Navitas, LLC.",
+          "to": "Laird Superfood Inc"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "updated",
+      "id": "fda:98318",
+      "slug": "fda-98318",
+      "title": "Tradin Organics USA LLC recalls Organic Chia Seed Black Origin: PARAGUAY Net weight: 55.12 LBS Produced for: Tradin Organ…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "agency status",
+          "from": "Completed",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-01"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "closed",
+      "id": "fda:97088",
+      "slug": "fda-97088",
+      "title": "Prestige Brands Holdings recalls Little RemediesÂ¿ Honey Cough 4 FL OZ (118 mL)",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-01"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-08T02:11:40.745Z",
+      "change": "updated",
+      "id": "cdc:salmonella/outbreaks/oysters-10-26",
+      "slug": "cdc-salmonella-outbreaks-oysters-10-26",
+      "title": "Salmonella Outbreak Linked to Raw Oysters",
+      "source": "CDC",
+      "fields": [
+        {
+          "field": "states",
+          "from": "CO, CT, FL, IA, IL, IN, KY, MD, MI, NJ, NY, PA, VA",
+          "to": "AZ, CO, CT, FL, IA, IL, IN, KY, MD, MI, NJ, NY, PA, SC, TN, VA"
+        },
+        {
+          "field": "updated date",
+          "from": "2026-10-30",
+          "to": "2026-12-07"
+        },
+        {
+          "field": "cases",
+          "from": "28",
+          "to": "37"
+        },
+        {
+          "field": "hospitalizations",
+          "from": "5",
+          "to": "9"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
     {
       "at": "2026-12-05T07:56:25.745Z",
       "change": "added",
