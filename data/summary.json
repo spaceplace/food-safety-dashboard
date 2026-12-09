@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T02:12:15.154Z",
+  "generatedAt": "2026-12-09T11:35:00.590Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-01",
-  "windowTo": "2026-12-08",
+  "windowFrom": "2026-12-02",
+  "windowTo": "2026-12-09",
   "paragraphs": [
-    "An ongoing Salmonella outbreak linked to raw oysters has sickened 37 people across 16 states, with 9 hospitalizations and no deaths reported as of December 7 [1]. Natural Food Ingredients Inc. recalled Organic Fine Date Powder after testing found Salmonella contamination; the bulk product was distributed to accounts in North Carolina, California, Illinois, and Minnesota for further processing [2]. Once Upon A Farm recalled Tractor Wheels Strawberry, Pumpkin & Beet bars nationwide due to a potential choking hazard [4]. Century Packing Corp. recalled BRUSHY CREEK Hot Chicken Vienna Sausage products sold in Maryland, Missouri, and Texas for containing an ineligible ingredient imported from China [6]. Gear Isle recalled ilum Sex Chocolate nationwide sold online after FDA found it tainted with tadalafil [5]. Ana Salazar Modela Tu Cuerpo recalled Lipofit Extreme Fat Burner 2.0 tablets sold online because they contain undeclared fluoxetine and 2,4-dinitrophenol [3].",
-    "Additional recalls issued this week include Priano Protein Carbonara Tortelloni sold at select Alabama, Georgia, North Carolina, and South Carolina Aldi stores for potential pathogen growth [10]. Post Consumer Brands recalled 22 cereal products, including Walmart Great Value and Malt-O-Meal brands, targeting children because of consumer complaints about choking and dental injuries [17]. Sunflower Food Company recalled Rabbit Creek Butterscotch Cookie Mix for undeclared peanuts [12]. Blue Chip Group recalled Augason Farms Vegetable Medley cans for undeclared wheat [14]. Raw Shrooms recalled Rest Blend Gummies containing Amanita muscaria, which is unauthorized in food and may cause poisoning [15]."
+    "An ongoing Salmonella outbreak linked to raw oysters continues across 16 states, with 37 cases and 9 hospitalizations reported as of December 7 [1]. The implicated oysters were distributed from the Little Wicomico River or Little Wicomico River, Lower area in Virginia [24]. Natural Food Ingredients Inc. is recalling Organic Fine Date Powder due to Salmonella contamination; the product was distributed in bulk to companies in North Carolina, California, Illinois, and Minnesota for further processing [2]. Once Upon A Farm is recalling Tractor Wheels Strawberry, Pumpkin & Beet snack bars (UPC 810003512611 for 5-bar cartons and 810003512932 for 10-bar cartons) nationwide due to a potential choking hazard [4].",
+    "Gear Isle's ilum Sex Chocolate (UPC 1002448578911), sold online nationwide, contains undeclared tadalafil [5]. Ana Salazar Modela Tu Cuerpo's Lipofit Extreme Fat Burner 2.0 contains fluoxetine and 2,4-dinitrophenol not listed on the label and was sold online [3]. Century Packing Corp is recalling BRUSHY CREEK Hot Chicken Vienna Sausage in multiple states (MD, MO, TX) with specific expiration dates due to an ineligible imported ingredient [6]. Augason Farms Vegetable Medley canned vegetables may contain undeclared wheat [14]. Rabbit Creek Butterscotch Cookie Mix may contain undeclared peanuts [12]. Post Consumer Brands is recalling 22 cereal varieties for children due to choking and dental injury complaints [30]. The USDA is investigating an unreported botulism outbreak as of December 7, with limited information available [27]."
   ],
   "sources": [
     {
@@ -57,14 +57,6 @@
       "publishedAt": "2026-12-02"
     },
     {
-      "n": 10,
-      "kind": "recall",
-      "title": "ALDI INC. recalls Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=ALDI%20INC.",
-      "publishedAt": "2026-12-02"
-    },
-    {
       "n": 12,
       "kind": "agency-notice",
       "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
@@ -81,15 +73,23 @@
       "publishedAt": "2026-12-04T05:00:00.000Z"
     },
     {
-      "n": 15,
-      "kind": "agency-notice",
-      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-      "publishedAt": "2026-12-03T21:04:00.000Z"
+      "n": 24,
+      "kind": "news",
+      "title": "More patients identified in outbreak from oysters distributed to 16 states",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
+      "publishedAt": "2026-12-08T05:03:00.000Z"
     },
     {
-      "n": 17,
+      "n": 27,
+      "kind": "news",
+      "title": "USDA investigating botulism outbreak; fails to reveal any information",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/usda-investigating-botulism-outbreak-fails-to-reveal-any-information/",
+      "publishedAt": "2026-12-08T04:22:10.000Z"
+    },
+    {
+      "n": 30,
       "kind": "news",
       "title": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints",
       "source": "Food Safety News",
@@ -97,10 +97,10 @@
       "publishedAt": "2026-12-08T01:59:28.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 9359,
-    "outputTokens": 869
+    "inputTokens": 9171,
+    "outputTokens": 903
   }
 }
