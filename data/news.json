@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T22:56:49.896Z",
+  "generatedAt": "2026-12-11T15:16:22.146Z",
   "sources": {
     "news-foodsafetynews": {
       "name": "Food Safety News",
       "url": "https://www.foodsafetynews.com/feed/",
-      "fetchedAt": "2026-12-10T22:57:24.304Z",
+      "fetchedAt": "2026-12-11T15:16:57.411Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -13,16 +13,16 @@
     "news-fda-recalls": {
       "name": "FDA recall notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
-      "fetchedAt": "2026-12-10T22:57:24.305Z",
+      "fetchedAt": "2026-12-11T15:16:57.412Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
-      "itemCount": 17
+      "itemCount": 16
     },
     "news-fda-outbreaks": {
       "name": "FDA outbreak notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
-      "fetchedAt": "2026-12-10T22:57:24.306Z",
+      "fetchedAt": "2026-12-11T15:16:57.413Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -31,7 +31,7 @@
     "news-fda-press": {
       "name": "FDA press release",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "fetchedAt": "2026-12-10T22:57:24.306Z",
+      "fetchedAt": "2026-12-11T15:16:57.413Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -40,14 +40,47 @@
     "news-google-news": {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=%22foodborne+outbreak%22+OR+%22food+recall%22&hl=en-US&gl=US&ceid=US:en",
-      "fetchedAt": "2026-12-10T22:57:24.307Z",
+      "fetchedAt": "2026-12-11T15:16:57.414Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
-      "itemCount": 16
+      "itemCount": 15
     }
   },
   "items": [
+    {
+      "id": "8bcd9026a0dc0a19",
+      "feed": "foodsafetynews",
+      "source": "Food Safety News",
+      "kind": "news",
+      "title": "Student meal provider fined after mass poisoning incident",
+      "url": "https://www.foodsafetynews.com/2026/12/student-meal-provider-fined-after-mass-poisoning-incident/",
+      "publishedAt": "2026-12-11T05:05:00.000Z",
+      "excerpt": "In an attempt to cover their tracks, some UCSA catering staff provided falsified handwritten temperature records to food safety investigators.",
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
+    },
+    {
+      "id": "56740995010c6c30",
+      "feed": "foodsafetynews",
+      "source": "Food Safety News",
+      "kind": "news",
+      "title": "FDA posts outbreak report, redacts names of companies involved",
+      "url": "https://www.foodsafetynews.com/2026/12/fda-posts-outbreak-report-redacts-names-of-companies-involved/",
+      "publishedAt": "2026-12-11T05:03:00.000Z",
+      "excerpt": "The FDA posted a link to an outbreak report a day after it said the link was live. The report covers an outbreak traced to sprouts but the names of key companies have been redacted.The Executive Summary for the alfalfa sprout outbreak is a one-page abstract.",
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
+    },
+    {
+      "id": "e4f647aed0269526",
+      "feed": "foodsafetynews",
+      "source": "Food Safety News",
+      "kind": "news",
+      "title": "EU reports rise in Campylobacter and E. coli infections",
+      "url": "https://www.foodsafetynews.com/2026/12/eu-reports-rise-in-campylobacter-and-e-coli-infections/",
+      "publishedAt": "2026-12-11T05:01:00.000Z",
+      "excerpt": "Salmonella cases declined while Listeria reports stayed around the same level",
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
+    },
     {
       "id": "5cebfe04ad19ab3a",
       "feed": "foodsafetynews",
@@ -57,7 +90,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/fda-fails-to-post-link-to-outbreak-executive-summary/",
       "publishedAt": "2026-12-10T05:05:00.000Z",
       "excerpt": "Despite an announcement that an Executive Summary report about an outbreak of Salmonella and E. coli being available, the FDA has not posted a link to the report.The outbreak was first posted by the FDA on Aug. 19. It ultimately sickened 77 people across 16 states and was traced",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "5351e40449111c40",
@@ -68,7 +101,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/egypt-responds-to-uk-report-on-e-coli-infections/",
       "publishedAt": "2026-12-10T05:03:00.000Z",
       "excerpt": "Egyptian officials have urged UK authorities to share complete data about severe E. coli infections reported in people who had been to Egypt.The UK Health Security Agency (UKHSA) previously reported 71 cases of Shiga toxin-producing E. coli (STEC) and six of hemolytic uremic syndrome (HUS)",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "bff8a46ca643ce94",
@@ -79,7 +112,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak/",
       "publishedAt": "2026-12-10T05:01:00.000Z",
       "excerpt": "Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.The outbreak was traced to an eggshell membrane supplement, which is taken to support bone and joint health. The product was contaminated with multiple types of Salmon…",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "671dfedfb8ed9e5a",
@@ -90,7 +123,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelZ1aDFEMV9YSXZrTzA3bVMyN3BDYzZDSVlySVM3U19CNUxPRlJabU8wYzVLa0FLZ3RMVGtZUFA3bk42TzE4VWFOUFNKR2xoczQ5b0JlWU9Uc1JrQTN0eExJc0V4Uy1kcl9mVlRSVXJLRWdWVjM3aGNBc0ZXc2RkRmtvLUIxbHJRTFVfeE1aRVNRdDBVNTlPMGJEcVJrUQ?oc=5",
       "publishedAt": "2026-12-09T15:16:31.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "0e26b40c5087837f",
@@ -101,7 +134,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/eu-countries-flag-wide-range-of-non-compliant-food-in-october/",
       "publishedAt": "2026-12-09T05:05:00.000Z",
       "excerpt": "On 16 occasions, the method of detection was a company’s own inspection and 13 times it was a consumer complaint.",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "b52bd421416d6b05",
@@ -112,7 +145,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/fda-extends-comment-period-for-gras-proposed-rule/",
       "publishedAt": "2026-12-09T05:03:00.000Z",
       "excerpt": "The FDA first published the proposed rule in August this year.",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "a7536f28602dd84b",
@@ -123,7 +156,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/ifc-publishes-updated-food-safety-handbook/",
       "publishedAt": "2026-12-09T05:01:00.000Z",
       "excerpt": "Revised guidance has been released to help food business operators develop, implement and maintain robust food safety management systems.The International Finance Corporation (IFC) said the updated food safety handbook is designed to help private companies in emerging markets to identify and addres…",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "0b096749720a3123",
@@ -134,7 +167,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55cE9VOWVYWHJ2M1BIZnc5QkZDazEwWThsS3NCUlJoUGxsc2ZfYnZqX0Nmdjl5ZWI4YWNtUlNkUzY3MzZlSHh2djIyMGpvM2xYQUFNWlRCUTRUMVlGc2s2RFZPUUtHa29ONWxOeTByMEZpVEltWUlHdQ?oc=5",
       "publishedAt": "2026-12-08T18:28:19.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "b7a63acc6cd28988",
@@ -145,7 +178,7 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2VYandrNi1WQ0VtbnpFbHlYSFEyUmQtZ0tqVnpSU0ZGa3RKQms1UmpLY1JvN2FzSW9XRi1sTUtXV05wT19kX053WWpNNFEtSTc1bjFHamVwNGE4N0xNN2hqT2NiN0JTNVlsQVBHb01DYXFGSmVJOE1LUUpsUTBTVHQwOVM1R1RyVEJqTVA0VDA?oc=5",
       "publishedAt": "2026-12-08T16:52:03.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "252e7e7ee2b0ec17",
@@ -156,7 +189,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/california-dairies-turns-down-three-fda-requests-for-wider-milk-powder-recall/",
       "publishedAt": "2026-12-08T05:06:00.000Z",
       "excerpt": "The plant makes ready-to-eat milk powder and buttermilk powder. Some customers use the powder in foods that get no further processing to kill bacteria.",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "774f444f2492c3e1",
@@ -167,7 +200,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/ukhsa-silent-on-e-coli-outbreak-details/",
       "publishedAt": "2026-12-08T05:05:00.000Z",
       "excerpt": "Health officials have refused to release details about an E. coli outbreak in the United Kingdom that occurred this summer.Between June and October 2026, the UK Health Security Agency (UKHSA) recorded a national outbreak of Shiga-toxin producing E. coli (STEC) O157.UKHSA, the Food Standards Agency…",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "8d4aba72c03d7973",
@@ -178,7 +211,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
       "publishedAt": "2026-12-08T05:03:00.000Z",
       "excerpt": "More patients have been confirmed in a Salmonella outbreak traced to oysters from the Little Wicomico River or Little Wicomico River, Lower. Little Wicomico Oyster Company in Virginia.The implicated oysters were distributed to 16 states and may have been distributed to other states. They have been…",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "1e4dc3d698530a85",
@@ -189,7 +222,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/lithuania-and-denmark-report-different-outbreaks/",
       "publishedAt": "2026-12-08T05:02:00.000Z",
       "excerpt": "Salmonella Litchfield in Lithuania and Salmonella Typhimurium in Denmark",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "74e6e3c98cf1d0fd",
@@ -200,7 +233,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/food-technologists-want-finer-point-on-proposed-definition-of-ultra-processed-foods/",
       "publishedAt": "2026-12-08T05:01:00.000Z",
       "excerpt": "– OPINION –",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "b52be5d9f4d3051b",
@@ -211,40 +244,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/usda-investigating-botulism-outbreak-fails-to-reveal-any-information/",
       "publishedAt": "2026-12-08T04:22:10.000Z",
       "excerpt": "The USDA is investigating an outbreak of botulism poisonings but is not releasing any information.As of Dec. 7, the USDA’s outbreak investigation table had the new entry. The entry listed the product as unknown. The agency’s outbreak table does not include any other information, except",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
-    },
-    {
-      "id": "c07f2f0c8ad32ade",
-      "feed": "foodsafetynews",
-      "source": "Food Safety News",
-      "kind": "news",
-      "title": "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
-      "url": "https://www.foodsafetynews.com/2026/12/canned-vegetables-some-sold-at-walmart-recalled-because-of-undeclared-wheat/",
-      "publishedAt": "2026-12-08T02:34:43.000Z",
-      "excerpt": "Blue Chip Group of Salt Lake City, UT, is recalling Augason Farms Vegetable Medley because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.Augason Farms Vegetabl…",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
-    },
-    {
-      "id": "6f4ae91e54d104fe",
-      "feed": "foodsafetynews",
-      "source": "Food Safety News",
-      "kind": "news",
-      "title": "Butterschotch cookie mix recalled because of undeclared peanuts",
-      "url": "https://www.foodsafetynews.com/2026/12/butterschotch-cookie-mix-recalled-because-of-undeclared-peanuts/",
-      "publishedAt": "2026-12-08T02:25:12.000Z",
-      "excerpt": "Sunflower Food Company of Lenexa, KS, is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they consum…",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
-    },
-    {
-      "id": "01b7923ce1a288e8",
-      "feed": "foodsafetynews",
-      "source": "Food Safety News",
-      "kind": "news",
-      "title": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints",
-      "url": "https://www.foodsafetynews.com/2026/12/post-recalling-22-varieties-of-cereal-including-walmart-brand-because-of-choking-dental-injury-complaints/",
-      "publishedAt": "2026-12-08T01:59:28.000Z",
-      "excerpt": "Post Consumer Brands (Post) of Lakeville, MN, is recalling 22 cereal products targeted for children because of consumer complaints about choking and dental injuries.Some of the cereals are sold under Walmart’s Great Value brand and some are Malt-O-Meal brand. Other brands such as Wegmans",
-      "fetchedAt": "2026-12-10T22:57:24.304Z"
+      "fetchedAt": "2026-12-11T15:16:57.411Z"
     },
     {
       "id": "6b444c3b1ce016d6",
@@ -255,7 +255,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "excerpt": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they cons",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "a8b677116d55c518",
@@ -266,7 +266,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "excerpt": "LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "2e0c8c7bab861cc0",
@@ -277,7 +277,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "excerpt": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "be6db69d63064477",
@@ -288,7 +288,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
       "publishedAt": "2026-12-03T21:04:00.000Z",
       "excerpt": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, ibotenic",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "00f1b7568d245571",
@@ -299,7 +299,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY01aUEVUWFZVMEswbmtseWE5Q25jNW5HT3hKLU5nTWg0ajRDUGlKS0lpV3B3b0Zid1BMa1NKcWp1LTJyLUlXc3RhMkhacVdudWFCY1VKR2R2ZUtFTGkzRzNGaDNtX0l2Skh3ZEI4UjJKcUdnZmIxaFFPTmV4U1ZvMWZhOUpXcGJyZVlzUmMwNExuaE0wRVl6WVhfUHRfQUYybVRyVW53?oc=5",
       "publishedAt": "2026-12-03T10:32:53.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "4c27042d66790dd0",
@@ -310,7 +310,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
       "publishedAt": "2026-12-03T05:00:00.000Z",
       "excerpt": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "c8f00615b16a42e1",
@@ -321,7 +321,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlJwWnlISWdvX0toSTlidDR5N1NfNm0tenhyX25uX1EtWFJQMWlYaWdtY0dLWTAyWWp3VUlfM3N5SGdXYk5UZDNkWUZWejNjZU5oaHhKdmI2MVVPSmstbHpLUVFXODFBdHBWSlJLaVJLeGRVdFExcmJnYXBTRHhuWWlZVk1MSzBxcm9n?oc=5",
       "publishedAt": "2026-12-01T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "baafc68f7b12b85d",
@@ -332,7 +332,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
       "publishedAt": "2026-11-30T12:20:00.000Z",
       "excerpt": "Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "581475553d324a37",
@@ -343,7 +343,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
       "publishedAt": "2026-11-27T18:45:00.000Z",
       "excerpt": "Abdallah Candies is voluntarily recalling a specific lot of Chocolate Fudge due to undeclared Walnut allergen. People who have an allergy or severe sensitivity to walnuts run the risk of serious or life-threatening allergic reaction if they consume this product.",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "9e3cd87ea4c8b265",
@@ -354,7 +354,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdTdGV3VUZWt5bWY3VEFRY0E5RWF6RzI4N3JSQURPcGxPYXpQaC1GVVNyMVdBWnJzNGNuZk0wUGJOZ05vZExYMGNONmZyNEpJenpOTUp4dzJOVE9CeTlLY1Nyd3ZheWVVb3lFeUtRVUhLRlFjenJtTXRPSFVvWnlieEdtcGJYQkdaY0t3QW5zdUpwbU9aUEsyazBVcjc0Tmk0NGVqVUxOWnpXVlg1WWVDU1pBUjI5Si1Xekl5NUZyemFFa2M4N2F1Y09HSWFkNzlCVUlrYk9HbFk2S2NINUQ3eUZNOFZUczJrZWxtS1I3WHM0UXlHOF9KWjl3?oc=5",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "acc0be9b9c50f172",
@@ -365,7 +365,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
       "publishedAt": "2026-11-25T05:00:00.000Z",
       "excerpt": "Advanced Nutritional Supplements LLC of Harrisburg, PA is recalling all lots and flavors of United Nutra PRE-FORMANCE BLACK, a powdered pre-workout dietary supplement, to the consumer level. Laboratory testing conducted by the U.S. Food and Drug Administration (FDA)",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "f42e13ca36dc1d7e",
@@ -376,7 +376,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-uneviscerated-dried-herring-fish-0",
       "publishedAt": "2026-11-23T23:57:00.000Z",
       "excerpt": "Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 225 cases of “Dried Herring Fish” because the product was not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "9e64102e85cbd484",
@@ -387,7 +387,7 @@
       "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
       "publishedAt": "2026-11-23T18:25:08.000Z",
       "excerpt": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
-      "fetchedAt": "2026-12-10T22:57:24.306Z"
+      "fetchedAt": "2026-12-11T15:16:57.413Z"
     },
     {
       "id": "61087b0730ceb847",
@@ -398,7 +398,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdVEwM2R0S0lHYVFKZjBqZUJhQVBNYkRFUmFsVWh1TzBDUElOSTlQR3FwSFdrT2ZyQ01iclQxTDA1UnplWHRINUVNYUgyM05UY2k4MU5tM0RPdDUxUjVkampzc0t6VDd6TDMzWEFUS0V2dmc1THdseEdQR0tIMnA4UUVhUjU0Q1FPRDJnTnRqWUgyQUtkSnZtX05UYjRmRVd4cjJz?oc=5",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "8342d2e6f9859d22",
@@ -409,7 +409,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
       "publishedAt": "2026-11-20T17:58:00.000Z",
       "excerpt": "Shanghai San Niu Food Co., Ltd.of Shanghai, China is recalling all Sanniu Evergreen Biscuits and Salt and Pepper Soda Biscuits, because it may contain undeclared milk in Sanniu Evergreen Biscuits (三牛万年青饼干) and undeclared milk and shrimp in Sanniu Salt and Pepper Soda Biscuits (三牛苏打饼干椒盐味). People",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "22e8cd71c419e6ac",
@@ -420,29 +420,7 @@
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNclZHMW9DcFVoRHhnRFpDcXVHbFVKSTNDSkZxRFNIeHBETVlCckNoYTU3MlUzbW16RDFwSTlDMHh6eXphN2ZxS2ZRNXA5UjdocEk2Y1pMYkFJLXY4bjctNG9aOXBLVG80SGw4c3JZQzFvaEQ1dnZTX1BfRXV3V29zbXU2aFRTVG5oUmZMRjI4ZzJNUnhvLWhUZThuUDdtZ0xhSVZkUFd0bVFuYUFEZ3VJYmhidjYybHJhM1VDX0s1T1FQNGtJVzI2OW5KRXpCdXRJbG43QVc0OWxFeHRubjB4NHUyRzJFdDMyUzh2dWtKSUVSVVJ0SlF3emdpQ0VrYmxuMU83MElmZndYby1CRVJJOWYtSzNYMl84SGdZVTd3?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
-    },
-    {
-      "id": "5c566e5ccc9f502e",
-      "feed": "google-news",
-      "source": "Yahoo",
-      "kind": "news",
-      "title": "Breakfast Food Recall Expands as More Products Face Listeria Concerns Across 7 States",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2xaczA5d3JLTFhrYTFwQ096U3pzeFNnX2IxQmhORXdvYmFxVTVpeTBHM09WV3daQUl4T0VfeDlkY2twdDRpM25CczdOSjFhc1l6c2RzbEV1TUROT29McFpWYll4aklNNnV2cUR3bXl5WmVleDlSeDZWeElGYXF5VTNESzljY0JJWlR4UlhpX2RfZw?oc=5",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
-    },
-    {
-      "id": "fa5492ae1029eb1b",
-      "feed": "google-news",
-      "source": "Everything-PR",
-      "kind": "news",
-      "title": "Food Recall Notices: 0 of 40 Open With Name, Identifier and Action - Everything-PR",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BdTlhRkxRczR1cTA4a0dhQUNmYTRzMTF6dG1fRFZkU055ME5ZOXdyTkpfT0RrSVJWUlVSTGpSTk1wTnFmcE1qYUxfcERpNzZHMnhkWEhTVWVIUlgtTDBTMg?oc=5",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "excerpt": "Food Recall Notices: 0 of 40 Open With Name, Identifier and Action Everything-PR",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "4374ae57bf455b0b",
@@ -453,7 +431,18 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3VuaG5LUURzeGlKVEIzdFRjdkJvSVVGaHhHbmtoeGpzb1B6aWYxZEVNanpvd2F4cmlIOHBwSll6UHlQNFR0dmJWckYtSW9GSjFmdmRqN0tEeU9RcWRPSk8wSmozdVZtRlFGQkFJaU4yRGpQSU1BU195dXRCN203Q05rektTYUNHYjg3RWZDZU41SWw2S1ZtNm5USjZSTk9JaE5JVHF6UFBmSWMzNmNrYUZubE8yRG8?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
+    },
+    {
+      "id": "5c566e5ccc9f502e",
+      "feed": "google-news",
+      "source": "Yahoo",
+      "kind": "news",
+      "title": "Breakfast Food Recall Expands as More Products Face Listeria Concerns Across 7 States",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2xaczA5d3JLTFhrYTFwQ096U3pzeFNnX2IxQmhORXdvYmFxVTVpeTBHM09WV3daQUl4T0VfeDlkY2twdDRpM25CczdOSjFhc1l6c2RzbEV1TUROT29McFpWYll4aklNNnV2cUR3bXl5WmVleDlSeDZWeElGYXF5VTNESzljY0JJWlR4UlhpX2RfZw?oc=5",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "excerpt": "",
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "68dea78f8e54d79e",
@@ -464,7 +453,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/grand-strand-sandwich-company-recalls-lunch-box-bacon-egg-and-cheese-biscuit-lunch-box-jumbo-sausage",
       "publishedAt": "2026-11-19T05:00:00.000Z",
       "excerpt": "Longs, SC – 11/19/2026 – Grand Strand Sandwich Company Inc. is recalling Lunch Box Chicken Sausage Biscuit 3.75 oz package; Lunch Box Sausage Egg & Cheese Biscuit 5 oz package; Lunch Box Jumbo Sausage Biscuit 4 oz package; and Lunch Box Bacon Egg and Cheese Biscuit 4 oz package due to a potential co",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "c6f917680a5c3a1d",
@@ -475,7 +464,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWhvQ1VlUGVoTGdpQlNEOEhJYl9BcldUdnVtdXd3ak5BRVhhcE9zSVFNd0JudzdscExKcWZ1cHhxX2lnS2sxLWU1Y3RybXZyTlp2VTRLYWhnYjRTY2RLandKYkE5NHlLUG1wM2FkUnQtRkUteC1NNlFYRDVsQURuMnNMT2xVVGJMZURuRmV0YlE5cDQwWVBUQjBPYmNxV2NTVlNCNw?oc=5",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "f0def9eaf92ed738",
@@ -486,7 +475,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "publishedAt": "2026-11-18T05:00:00.000Z",
       "excerpt": "Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems.",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "36d267642f2c3af2",
@@ -497,7 +486,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
       "publishedAt": "2026-11-17T23:30:00.000Z",
       "excerpt": "Larbi Inc. of Valley Cottage, NY, is recalling three lots of Herb To Body Yellow Dock Root C/S 4oz, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "23d0baffbe9e5b22",
@@ -508,7 +497,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
       "publishedAt": "2026-11-17T16:18:00.000Z",
       "excerpt": "LONGVIEW, Texas, November 17, 2026 — Fresh & Ready Foods LLC is expanding its November 8th recall of select Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches to now include the additional products listed below produced at Fresh & Ready’s Longview, Texas facility. This recall is due to the expans",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "e2cc0119da843731",
@@ -519,7 +508,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
       "publishedAt": "2026-11-16T16:20:00.000Z",
       "excerpt": "ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "99bbed8afcbc3724",
@@ -530,7 +519,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
       "publishedAt": "2026-11-16T14:18:00.000Z",
       "excerpt": "Naia, Inc. of Hercules, CA is recalling Chocolate Banana Bar Sorbetto with code dates of 10/5/2027, 10/6/2027, 10/7/2027, and 10/8/2026, because it may contain undeclared tree nuts (pistachio), milk, and egg allergens. People who have an allergy or severe sensitivity to tree nuts (pistachio), milk o",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.412Z"
     },
     {
       "id": "d92212cf37a8e2a5",
@@ -541,7 +530,7 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRy0xRVl6RHhZeWhRazdfdXVuaXVIcmxiM0FibUlid0U1a09ENlY0cmVPOE15dmV2VXFzMnl6djFqTG9UTHdDY3hNVlZTclJwVlVCa0lfR3llSkpvWXY4TVlUSEpOQ2FqRXRFeklrMmhiV2FhaEpTcW00RlBpelFlTzVB?oc=5",
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "7d71d9bff1b11e97",
@@ -552,7 +541,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2ZCY1BBVHZJNGE1SjZsbTBTTERkTjZJNnBPdUo3R0xoNG1reGFheC1oNGN1Q0pRb0tVbzc0TnA1RVZGOFhIQzVpZWdlVkRxbXlQRFlsdmZNbFd3VGlXX3FIa2JtaTdWSm4tdUxORzVEUmVQcFY3R3lSTW9ZLUQyUjJzaEtLUUtQYlVWSVBuZlFURkxsY0pvY3RDYmN6aElDZExrVFlwUng5Q3ZkbkE2WA?oc=5",
       "publishedAt": "2026-11-12T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     },
     {
       "id": "a633b6a6cf6be13e",
@@ -563,18 +552,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zdlg1ZmdPTWJoZjdCamVrM0xLSnNUQW52QXZ4ZjFGMXFPTE5ZUXJMMGVORVFEb1A0N0JMUzdSS0JGblo1QTRsYVR3TjBKX2hJRjNyc1dsXzNrOXQwRE8tQ3lwRU1BRUlhdVB5VkJETHJGMW1ObUN6cg?oc=5",
       "publishedAt": "2026-11-12T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-10T22:57:24.307Z"
-    },
-    {
-      "id": "9f13c50e2d5cd4a1",
-      "feed": "fda-recalls",
-      "source": "FDA recall notice",
-      "kind": "agency-notice",
-      "title": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/prime-food-processing-llc-issues-safety-warning-regarding-two-uneviscerated-dried-fish-products",
-      "publishedAt": "2026-11-11T00:11:00.000Z",
-      "excerpt": "Brooklyn, NY – Prime Food Processing LLC is voluntarily recalling 200 cases of Dried Croaker Fish under 2 different Item numbers because the products were not adequately eviscerated. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostr",
-      "fetchedAt": "2026-12-10T22:57:24.305Z"
+      "fetchedAt": "2026-12-11T15:16:57.414Z"
     }
   ]
 }
