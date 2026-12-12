@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-10T22:57:25.642Z",
+  "generatedAt": "2026-12-12T09:42:16.883Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-03",
-  "windowTo": "2026-12-10",
+  "windowFrom": "2026-12-05",
+  "windowTo": "2026-12-12",
   "paragraphs": [
-    "An ongoing Salmonella outbreak linked to raw oysters continues to affect consumers across 16 states, with 37 cases and 9 hospitalizations reported as of December 7 [1]. The contaminated oysters were distributed from Little Wicomico Oyster Company in Virginia and may have reached additional states beyond those initially identified [19].",
-    "Blue Chip Group is recalling Augason Farms Vegetable Medley canned vegetables sold at stores including Walmart because they may contain undeclared wheat allergen [5][23]. Sunflower Food Company is recalling Rabbit Creek brand Butterscotch Cookie Mix due to possible undeclared peanuts [3][24]. Amylu Foods is alerting consumers about its Organic Chicken Sausages Sweet Italian product sold in North Carolina due to misbranding and undeclared allergens [2].",
-    "Post Consumer Brands is recalling 22 varieties of cereal products, including some sold under Walmart's Great Value and Malt-O-Meal brands, because of consumer complaints about choking hazards and dental injuries [4][25]. Additionally, Raw Shrooms is recalling all Rest Blend Gummies because they contain Amanita muscaria, an unauthorized and potentially poisonous substance [6]. Novacab S.A.P.I. de C.V. is recalling multiple cake products due to possible Listeria monocytogenes contamination [7]. The USDA is investigating a botulism outbreak but has not released details about the implicated product as of December 7 [22]."
+    "A Salmonella outbreak linked to raw oysters remains open with 37 cases across 16 states and 9 hospitalizations as of December 7 [1]. The oysters came from Little Wicomico Oyster Company in Virginia and were distributed to 16 states [24].",
+    "Hanscomb & Marra Inc. DBA San Francisco Herb Company is recalling Yellow Dock Root due to potential Salmonella contamination [2]. Iyasa Holistics LLC is recalling Organic Neem Leaf Powder sold on Amazon.com, Walmart.com, eBay.com, and Etsy.com for the same reason [8]. Nuwati Herbals is recalling Toxaway Tea distributed in Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee due to potential Salmonella [9]. Zenith Foods LLC is recalling two dried seafood products—BAKREU Dried Taranka with Caviar and BAKREU Dried Goby—distributed nationwide because they were improperly eviscerated [3][4]. Sunflower Food Company is recalling Rabbit Creek Premium Butterscotch Cookie Mix for undeclared peanuts, posing a risk to those with peanut allergies [5]. Post Consumer Brands is recalling select cereal products due to a potential choking hazard [6]."
   ],
   "sources": [
     {
@@ -19,14 +18,30 @@
     },
     {
       "n": 2,
-      "kind": "recall",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
-      "source": "USDA FSIS recall notice",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due",
-      "publishedAt": "2026-12-04"
+      "kind": "agency-notice",
+      "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "publishedAt": "2026-12-11T21:35:00.000Z"
     },
     {
       "n": 3,
+      "kind": "agency-notice",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+      "publishedAt": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "n": 4,
+      "kind": "agency-notice",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+      "publishedAt": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "n": 5,
       "kind": "agency-notice",
       "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
       "source": "FDA recall notice",
@@ -34,7 +49,7 @@
       "publishedAt": "2026-12-07T05:00:00.000Z"
     },
     {
-      "n": 4,
+      "n": 6,
       "kind": "agency-notice",
       "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
       "source": "FDA recall notice",
@@ -42,74 +57,34 @@
       "publishedAt": "2026-12-07T05:00:00.000Z"
     },
     {
-      "n": 5,
-      "kind": "agency-notice",
-      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-      "publishedAt": "2026-12-04T05:00:00.000Z"
+      "n": 8,
+      "kind": "news",
+      "title": "Organic Neem Leaf Powder recalled because of Salmonella contamination",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/organic-neem-leaf-powder-recalled-because-of-salmonella-contamination/",
+      "publishedAt": "2026-12-12T02:54:09.000Z"
     },
     {
-      "n": 6,
-      "kind": "agency-notice",
-      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-      "publishedAt": "2026-12-03T21:04:00.000Z"
+      "n": 9,
+      "kind": "news",
+      "title": "Tea recalled because of Salmonella contamination",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/tea-recalled-because-of-salmonella-contamination/",
+      "publishedAt": "2026-12-12T02:42:58.000Z"
     },
     {
-      "n": 7,
-      "kind": "agency-notice",
-      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-      "publishedAt": "2026-12-03T05:00:00.000Z"
-    },
-    {
-      "n": 19,
+      "n": 24,
       "kind": "news",
       "title": "More patients identified in outbreak from oysters distributed to 16 states",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
       "publishedAt": "2026-12-08T05:03:00.000Z"
-    },
-    {
-      "n": 22,
-      "kind": "news",
-      "title": "USDA investigating botulism outbreak; fails to reveal any information",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/usda-investigating-botulism-outbreak-fails-to-reveal-any-information/",
-      "publishedAt": "2026-12-08T04:22:10.000Z"
-    },
-    {
-      "n": 23,
-      "kind": "news",
-      "title": "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/canned-vegetables-some-sold-at-walmart-recalled-because-of-undeclared-wheat/",
-      "publishedAt": "2026-12-08T02:34:43.000Z"
-    },
-    {
-      "n": 24,
-      "kind": "news",
-      "title": "Butterschotch cookie mix recalled because of undeclared peanuts",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/butterschotch-cookie-mix-recalled-because-of-undeclared-peanuts/",
-      "publishedAt": "2026-12-08T02:25:12.000Z"
-    },
-    {
-      "n": 25,
-      "kind": "news",
-      "title": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/post-recalling-22-varieties-of-cereal-including-walmart-brand-because-of-choking-dental-injury-complaints/",
-      "publishedAt": "2026-12-08T01:59:28.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 5710,
-    "outputTokens": 752
+    "inputTokens": 5367,
+    "outputTokens": 681
   }
 }
