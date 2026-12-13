@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T09:42:16.883Z",
+  "generatedAt": "2026-12-13T21:48:59.643Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-05",
-  "windowTo": "2026-12-12",
+  "windowFrom": "2026-12-06",
+  "windowTo": "2026-12-13",
   "paragraphs": [
-    "A Salmonella outbreak linked to raw oysters remains open with 37 cases across 16 states and 9 hospitalizations as of December 7 [1]. The oysters came from Little Wicomico Oyster Company in Virginia and were distributed to 16 states [24].",
-    "Hanscomb & Marra Inc. DBA San Francisco Herb Company is recalling Yellow Dock Root due to potential Salmonella contamination [2]. Iyasa Holistics LLC is recalling Organic Neem Leaf Powder sold on Amazon.com, Walmart.com, eBay.com, and Etsy.com for the same reason [8]. Nuwati Herbals is recalling Toxaway Tea distributed in Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee due to potential Salmonella [9]. Zenith Foods LLC is recalling two dried seafood products—BAKREU Dried Taranka with Caviar and BAKREU Dried Goby—distributed nationwide because they were improperly eviscerated [3][4]. Sunflower Food Company is recalling Rabbit Creek Premium Butterscotch Cookie Mix for undeclared peanuts, posing a risk to those with peanut allergies [5]. Post Consumer Brands is recalling select cereal products due to a potential choking hazard [6]."
+    "An outbreak of Salmonella Telelkebir linked to raw oysters remains ongoing, with 37 cases across 16 states and 9 hospitalizations reported as of December 7 [1]. Hanscomb & Marra Inc. DBA San Francisco Herb Company is recalling 226 one-pound packages of Yellow Dock Root due to potential Salmonella contamination [2]. Zenith Foods LLC of Staten Island, New York is recalling two products distributed nationwide: 250 g packages of \"BAKREU Dried Goby\" and 1.13 lb packages of \"BAKREU Dried Taranka with Caviar,\" both found to be improperly eviscerated [3][4].",
+    "Iyasa Holistics LLC is recalling 8-ounce packages of Organic Neem Leaf Powder sold online through Amazon, Walmart, eBay, and Etsy due to potential Salmonella contamination [10]. Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea distributed to Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee via Amazon due to potential Salmonella contamination [11]. Sunflower Food Company is recalling Rabbit Creek brand Butterscotch Cookie Mix due to undeclared peanuts [5]. Post Consumer Brands is recalling select cereal products due to a potential choking hazard [6]."
   ],
   "sources": [
     {
@@ -27,17 +27,17 @@
     {
       "n": 3,
       "kind": "agency-notice",
-      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
       "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "publishedAt": "2026-12-09T05:00:00.000Z"
     },
     {
       "n": 4,
       "kind": "agency-notice",
-      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
       "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
       "publishedAt": "2026-12-09T05:00:00.000Z"
     },
     {
@@ -57,7 +57,7 @@
       "publishedAt": "2026-12-07T05:00:00.000Z"
     },
     {
-      "n": 8,
+      "n": 10,
       "kind": "news",
       "title": "Organic Neem Leaf Powder recalled because of Salmonella contamination",
       "source": "Food Safety News",
@@ -65,26 +65,18 @@
       "publishedAt": "2026-12-12T02:54:09.000Z"
     },
     {
-      "n": 9,
+      "n": 11,
       "kind": "news",
       "title": "Tea recalled because of Salmonella contamination",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/tea-recalled-because-of-salmonella-contamination/",
       "publishedAt": "2026-12-12T02:42:58.000Z"
-    },
-    {
-      "n": 24,
-      "kind": "news",
-      "title": "More patients identified in outbreak from oysters distributed to 16 states",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
-      "publishedAt": "2026-12-08T05:03:00.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 5367,
-    "outputTokens": 681
+    "inputTokens": 5283,
+    "outputTokens": 719
   }
 }

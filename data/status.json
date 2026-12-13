@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T04:34:32.602Z",
+  "generatedAt": "2026-12-13T21:48:32.355Z",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-13T04:34:32.686Z",
+      "fetchedAt": "2026-12-13T21:48:32.429Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -13,7 +13,7 @@
     "cdc-active-counts": {
       "name": "CDC active multistate investigation counts",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-13T04:34:57.096Z",
+      "fetchedAt": "2026-12-13T21:48:55.176Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-09",
@@ -22,7 +22,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-13T04:34:57.823Z",
+      "fetchedAt": "2026-12-13T21:48:55.602Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-02",
@@ -31,7 +31,7 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-13T04:35:02.324Z",
+      "fetchedAt": "2026-12-13T21:48:57.872Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-04",
@@ -40,7 +40,7 @@
     "news-foodsafetynews": {
       "name": "Food Safety News",
       "url": "https://www.foodsafetynews.com/feed/",
-      "fetchedAt": "2026-12-13T04:35:02.925Z",
+      "fetchedAt": "2026-12-13T21:48:58.347Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -49,7 +49,7 @@
     "news-fda-recalls": {
       "name": "FDA recall notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
-      "fetchedAt": "2026-12-13T04:35:02.926Z",
+      "fetchedAt": "2026-12-13T21:48:58.347Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -58,7 +58,7 @@
     "news-fda-outbreaks": {
       "name": "FDA outbreak notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
-      "fetchedAt": "2026-12-13T04:35:02.927Z",
+      "fetchedAt": "2026-12-13T21:48:58.348Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -67,7 +67,7 @@
     "news-fda-press": {
       "name": "FDA press release",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "fetchedAt": "2026-12-13T04:35:02.928Z",
+      "fetchedAt": "2026-12-13T21:48:58.349Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -76,7 +76,7 @@
     "news-google-news": {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=%22foodborne+outbreak%22+OR+%22food+recall%22&hl=en-US&gl=US&ceid=US:en",
-      "fetchedAt": "2026-12-13T04:35:02.928Z",
+      "fetchedAt": "2026-12-13T21:48:58.349Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
