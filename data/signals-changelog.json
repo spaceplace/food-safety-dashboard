@@ -1,6 +1,376 @@
 {
-  "generatedAt": "2026-12-14T14:20:41.573Z",
+  "generatedAt": "2026-12-15T14:01:29.408Z",
   "entries": [
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100394",
+      "slug": "fda-100394",
+      "title": "The H.T. Hackney Company recalls Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100349",
+      "slug": "fda-100349",
+      "title": "SK Food Group recalls Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 co…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100464",
+      "slug": "fda-100464",
+      "title": "Van-Lang Enterprises, Inc. recalls Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 co…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100386",
+      "slug": "fda-100386",
+      "title": "SIMPLOT GLOBAL FOOD LLC recalls Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly b…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100336",
+      "slug": "fda-100336",
+      "title": "Family Farmstead Dairy, LLC recalls a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 10…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100437",
+      "slug": "fda-100437",
+      "title": "Advanced Nutritional Supplements LLC recalls United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, F…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100288",
+      "slug": "fda-100288",
+      "title": "Pioneer Frozen Foods, LLC recalls 120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK B…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100317",
+      "slug": "fda-100317",
+      "title": "Armanino Foods of Distinction, Inc. recalls Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Ro…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "added",
+      "id": "fda:100342",
+      "slug": "fda-100342",
+      "title": "Buddy's Kitchen Inc recalls Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Kee…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:100193",
+      "slug": "fda-100193",
+      "title": "WinCo Foods LLC recalls WinCo Foods Hoagie Rolls, 6 rolls/bag. Product is packaged in clear plastic bag with red…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-11"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:100010",
+      "slug": "fda-100010",
+      "title": "GIAS FOOD INC. recalls Lemon Alfredo Fettuccine packed in a yellow plastic sealed bag with pink and black letter…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-08"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:99853",
+      "slug": "fda-99853",
+      "title": "GIAS FOOD INC. recalls Lemon Alfredo Fettuccine packed in a yellow plastic sealed bag with pink and black letter…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-08"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:99884",
+      "slug": "fda-99884",
+      "title": "WWF Operating Company recalls So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert. 16 o…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Completed"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:99830",
+      "slug": "fda-99830",
+      "title": "FOODS ALIVE INC. recalls Foods Alive organic moringa leaf powder, 8oz pouch, UPC 8 91551 00092 8",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Completed"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:99242",
+      "slug": "fda-99242",
+      "title": "NARA ORGANICS INC recalls a.) nara organics brand; Whole Milk Organic Infant Formula; Milk-based Powder with Iron;…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-10"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:98807",
+      "slug": "fda-98807",
+      "title": "WE R NUTS recalls Uncle Giuseppe's Marketplace Milk Chocolate Bridge Mix, 11 oz Net Wt, packed in clear tam…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-11"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:98780",
+      "slug": "fda-98780",
+      "title": "Hadson (Toko) Trading Co. Inc. recalls Negita Cracker- Shrimp 2.8oz",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-11"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:98424",
+      "slug": "fda-98424",
+      "title": "SLADE GORTON & CO., INC. recalls Wellsley Farms Farm- Raised Atlantic Salmon Net WT. 32 oz. (2 lbs.) 907 g",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-10"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "closed",
+      "id": "fda:97828",
+      "slug": "fda-97828",
+      "title": "Nats Nuts LLC recalls Nat's Nuts Cinnamon Whiskey Pecans, 4 oz.",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-09"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-15T14:01:29.408Z",
+      "change": "removed",
+      "id": "fda:99582",
+      "slug": "fda-99582",
+      "title": "Lexunder Inc recalls Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": "No longer returned by the source"
+    },
     {
       "at": "2026-12-08T02:11:40.745Z",
       "change": "added",

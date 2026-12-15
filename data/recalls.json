@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T14:20:41.573Z",
+  "generatedAt": "2026-12-15T14:01:29.408Z",
   "sources": {
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-14T14:21:12.839Z",
+      "fetchedAt": "2026-12-15T14:02:03.294Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-02",
-      "itemCount": 2747
+      "upstreamUpdated": "2026-12-09",
+      "itemCount": 2755
     },
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-14T14:21:17.256Z",
+      "fetchedAt": "2026-12-15T14:02:07.164Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-04",
@@ -21,6 +21,331 @@
     }
   },
   "items": [
+    {
+      "id": "fda:100394",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=The%20H.T.%20Hackney%20Company",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100394",
+      "title": "The H.T. Hackney Company recalls Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "firm": "The H.T. Hackney Company",
+      "product": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "products": [
+        "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "flour",
+        "nuts",
+        "baked goods"
+      ],
+      "reason": "Foreign object: potential metal shavings",
+      "reasonCategory": "foreign-material",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "MI, IL, KY, MO",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-17",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "Telephone",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-11-27",
+      "processing": null,
+      "firmLocation": "Indianapolis, IN",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100349",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=SK%20Food%20Group",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100349",
+      "title": "SK Food Group recalls Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 co…",
+      "firm": "SK Food Group",
+      "product": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Ke…",
+      "products": [
+        "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "eggs",
+        "pork",
+        "dairy"
+      ],
+      "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+      "reasonCategory": "listeria",
+      "classification": "Class I",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "One distributor in VA",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-11",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "E-Mail",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-12-01",
+      "processing": null,
+      "firmLocation": "Tolleson, AZ",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100464",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Van-Lang%20Enterprises%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100464",
+      "title": "Van-Lang Enterprises, Inc. recalls Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 co…",
+      "firm": "Van-Lang Enterprises, Inc.",
+      "product": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches…",
+      "products": [
+        "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwiches total per case."
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "eggs",
+        "pork",
+        "dairy",
+        "ready-to-eat meals"
+      ],
+      "reason": "Potential listeria monocytogenes contamination",
+      "reasonCategory": "listeria",
+      "classification": "Class II",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "IL",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-18",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-12-01",
+      "processing": null,
+      "firmLocation": "Countryside, IL",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100386",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=SIMPLOT%20GLOBAL%20FOOD%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100386",
+      "title": "SIMPLOT GLOBAL FOOD LLC recalls Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly b…",
+      "firm": "SIMPLOT GLOBAL FOOD LLC",
+      "product": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5…",
+      "products": [
+        "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5 lb bags per 15 lb case with SKU: 10071179003236 for institutional/food service distribution only (not for retail sale)"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [],
+      "reason": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+      "reasonCategory": "other",
+      "classification": "Class III",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "27 distributors in AL, FL, GA, NC, OK, SC, TN, and TX",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-13",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "E-Mail",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-11-30",
+      "processing": null,
+      "firmLocation": "Boise, ID",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100336",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Family%20Farmstead%20Dairy%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100336",
+      "title": "Family Farmstead Dairy, LLC recalls a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 10…",
+      "firm": "Family Farmstead Dairy, LLC",
+      "product": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 1…",
+      "products": [
+        "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441 b.) FAMILY FARMSTEAD brand RAW SHARP CHEDDAR; AGED 9+ MONTHS; A2/A2; EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 103Fo; Family Farmstead Dairy, LLC 1644 County Highway 39 Worcester, NY 12197; Plant #36-1441"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "dairy"
+      ],
+      "reason": "Product may be contaminated with Listeria monocytogenes.",
+      "reasonCategory": "listeria",
+      "classification": "Class II",
+      "status": "Completed",
+      "states": null,
+      "distributionPattern": "NY, NJ, VT, NH, MA, PA, RI, CT, DE, VA, WV, and TN",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-10",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "Press Release",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-12-03",
+      "processing": null,
+      "firmLocation": "Worcester, NY",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100437",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Advanced%20Nutritional%20Supplements%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100437",
+      "title": "Advanced Nutritional Supplements LLC recalls United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, F…",
+      "firm": "Advanced Nutritional Supplements LLC",
+      "product": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
+      "products": [
+        "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "beverages"
+      ],
+      "reason": "Product contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+      "reasonCategory": "other",
+      "classification": null,
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "Nationwide via internet sales. Products were also sold via their retail store.",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-24",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": null,
+      "processing": null,
+      "firmLocation": "Harrisburg, PA",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100288",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Pioneer%20Frozen%20Foods%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100288",
+      "title": "Pioneer Frozen Foods, LLC recalls 120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK B…",
+      "firm": "Pioneer Frozen Foods, LLC",
+      "product": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS Conestoga (CHG) CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BIS…",
+      "products": [
+        "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS Conestoga (CHG) CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BISCUIT 144/2.25 OZ EL FRMS S SPLT BKD BISC Ellington Farms (BEK) ELLINGTON FARMS SIMPLE SPLIT BISCUIT 144/2.4 OZ SYS BKRSC RDY SPLT WFL BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE READY SPLIT WAFFLE BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GH SS BM BKD BISC Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK PREPAKED BISCUIT 90/2.75 OZ GH GLD FLK SS BISC Golden Harvest GOLDEN HARVEST GOLDEN FLAKE SIMPLE SPLIT BISCUIT 75/3 OZ. CL BTR S-SPT BM BISC Chef's Line (US Foods) CHEF'S LINE BUTTER SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE Wendy's W WENDY'S PREBAKED BISCUIT BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC Sysco SYSCO IMPERIAL BUTTERMILK BISCUIT 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE BUTTERMILK READY SPLIT BISCUIT 90/3.17 OZ BISCUIT PARBAKED FROZEN Baker's Source (Sysco) BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC Conestoga (CHG) CONESTOGA SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ. TH PB BISC Tim Horton's TIM HORTON'S PREBAKED BISCUIT 144/2.25 OZ 3\" GH PRBK BISC Golden Harvest GOLDEN HARVEST PREBAKED BISCUIT 144/2.18 OZ 3\" DQ BKD BIS DQ DAIRY QUEEN BAKED BISCUIT 144/2.1 OZ CON BTRMLK BISC Conestoga (CHG) CONESTOGA BUTTERMILK BISCUIT 90/4''GOLDEN HARVEST SS BTMLK BISCUIT Golden Harvest GOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT Gordon Choice (GFS) GORDON FOOD SERVICE SOUTHERN STYLE BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT Gordon Choice (GFS) GORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT Gordon Choice (GFS) GORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS Pioneer (CHG) PIONEER SIMPLE SPLIT WAFLE BISCUIT CASE 120/2.25 OZ SS YELLOW BONNET BKD BIS Yellow Bonnet (SGC) SOUTHERN STYLE YELLOW BONNET BAKED BISCUIT 90/4.0 OZ PIO SS BAKED BISCUIT Pioneer (CHG) PIONEER SIMPLE SPLIT BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BISCUIT Pioneer (CHG) PIONEER SIMPLE SPLIT PREBAKED BISCUIT 120/2.85 OZ PIONEER SS 1851 BM BISCUIT Pioneer (CHG) PIONEER SIMPLE SPLIT 1851 BUTTERMILK BISCUIT 144/2.5 OZ PIONEER SS WFL BISC NEW Pioneer (CHG) PIONEER SIMPLE SPLIT WAFFLE BISCUIT NEW 120/2.1 OZ CON BKD BISC Conestoga (CHG) CONESTOGA BAKED BISCUIT 144/2.25 OZ CON SIMPLE SPLT BKD BISC Conestoga (CHG) CONESTOGA SIMPLE SPLIT BAKED BISCUIT 90/3.0 OZ CON SIMP SPLIT BKD BISC Conestoga (CHG) CONESTOGA SIMPLE SPLIT BAKED BISCUIT 210/1.8 OZ CON BKD BISC Conestoga (CHG) CONESTOGA BAKED BISCUIT 144/2.25 OZ CHAMPS SS BISC Champs (PFS Brands) CHAMPS SIMPLE SPLIT BISCUIT 90/3.0 OZ GH PRBKD BISC Golden Harvest GOLDEN HARVEST PREBAKED BISCUIT 90/3.0 OZ WH SS BKD BISC Waffle House WAFFLE HOUSE SIMPLE SPLIT BAKED BISCUIT 120/2.1 OZ SYS BKR SRC BTRMLK BKD BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE BUTTERMILK BAKED BISCUIT 144/2.25 OZ SYS BKR SRC RDY SPL BKD BISC Baker's Source (Sysco) SYSCO BAKER'S SOURCE READY SPLIT BAKED BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC 144/2.25 OZ GH SS BM BKD BISC 90/2.75 OZ GH GLD FLK SS BISC 75/3 OZ. CL BTR S-SPT BM BISC 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC 90/3.17 OZ BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC 144/2.25 OZ. TH PB BISC 144/2.25 OZ 3\" GH PRBK BISC 144/2.18 OZ 3\" DQ BKD BIS 144/2.1 OZ CON BTRMLK BISC 90/4''GOLDEN HARVEST SS BTMLK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS 120/2.25 OZ SS YELLOW BONNET BKD BIS 90/4.0 OZ PIO SS BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BIS"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "dairy"
+      ],
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "reasonCategory": "listeria",
+      "classification": "Class I",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "FL, TN, GA",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-03",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "E-Mail",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-12-03",
+      "processing": null,
+      "firmLocation": "Dallas, TX",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100317",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Armanino%20Foods%20of%20Distinction%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100317",
+      "title": "Armanino Foods of Distinction, Inc. recalls Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Ro…",
+      "firm": "Armanino Foods of Distinction, Inc.",
+      "product": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), G…",
+      "products": [
+        "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), Garlic, Water, Parsley, Salt, Sugar, Spices, Xanthan Gum, Nisin. Allergen Alert: Contains Milk NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018073 Basil Pesto with Nuts ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Basil, Water, Olive Oil, Canola Oil, Parmesan Cheese (pasteurized part-skim cows, milk, cheese cultures, salt, enzymes), Garlic, Pine Nuts, Saltt, Citric Acid, Xanthan Gum. Allergen Alert: Contains Milk and Tree Nuts. NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018561 ---Cartons/cases (secondary packaging)--- Stick on Label: BASIL PESTO WITH NUTS UPC: 10041622018568 Cartons/cases: 3/30 oz. CONTAINERS Armanino Brand MFG. BY: ARMANINO FOODS OF DISTINCTION, INC., HAYWARD, CA 94544"
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "herbs",
+        "dairy",
+        "nuts",
+        "beverages"
+      ],
+      "reason": "Undeclared tree nuts (pine nuts).",
+      "reasonCategory": "undeclared-allergen",
+      "classification": "Class I",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "Domestic: CA, IL, TX. Foreign: Not applicable.",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-06",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "Letter",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-12-01",
+      "processing": null,
+      "firmLocation": "Hayward, CA",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
+    {
+      "id": "fda:100342",
+      "agency": "FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Buddy's%20Kitchen%20Inc",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100342",
+      "title": "Buddy's Kitchen Inc recalls Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Kee…",
+      "firm": "Buddy's Kitchen Inc",
+      "product": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10722652970070. Packed by: Buddy's Kitchen, Inc. Burnsville, MN 5533…",
+      "products": [
+        "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10722652970070. Packed by: Buddy's Kitchen, Inc. Burnsville, MN 55337."
+      ],
+      "productCount": 1,
+      "category": "human-food",
+      "foodKeys": [
+        "eggs",
+        "pork",
+        "dairy"
+      ],
+      "reason": "Potential Listeria monocytogenes contamination.",
+      "reasonCategory": "listeria",
+      "classification": "Class I",
+      "status": "Ongoing",
+      "states": null,
+      "distributionPattern": "ME",
+      "relatedToOutbreak": null,
+      "recallDate": "2026-11-11",
+      "reportDate": "2026-12-09",
+      "initiatedBy": "Voluntary: Firm initiated",
+      "notificationMethod": "E-Mail",
+      "summary": null,
+      "closedDate": null,
+      "closedYear": null,
+      "agencyUpdatedAt": "2026-12-01",
+      "processing": null,
+      "firmLocation": "Burnsville, MN",
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
+    },
     {
       "id": "fsis:PHA-120222025-001",
       "agency": "FSIS",
@@ -60,7 +385,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:100272",
@@ -93,7 +418,7 @@
       "agencyUpdatedAt": "2026-11-24",
       "processing": null,
       "firmLocation": "Corona, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99809",
@@ -129,7 +454,7 @@
       "agencyUpdatedAt": "2026-11-23",
       "processing": null,
       "firmLocation": "Davie, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100284",
@@ -165,7 +490,7 @@
       "agencyUpdatedAt": "2026-11-24",
       "processing": null,
       "firmLocation": "Rifle, CO",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100384",
@@ -198,7 +523,7 @@
       "agencyUpdatedAt": "2026-11-25",
       "processing": null,
       "firmLocation": "Nashville, IL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100264",
@@ -245,7 +570,7 @@
       "agencyUpdatedAt": "2026-12-01",
       "processing": null,
       "firmLocation": "Berkeley, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100385",
@@ -280,7 +605,7 @@
       "agencyUpdatedAt": "2026-11-25",
       "processing": null,
       "firmLocation": "Shelby Township, MI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100383",
@@ -317,7 +642,7 @@
       "agencyUpdatedAt": "2026-12-03",
       "processing": null,
       "firmLocation": "Batavia, IL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99494",
@@ -352,7 +677,7 @@
       "agencyUpdatedAt": "2026-11-20",
       "processing": null,
       "firmLocation": "West Sacramento, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:029-2026",
@@ -397,7 +722,7 @@
         "Heat Treated - Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:100106",
@@ -433,7 +758,7 @@
       "agencyUpdatedAt": "2026-11-17",
       "processing": null,
       "firmLocation": "Portland, OR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100037",
@@ -470,7 +795,7 @@
       "agencyUpdatedAt": "2026-11-19",
       "processing": null,
       "firmLocation": "San Carlos",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100313",
@@ -505,7 +830,7 @@
       "agencyUpdatedAt": "2026-11-19",
       "processing": null,
       "firmLocation": "Indio, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100345",
@@ -541,7 +866,7 @@
       "agencyUpdatedAt": "2026-11-30",
       "processing": null,
       "firmLocation": "Shanghai",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100167",
@@ -574,7 +899,7 @@
       "agencyUpdatedAt": "2026-11-13",
       "processing": null,
       "firmLocation": "Lakewood, CO",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100180",
@@ -610,7 +935,7 @@
       "agencyUpdatedAt": "2026-11-16",
       "processing": null,
       "firmLocation": "Boring, OR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100266",
@@ -644,7 +969,7 @@
       "agencyUpdatedAt": "2026-11-18",
       "processing": null,
       "firmLocation": "Mansfield, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100275",
@@ -685,7 +1010,7 @@
       "agencyUpdatedAt": "2026-12-01",
       "processing": null,
       "firmLocation": "Kent, WA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100334",
@@ -718,7 +1043,7 @@
       "agencyUpdatedAt": "2026-11-18",
       "processing": null,
       "firmLocation": "La Mirada, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100147",
@@ -753,7 +1078,7 @@
       "agencyUpdatedAt": "2026-11-16",
       "processing": null,
       "firmLocation": "Nash, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:028-2026",
@@ -799,7 +1124,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:100258",
@@ -835,7 +1160,7 @@
       "agencyUpdatedAt": "2026-11-12",
       "processing": null,
       "firmLocation": "Portland, OR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100225",
@@ -870,7 +1195,7 @@
       "agencyUpdatedAt": "2026-11-10",
       "processing": null,
       "firmLocation": "Commerce, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100177",
@@ -906,7 +1231,7 @@
       "agencyUpdatedAt": "2026-11-12",
       "processing": null,
       "firmLocation": "Quakertown, PA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100206",
@@ -942,7 +1267,7 @@
       "agencyUpdatedAt": "2026-11-09",
       "processing": null,
       "firmLocation": "Weldon Spring, MO",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99997",
@@ -977,7 +1302,7 @@
       "agencyUpdatedAt": "2026-11-12",
       "processing": null,
       "firmLocation": "Farmingdale, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100220",
@@ -1010,7 +1335,7 @@
       "agencyUpdatedAt": "2026-11-09",
       "processing": null,
       "firmLocation": "Jamaica, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100316",
@@ -1048,7 +1373,7 @@
       "agencyUpdatedAt": "2026-11-23",
       "processing": null,
       "firmLocation": "Renton, WA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100236",
@@ -1083,7 +1408,7 @@
       "agencyUpdatedAt": "2026-11-09",
       "processing": null,
       "firmLocation": "Kalispell, MT",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:PHA-11142026",
@@ -1128,7 +1453,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:100137",
@@ -1164,7 +1489,7 @@
       "agencyUpdatedAt": "2026-11-05",
       "processing": null,
       "firmLocation": "Worcester, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100089",
@@ -1201,7 +1526,7 @@
       "agencyUpdatedAt": "2026-11-03",
       "processing": null,
       "firmLocation": "Brooklyn, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99783",
@@ -1236,7 +1561,7 @@
       "agencyUpdatedAt": "2026-11-03",
       "processing": null,
       "firmLocation": "North Arlington, NJ",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100138",
@@ -1271,7 +1596,7 @@
       "agencyUpdatedAt": "2026-11-03",
       "processing": null,
       "firmLocation": "Arlington, VA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100230",
@@ -1306,7 +1631,7 @@
       "agencyUpdatedAt": "2026-11-25",
       "processing": null,
       "firmLocation": "Westwood, MA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100144",
@@ -1339,7 +1664,7 @@
       "agencyUpdatedAt": "2026-11-12",
       "processing": null,
       "firmLocation": "Hicksville, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:98489",
@@ -1374,7 +1699,7 @@
       "agencyUpdatedAt": "2026-11-03",
       "processing": null,
       "firmLocation": "McKinney, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100193",
@@ -1393,7 +1718,7 @@
       "reason": "Undeclared Sesame",
       "reasonCategory": "undeclared-allergen",
       "classification": "Class I",
-      "status": "Ongoing",
+      "status": "Terminated",
       "states": null,
       "distributionPattern": "Distributed in CA, ID, MT, NV, OR, UT, and WA.",
       "relatedToOutbreak": null,
@@ -1402,12 +1727,12 @@
       "initiatedBy": "Voluntary: Firm initiated",
       "notificationMethod": "E-Mail",
       "summary": null,
-      "closedDate": null,
-      "closedYear": null,
+      "closedDate": "2026-12-11",
+      "closedYear": "2026",
       "agencyUpdatedAt": "2026-11-05",
       "processing": null,
       "firmLocation": "Boise, ID",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100122",
@@ -1440,7 +1765,7 @@
       "agencyUpdatedAt": "2026-10-30",
       "processing": null,
       "firmLocation": "Bayamon, PR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100223",
@@ -1473,7 +1798,7 @@
       "agencyUpdatedAt": "2026-11-05",
       "processing": null,
       "firmLocation": "Shelby Township, MI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100127",
@@ -1506,7 +1831,7 @@
       "agencyUpdatedAt": "2026-10-30",
       "processing": null,
       "firmLocation": "Garden Grove, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:98760",
@@ -1541,7 +1866,7 @@
       "agencyUpdatedAt": "2026-11-04",
       "processing": null,
       "firmLocation": "Ferndale, MI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100191",
@@ -1574,7 +1899,7 @@
       "agencyUpdatedAt": "2026-11-23",
       "processing": null,
       "firmLocation": "Houston, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:PHA-11062026-01",
@@ -1616,7 +1941,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99914",
@@ -1654,7 +1979,7 @@
       "agencyUpdatedAt": "2026-10-28",
       "processing": null,
       "firmLocation": "Richland, WA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99993",
@@ -1689,7 +2014,7 @@
       "agencyUpdatedAt": "2026-10-23",
       "processing": null,
       "firmLocation": "Arden, NC",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99871",
@@ -1724,7 +2049,7 @@
       "agencyUpdatedAt": "2026-10-23",
       "processing": null,
       "firmLocation": "Boise, ID",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100088",
@@ -1759,7 +2084,7 @@
       "agencyUpdatedAt": "2026-10-30",
       "processing": null,
       "firmLocation": "Bethlehem, CT",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100118",
@@ -1794,7 +2119,7 @@
       "agencyUpdatedAt": "2026-10-23",
       "processing": null,
       "firmLocation": "Poway, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99881",
@@ -1827,7 +2152,7 @@
       "agencyUpdatedAt": "2026-10-28",
       "processing": null,
       "firmLocation": "Douglassville, PA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99495",
@@ -1862,7 +2187,7 @@
       "agencyUpdatedAt": "2026-10-28",
       "processing": null,
       "firmLocation": "Miami, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99961",
@@ -1895,7 +2220,7 @@
       "agencyUpdatedAt": "2026-10-23",
       "processing": null,
       "firmLocation": "Fayetteville, AR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99727",
@@ -2002,7 +2327,7 @@
       "agencyUpdatedAt": "2026-10-20",
       "processing": null,
       "firmLocation": "Vernon, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100060",
@@ -2038,7 +2363,7 @@
       "agencyUpdatedAt": "2026-10-20",
       "processing": null,
       "firmLocation": "Oakland, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100125",
@@ -2073,7 +2398,7 @@
       "agencyUpdatedAt": "2026-10-20",
       "processing": null,
       "firmLocation": "Lodi, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100040",
@@ -2109,7 +2434,7 @@
       "agencyUpdatedAt": "2026-10-22",
       "processing": null,
       "firmLocation": "Casper, WY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100052",
@@ -2144,7 +2469,7 @@
       "agencyUpdatedAt": "2026-10-20",
       "processing": null,
       "firmLocation": "Monrovia, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99944",
@@ -2177,7 +2502,7 @@
       "agencyUpdatedAt": "2026-10-16",
       "processing": null,
       "firmLocation": "Charlottesville, VA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100077",
@@ -2212,7 +2537,7 @@
       "agencyUpdatedAt": "2026-10-22",
       "processing": null,
       "firmLocation": "Spanish Fork, UT",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99958",
@@ -2245,7 +2570,7 @@
       "agencyUpdatedAt": "2026-10-21",
       "processing": null,
       "firmLocation": "Los Angeles, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99985",
@@ -2280,7 +2605,7 @@
       "agencyUpdatedAt": "2026-10-21",
       "processing": null,
       "firmLocation": "Albany, OR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99981",
@@ -2315,7 +2640,7 @@
       "agencyUpdatedAt": "2026-10-19",
       "processing": null,
       "firmLocation": "Cerritos, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:027-2026",
@@ -2362,7 +2687,7 @@
         "Heat Treated - Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:100041",
@@ -2400,7 +2725,7 @@
       "agencyUpdatedAt": "2026-10-15",
       "processing": null,
       "firmLocation": "Saratoga Springs, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99898",
@@ -2435,7 +2760,7 @@
       "agencyUpdatedAt": "2026-10-14",
       "processing": null,
       "firmLocation": "Fort Wayne, IN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100096",
@@ -2470,7 +2795,7 @@
       "agencyUpdatedAt": "2026-10-15",
       "processing": null,
       "firmLocation": "Tampa, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99992",
@@ -2505,7 +2830,7 @@
       "agencyUpdatedAt": "2026-10-15",
       "processing": null,
       "firmLocation": "Long Beach, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100002",
@@ -2541,7 +2866,7 @@
       "agencyUpdatedAt": "2026-10-14",
       "processing": null,
       "firmLocation": "Toa Baja, PR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99966",
@@ -2581,7 +2906,7 @@
       "agencyUpdatedAt": "2026-10-15",
       "processing": null,
       "firmLocation": "Somerville, MA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:026-2026",
@@ -2618,7 +2943,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99933",
@@ -2653,7 +2978,7 @@
       "agencyUpdatedAt": "2026-10-07",
       "processing": null,
       "firmLocation": "Stafford, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100043",
@@ -2693,7 +3018,7 @@
       "agencyUpdatedAt": "2026-10-07",
       "processing": null,
       "firmLocation": "Cincinnati, OH",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99823",
@@ -2736,7 +3061,7 @@
       "agencyUpdatedAt": "2026-10-08",
       "processing": null,
       "firmLocation": "Long Island City, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99872",
@@ -2772,7 +3097,7 @@
       "agencyUpdatedAt": "2026-10-07",
       "processing": null,
       "firmLocation": "Clermont, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99951",
@@ -2808,7 +3133,7 @@
       "agencyUpdatedAt": "2026-10-02",
       "processing": null,
       "firmLocation": "Miami, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99946",
@@ -2841,7 +3166,7 @@
       "agencyUpdatedAt": "2026-10-02",
       "processing": null,
       "firmLocation": "Boise, ID",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99986",
@@ -2882,7 +3207,7 @@
       "agencyUpdatedAt": "2026-10-19",
       "processing": null,
       "firmLocation": "Willows, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99937",
@@ -2915,7 +3240,7 @@
       "agencyUpdatedAt": "2026-10-02",
       "processing": null,
       "firmLocation": "American Canyon, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:100010",
@@ -2934,7 +3259,7 @@
       "reason": "Contamination with Listeria monocytogenes",
       "reasonCategory": "listeria",
       "classification": "Class I",
-      "status": "Ongoing",
+      "status": "Terminated",
       "states": null,
       "distributionPattern": "Retail locations nationwide",
       "relatedToOutbreak": null,
@@ -2943,12 +3268,12 @@
       "initiatedBy": "Voluntary: Firm initiated",
       "notificationMethod": "E-Mail",
       "summary": null,
-      "closedDate": null,
-      "closedYear": null,
+      "closedDate": "2026-12-08",
+      "closedYear": "2026",
       "agencyUpdatedAt": "2026-10-06",
       "processing": null,
       "firmLocation": "New York, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99686",
@@ -2984,7 +3309,7 @@
       "agencyUpdatedAt": "2026-10-06",
       "processing": null,
       "firmLocation": "Las Vegas, NV",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99894",
@@ -3019,7 +3344,7 @@
       "agencyUpdatedAt": "2026-10-06",
       "processing": null,
       "firmLocation": "Millersburg, OH",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99991",
@@ -3052,7 +3377,7 @@
       "agencyUpdatedAt": "2026-10-02",
       "processing": null,
       "firmLocation": "Purchase, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99442",
@@ -3085,7 +3410,7 @@
       "agencyUpdatedAt": "2026-10-07",
       "processing": null,
       "firmLocation": "Austin, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99847",
@@ -3121,7 +3446,7 @@
       "agencyUpdatedAt": "2026-10-06",
       "processing": null,
       "firmLocation": "Orlando, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99887",
@@ -3162,7 +3487,7 @@
       "agencyUpdatedAt": "2026-09-30",
       "processing": null,
       "firmLocation": "Cookeville, TN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99954",
@@ -3195,7 +3520,7 @@
       "agencyUpdatedAt": "2026-09-29",
       "processing": null,
       "firmLocation": "Hauppauge, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99805",
@@ -3228,7 +3553,7 @@
       "agencyUpdatedAt": "2026-09-29",
       "processing": null,
       "firmLocation": "Montgomery, OH",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99735",
@@ -3265,7 +3590,7 @@
       "agencyUpdatedAt": "2026-09-29",
       "processing": null,
       "firmLocation": "Pleasant View, UT",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:98954",
@@ -3300,7 +3625,7 @@
       "agencyUpdatedAt": "2026-09-29",
       "processing": null,
       "firmLocation": "Union Grove, WI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99602",
@@ -3336,7 +3661,7 @@
       "agencyUpdatedAt": "2026-09-29",
       "processing": null,
       "firmLocation": "Houston, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99962",
@@ -3371,7 +3696,7 @@
       "agencyUpdatedAt": "2026-10-01",
       "processing": null,
       "firmLocation": "Dayton, NJ",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99929",
@@ -3407,7 +3732,7 @@
       "agencyUpdatedAt": "2026-09-29",
       "processing": null,
       "firmLocation": "Glendale, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:PHA-10062026-01",
@@ -3453,7 +3778,7 @@
         "Unknown"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:025-2026",
@@ -3499,7 +3824,7 @@
         "Heat Treated - Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99757",
@@ -3536,7 +3861,7 @@
       "agencyUpdatedAt": "2026-10-07",
       "processing": null,
       "firmLocation": "Englewood Cliffs, NJ",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99874",
@@ -3569,7 +3894,7 @@
       "agencyUpdatedAt": "2026-09-22",
       "processing": null,
       "firmLocation": "Austin, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99853",
@@ -3588,7 +3913,7 @@
       "reason": "Contamination with Listeria monocytogenes",
       "reasonCategory": "listeria",
       "classification": "Class I",
-      "status": "Ongoing",
+      "status": "Terminated",
       "states": null,
       "distributionPattern": "Walmart DCs and retail locations nationwide.",
       "relatedToOutbreak": null,
@@ -3597,12 +3922,12 @@
       "initiatedBy": "Voluntary: Firm initiated",
       "notificationMethod": "E-Mail",
       "summary": null,
-      "closedDate": null,
-      "closedYear": null,
+      "closedDate": "2026-12-08",
+      "closedYear": "2026",
       "agencyUpdatedAt": "2026-09-24",
       "processing": null,
       "firmLocation": "New York, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99859",
@@ -3635,7 +3960,7 @@
       "agencyUpdatedAt": "2026-09-22",
       "processing": null,
       "firmLocation": "San Francisco, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99717",
@@ -3669,7 +3994,7 @@
       "agencyUpdatedAt": "2026-09-21",
       "processing": null,
       "firmLocation": "Minneapolis, MN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99884",
@@ -3688,7 +4013,7 @@
       "reason": "Product may contain foreign material: small stones and other hard objects.",
       "reasonCategory": "foreign-material",
       "classification": "Class II",
-      "status": "Ongoing",
+      "status": "Completed",
       "states": null,
       "distributionPattern": "Product was distributed nationwide.",
       "relatedToOutbreak": null,
@@ -3702,7 +4027,7 @@
       "agencyUpdatedAt": "2026-09-22",
       "processing": null,
       "firmLocation": "Louisville, CO",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99842",
@@ -3737,7 +4062,7 @@
       "agencyUpdatedAt": "2026-09-18",
       "processing": null,
       "firmLocation": "Moyie Springs, ID",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99702",
@@ -3772,7 +4097,7 @@
       "agencyUpdatedAt": "2026-09-18",
       "processing": null,
       "firmLocation": "Madison, WI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:024-2026",
@@ -3820,7 +4145,7 @@
         "Thermally Processed - Commercially Sterile"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:023-2026",
@@ -3862,7 +4187,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99737",
@@ -3901,7 +4226,7 @@
       "agencyUpdatedAt": "2026-09-14",
       "processing": null,
       "firmLocation": "Minneapolis, MN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99611",
@@ -3972,7 +4297,7 @@
       "agencyUpdatedAt": "2026-09-15",
       "processing": null,
       "firmLocation": "Salinas, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99594",
@@ -4016,7 +4341,7 @@
       "agencyUpdatedAt": "2026-09-16",
       "processing": null,
       "firmLocation": "Missouri City, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99815",
@@ -4053,7 +4378,7 @@
       "agencyUpdatedAt": "2026-09-17",
       "processing": null,
       "firmLocation": "Brooklyn, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99780",
@@ -4086,7 +4411,7 @@
       "agencyUpdatedAt": "2026-09-15",
       "processing": null,
       "firmLocation": "Mamaroneck, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99744",
@@ -4121,7 +4446,7 @@
       "agencyUpdatedAt": "2026-09-16",
       "processing": null,
       "firmLocation": "Lakewood, NJ",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99803",
@@ -4161,7 +4486,7 @@
       "agencyUpdatedAt": "2026-09-16",
       "processing": null,
       "firmLocation": "Connelly Springs, NC",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99572",
@@ -4198,7 +4523,7 @@
       "agencyUpdatedAt": "2026-09-16",
       "processing": null,
       "firmLocation": "Madison, WI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99869",
@@ -4231,7 +4556,7 @@
       "agencyUpdatedAt": "2026-10-06",
       "processing": null,
       "firmLocation": "Chicago, IL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99841",
@@ -4266,7 +4591,7 @@
       "agencyUpdatedAt": "2026-09-17",
       "processing": null,
       "firmLocation": "Miami Gardens, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99830",
@@ -4285,7 +4610,7 @@
       "reason": "Potential Salmonella contamination",
       "reasonCategory": "salmonella",
       "classification": "Class I",
-      "status": "Ongoing",
+      "status": "Completed",
       "states": null,
       "distributionPattern": "Nationwide US and UAE. The recalled organic moringa leaf powder was distributed nationwide in retail stores and through online sellers including but not limited to www.foodsalive.com.",
       "relatedToOutbreak": null,
@@ -4299,7 +4624,7 @@
       "agencyUpdatedAt": "2026-09-11",
       "processing": null,
       "firmLocation": "Angola, IN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99755",
@@ -4339,7 +4664,7 @@
       "agencyUpdatedAt": "2026-09-15",
       "processing": null,
       "firmLocation": "Boonville, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99831",
@@ -4374,7 +4699,7 @@
       "agencyUpdatedAt": "2026-09-16",
       "processing": null,
       "firmLocation": "San Carlos, N/A",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:022-2026",
@@ -4434,7 +4759,7 @@
         "Raw - Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99684",
@@ -4467,7 +4792,7 @@
       "agencyUpdatedAt": "2026-09-04",
       "processing": null,
       "firmLocation": "Totowa, NJ",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99675",
@@ -4503,7 +4828,7 @@
       "agencyUpdatedAt": "2026-09-10",
       "processing": null,
       "firmLocation": "Los Angeles, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99636",
@@ -4539,7 +4864,7 @@
       "agencyUpdatedAt": "2026-09-04",
       "processing": null,
       "firmLocation": "Etobicoke",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99822",
@@ -4572,7 +4897,7 @@
       "agencyUpdatedAt": "2026-09-14",
       "processing": null,
       "firmLocation": "Cookeville, TN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99682",
@@ -4605,7 +4930,7 @@
       "agencyUpdatedAt": "2026-09-09",
       "processing": null,
       "firmLocation": "North Canton, OH",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99646",
@@ -4647,7 +4972,7 @@
       "agencyUpdatedAt": "2026-08-28",
       "processing": null,
       "firmLocation": "Bronx, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99548",
@@ -4683,7 +5008,7 @@
       "agencyUpdatedAt": "2026-09-02",
       "processing": null,
       "firmLocation": "North Chesterfield, VA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99508",
@@ -4721,7 +5046,7 @@
       "agencyUpdatedAt": "2026-09-02",
       "processing": null,
       "firmLocation": "Brooklyn, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99368",
@@ -4756,7 +5081,7 @@
       "agencyUpdatedAt": "2026-09-02",
       "processing": null,
       "firmLocation": "Sacramento, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99638",
@@ -4792,7 +5117,7 @@
       "agencyUpdatedAt": "2026-08-28",
       "processing": null,
       "firmLocation": "Sunbury, PA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99615",
@@ -4825,40 +5150,7 @@
       "agencyUpdatedAt": "2026-09-02",
       "processing": null,
       "firmLocation": "Laval, N/A",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
-    },
-    {
-      "id": "fda:99582",
-      "agency": "FDA",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Lexunder%20Inc",
-      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:99582",
-      "title": "Lexunder Inc recalls Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb",
-      "firm": "Lexunder Inc",
-      "product": "Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb",
-      "products": [
-        "Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb"
-      ],
-      "productCount": 1,
-      "category": "human-food",
-      "foodKeys": [],
-      "reason": "Contaminated with Salmonella",
-      "reasonCategory": "salmonella",
-      "classification": "Class I",
-      "status": "Ongoing",
-      "states": null,
-      "distributionPattern": "AK, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, IL, IN, KY, LA, MA, MD, MI, MN, MO, MS, NC, NE, NH, NJ, NV, NY, OH, OK, OR, PA, RI, SC, TN, TX, UT, VA, VI, WA, WI, WV, and U.S. Virgin Islands.",
-      "relatedToOutbreak": null,
-      "recallDate": "2026-08-07",
-      "reportDate": "2026-09-09",
-      "initiatedBy": "Voluntary: Firm initiated",
-      "notificationMethod": "Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit",
-      "summary": null,
-      "closedDate": null,
-      "closedYear": null,
-      "agencyUpdatedAt": "2026-08-28",
-      "processing": null,
-      "firmLocation": "Brooklyn, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99656",
@@ -4898,7 +5190,7 @@
       "agencyUpdatedAt": "2026-08-28",
       "processing": null,
       "firmLocation": "Montauk, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99587",
@@ -4932,7 +5224,7 @@
       "agencyUpdatedAt": "2026-08-28",
       "processing": null,
       "firmLocation": "Houston, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99644",
@@ -4965,7 +5257,7 @@
       "agencyUpdatedAt": "2026-08-28",
       "processing": null,
       "firmLocation": "Batavia, OH",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:021-2026",
@@ -5010,7 +5302,7 @@
         "Heat Treated - Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:019-020-2026",
@@ -5062,7 +5354,7 @@
         "Products with Secondary Inhibitors - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99571",
@@ -5095,7 +5387,7 @@
       "agencyUpdatedAt": "2026-08-21",
       "processing": null,
       "firmLocation": "Honolulu, HI",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99424",
@@ -5131,7 +5423,7 @@
       "agencyUpdatedAt": "2026-08-21",
       "processing": null,
       "firmLocation": "Union City, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99716",
@@ -5173,7 +5465,7 @@
       "agencyUpdatedAt": "2026-08-26",
       "processing": null,
       "firmLocation": "Laurel, MD",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99616",
@@ -5206,7 +5498,7 @@
       "agencyUpdatedAt": "2026-12-03",
       "processing": null,
       "firmLocation": "Oakland, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99690",
@@ -5242,7 +5534,7 @@
       "agencyUpdatedAt": "2026-08-26",
       "processing": null,
       "firmLocation": "Savage, MD",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99493",
@@ -5280,7 +5572,7 @@
       "agencyUpdatedAt": "2026-08-26",
       "processing": null,
       "firmLocation": "Arlington, VA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99605",
@@ -5315,7 +5607,7 @@
       "agencyUpdatedAt": "2026-09-08",
       "processing": null,
       "firmLocation": "Broomfield, CO",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99575",
@@ -5350,7 +5642,7 @@
       "agencyUpdatedAt": "2026-08-27",
       "processing": null,
       "firmLocation": "Austin, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99695",
@@ -5385,7 +5677,7 @@
       "agencyUpdatedAt": "2026-08-21",
       "processing": null,
       "firmLocation": "Ravenna, OH",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99619",
@@ -5420,7 +5712,7 @@
       "agencyUpdatedAt": "2026-09-04",
       "processing": null,
       "firmLocation": "Lancaster, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99538",
@@ -5455,7 +5747,7 @@
       "agencyUpdatedAt": "2026-08-26",
       "processing": null,
       "firmLocation": "Hauppauge, NY",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99642",
@@ -5492,7 +5784,7 @@
       "agencyUpdatedAt": "2026-09-16",
       "processing": null,
       "firmLocation": "Iowa City, IA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99640",
@@ -5538,7 +5830,7 @@
       "agencyUpdatedAt": "2026-08-20",
       "processing": null,
       "firmLocation": "Austin, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99434",
@@ -5577,7 +5869,7 @@
       "agencyUpdatedAt": "2026-08-14",
       "processing": null,
       "firmLocation": "Ridgefield, CT",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99542",
@@ -5615,7 +5907,7 @@
       "agencyUpdatedAt": "2026-08-18",
       "processing": null,
       "firmLocation": "Lakeland, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99580",
@@ -5652,7 +5944,7 @@
       "agencyUpdatedAt": "2026-08-14",
       "processing": null,
       "firmLocation": "Reno, NV",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99663",
@@ -5687,7 +5979,7 @@
       "agencyUpdatedAt": "2026-08-19",
       "processing": null,
       "firmLocation": "Skowhegan, ME",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99639",
@@ -5722,7 +6014,7 @@
       "agencyUpdatedAt": "2026-08-19",
       "processing": null,
       "firmLocation": "Portland, OR",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99635",
@@ -5757,7 +6049,7 @@
       "agencyUpdatedAt": "2026-08-20",
       "processing": null,
       "firmLocation": "Dallas, TX",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99618",
@@ -5790,7 +6082,7 @@
       "agencyUpdatedAt": "2026-08-18",
       "processing": null,
       "firmLocation": "Arlington, VA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99650",
@@ -5825,7 +6117,7 @@
       "agencyUpdatedAt": "2026-08-20",
       "processing": null,
       "firmLocation": "Bartlett, IL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99569",
@@ -5860,7 +6152,7 @@
       "agencyUpdatedAt": "2026-08-18",
       "processing": null,
       "firmLocation": "San Diego, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:018-2026",
@@ -5905,7 +6197,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fda:99479",
@@ -5942,7 +6234,7 @@
       "agencyUpdatedAt": "2026-08-12",
       "processing": null,
       "firmLocation": "N Manchester, IN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99453",
@@ -5997,7 +6289,7 @@
       "agencyUpdatedAt": "2026-08-27",
       "processing": null,
       "firmLocation": "Doctor Mora",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99097",
@@ -6033,7 +6325,7 @@
       "agencyUpdatedAt": "2026-08-12",
       "processing": null,
       "firmLocation": "Allentown, PA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99540",
@@ -6068,7 +6360,7 @@
       "agencyUpdatedAt": "2026-08-07",
       "processing": null,
       "firmLocation": "Diamond Bar, CA",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99516",
@@ -6103,7 +6395,7 @@
       "agencyUpdatedAt": "2026-08-07",
       "processing": null,
       "firmLocation": "Venice, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99519",
@@ -6136,7 +6428,7 @@
       "agencyUpdatedAt": "2026-08-26",
       "processing": null,
       "firmLocation": "Parkland, FL",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fda:99470",
@@ -6172,7 +6464,7 @@
       "agencyUpdatedAt": "2026-08-27",
       "processing": null,
       "firmLocation": "Noblesville, IN",
-      "fetchedAt": "2026-12-14T14:21:12.839Z"
+      "fetchedAt": "2026-12-15T14:02:03.294Z"
     },
     {
       "id": "fsis:017-2026",
@@ -6213,7 +6505,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:016-2026",
@@ -6256,7 +6548,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-08082026-01",
@@ -6292,7 +6584,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:015-2026",
@@ -6333,7 +6625,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:014-2026",
@@ -6382,7 +6674,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:013-2026",
@@ -6426,7 +6718,7 @@
         "Raw - Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:012-2026",
@@ -6470,7 +6762,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-07302026-01",
@@ -6511,7 +6803,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-07292026-01",
@@ -6554,7 +6846,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:011-2026",
@@ -6597,7 +6889,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:010-2026",
@@ -6636,7 +6928,7 @@
         "Thermally Processed - Commercially Sterile"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-07032026-01",
@@ -6676,7 +6968,7 @@
         "Heat Treated - Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-06252026-02",
@@ -6723,7 +7015,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:009-2026",
@@ -6769,7 +7061,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-06252026-01",
@@ -6810,7 +7102,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:008-2026",
@@ -6849,7 +7141,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:007-2026",
@@ -6892,7 +7184,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-05242026-01",
@@ -6931,7 +7223,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-05092026-01",
@@ -6972,7 +7264,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-05042026-01",
@@ -7013,7 +7305,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-04302026-01",
@@ -7049,7 +7341,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-04092026-01",
@@ -7095,7 +7387,7 @@
         "Raw - Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-04012026-01",
@@ -7133,7 +7425,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-03252026-01",
@@ -7178,7 +7470,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-03232026-01",
@@ -7222,7 +7514,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-03132026-01",
@@ -7262,7 +7554,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:005-2026-EXP",
@@ -7299,7 +7591,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:PHA-03012026-01",
@@ -7340,7 +7632,7 @@
         "Heat Treated - Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:006-2026",
@@ -7377,7 +7669,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:005-2026",
@@ -7416,7 +7708,7 @@
         "Heat Treated - Not Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:004-2026",
@@ -7460,7 +7752,7 @@
         "Raw - Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:003-2026",
@@ -7503,7 +7795,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:002-2026",
@@ -7542,7 +7834,7 @@
         "Raw - Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:001-2026",
@@ -7588,7 +7880,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:042-2025",
@@ -7632,7 +7924,7 @@
         "Raw - Non Intact"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:041-2025",
@@ -7670,7 +7962,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     },
     {
       "id": "fsis:040-2025",
@@ -7713,50 +8005,7 @@
         "Fully Cooked - Not Shelf Stable"
       ],
       "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
-    },
-    {
-      "id": "fsis:039-2025",
-      "agency": "FSIS",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/la-guadalupana-foods-llc-recalls-ready-eat-frozen-tamales-due-misbranding-and",
-      "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "title": "La Guadalupana Foods LLC Recalls Ready-To-Eat Frozen Tamales Due to Misbranding and an Undeclared Allergen",
-      "firm": "La Guadalupana Foods LLC",
-      "product": "10.9-lb. plastic-lined boxes containing 50 frozen tamales and labeled as “La Guadalupana MILD PORK TAMALES Wrapped in Corn Husks,” with pack date “10/07/25” and best buy date “10/08/26” represented o…",
-      "products": [
-        "10.9-lb. plastic-lined boxes containing 50 frozen tamales and labeled as “La Guadalupana MILD PORK TAMALES Wrapped in Corn Husks,” with pack date “10/07/25” and best buy date “10/08/26” represented on the label."
-      ],
-      "productCount": 1,
-      "category": "human-food",
-      "foodKeys": [
-        "pork",
-        "ready-to-eat meals"
-      ],
-      "reason": "Misbranding; Unreported Allergens",
-      "reasonCategory": "undeclared-allergen",
-      "classification": "Class I",
-      "status": "Closed Recall",
-      "states": [
-        "IL",
-        "IA",
-        "OH",
-        "WI"
-      ],
-      "distributionPattern": null,
-      "relatedToOutbreak": false,
-      "recallDate": "2025-12-14",
-      "reportDate": "2025-12-14",
-      "initiatedBy": null,
-      "notificationMethod": null,
-      "summary": "WASHINGTON, Dec. 14, 2025 – La Guadalupana Foods LLC, a Chicago, Ill., establishment, is recalling approximately 2,669 pounds of frozen tamale products due to misbranding and an undeclared allergen, the U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) announced today. The bean, cheese, and jalapeno tamales were mislabeled as mild pork tamales. The product contains cheese (milk), a known allergen, which is not declared on the product label. The fully cooked tamales were produced Oct. 7, 2025. The following product is subject to recall [view labels]: 10.9-lb. plastic-lined boxes containing 50 frozen tamales and labeled as “La Guadalupana MILD PORK TAMALES Wrapped in Corn Husks,” with pack date “10/07/25” and best buy date “10/08/26” represented on the label. The product subject to recall bears establishment number “EST. 21094” inside the USDA mark of inspection. These items were shipped to restaurant and retail locations in Illinois, Iowa, Ohio, and Wisconsin. The problem was discovered when a restaurant notified the establishment that they had identified bean, cheese, and jalapeno tamales that had been mislabeled as pork tamales. There have been no confirmed reports of adverse reactions due to consumption of these products. Anyone concerned about a reaction should contact a healthcare provider. FSIS is concerned that some product may be in restaurant and consumer refrigerators or freezers. Consumers are urged not to eat this product; these items should be thrown away or returned to the place of purchase. FSIS routinely conducts recall effectiveness checks to verify recalling firms notify their customers of the recall and that steps are taken to make certain that the product is no longer available to consumers. When available, the retail distribution lists will be posted on the FSIS website at www.fsis.usda.gov/recalls. Consumers and members of the media with questions about the recall may contact La Guadalupana Foods (doing business as Auth…",
-      "closedDate": null,
-      "closedYear": "2026",
-      "agencyUpdatedAt": "2026-03-03",
-      "processing": [
-        "Fully Cooked - Not Shelf Stable"
-      ],
-      "firmLocation": null,
-      "fetchedAt": "2026-12-14T14:21:17.256Z"
+      "fetchedAt": "2026-12-15T14:02:07.164Z"
     }
   ]
 }

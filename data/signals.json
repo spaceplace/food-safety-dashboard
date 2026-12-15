@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T14:20:41.573Z",
+  "generatedAt": "2026-12-15T14:01:29.408Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-14T14:20:41.624Z",
+      "fetchedAt": "2026-12-15T14:01:29.492Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,16 +15,16 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-14T14:21:12.839Z",
+      "fetchedAt": "2026-12-15T14:02:03.294Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-02",
-      "itemCount": 2747
+      "upstreamUpdated": "2026-12-09",
+      "itemCount": 2755
     },
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-14T14:21:17.256Z",
+      "fetchedAt": "2026-12-15T14:02:07.164Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-04",
@@ -32,6 +32,734 @@
     }
   },
   "items": [
+    {
+      "id": "fda:100288",
+      "slug": "fda-100288",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100288",
+      "title": "Pioneer Frozen Foods, LLC recalls 120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK B…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Pioneer%20Frozen%20Foods%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100288",
+      "firm": "Pioneer Frozen Foods, LLC",
+      "product": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS Conestoga (CHG) CONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BIS…",
+      "productCategory": "dairy",
+      "foodKeys": [
+        "dairy"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "FL",
+          "GA",
+          "TN"
+        ],
+        "stateCount": 3,
+        "international": false,
+        "description": "FL, TN, GA"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-03",
+        "reported": "2026-12-09",
+        "updated": "2026-12-03",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential to be contaminated with Listeria monocytogenes",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100317",
+      "slug": "fda-100317",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100317",
+      "title": "Armanino Foods of Distinction, Inc. recalls Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Ro…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Armanino%20Foods%20of%20Distinction%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100317",
+      "firm": "Armanino Foods of Distinction, Inc.",
+      "product": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), G…",
+      "productCategory": "nuts-and-seeds",
+      "foodKeys": [
+        "herbs",
+        "dairy",
+        "nuts",
+        "beverages"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Tree nuts",
+          "group": "allergen"
+        },
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CA",
+          "IL",
+          "TX"
+        ],
+        "stateCount": 3,
+        "international": false,
+        "description": "Domestic: CA, IL, TX. Foreign: Not applicable."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Letter"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-06",
+        "reported": "2026-12-09",
+        "updated": "2026-12-01",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared tree nuts (pine nuts).",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100336",
+      "slug": "fda-100336",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100336",
+      "title": "Family Farmstead Dairy, LLC recalls a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 10…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Family%20Farmstead%20Dairy%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100336",
+      "firm": "Family Farmstead Dairy, LLC",
+      "product": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, CULTURES, AND ENZYMES. *NEVER HEATED OVER 1…",
+      "productCategory": "dairy",
+      "foodKeys": [
+        "dairy"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CT",
+          "DE",
+          "MA",
+          "NH",
+          "NJ",
+          "NY",
+          "PA",
+          "RI",
+          "TN",
+          "VA",
+          "VT",
+          "WV"
+        ],
+        "stateCount": 12,
+        "international": false,
+        "description": "NY, NJ, VT, NH, MA, PA, RI, CT, DE, VA, WV, and TN"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Press Release"
+      },
+      "status": {
+        "normalized": "closed",
+        "agency": "Completed"
+      },
+      "dates": {
+        "event": "2026-11-10",
+        "reported": "2026-12-09",
+        "updated": "2026-12-03",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product may be contaminated with Listeria monocytogenes.",
+      "missing": [
+        "closedDate",
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100342",
+      "slug": "fda-100342",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100342",
+      "title": "Buddy's Kitchen Inc recalls Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Kee…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Buddy's%20Kitchen%20Inc",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100342",
+      "firm": "Buddy's Kitchen Inc",
+      "product": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Keep Frozen. For Institutional Use Only. UPC 10722652970070. Packed by: Buddy's Kitchen, Inc. Burnsville, MN 5533…",
+      "productCategory": "meat",
+      "foodKeys": [
+        "eggs",
+        "pork",
+        "dairy"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "ME"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "ME"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-11",
+        "reported": "2026-12-09",
+        "updated": "2026-12-01",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential Listeria monocytogenes contamination.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100349",
+      "slug": "fda-100349",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100349",
+      "title": "SK Food Group recalls Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 co…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=SK%20Food%20Group",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100349",
+      "firm": "SK Food Group",
+      "product": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Ke…",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "eggs",
+        "pork",
+        "dairy"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        },
+        {
+          "name": "Milk",
+          "group": "allergen"
+        },
+        {
+          "name": "Egg",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "VA"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "One distributor in VA"
+      },
+      "rootCause": {
+        "category": "supplier-ingredient",
+        "basis": "inferred",
+        "detail": "roduct contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination"
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-11",
+        "reported": "2026-12-09",
+        "updated": "2026-12-01",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography",
+        "rootCause"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100386",
+      "slug": "fda-100386",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100386",
+      "title": "SIMPLOT GLOBAL FOOD LLC recalls Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly b…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=SIMPLOT%20GLOBAL%20FOOD%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100386",
+      "firm": "SIMPLOT GLOBAL FOOD LLC",
+      "product": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5…",
+      "productCategory": "other",
+      "foodKeys": [],
+      "hazardType": "chemical",
+      "agents": [
+        {
+          "name": "Pesticide residue",
+          "group": "chemical"
+        }
+      ],
+      "classification": "Class III",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AL",
+          "FL",
+          "GA",
+          "NC",
+          "OK",
+          "SC",
+          "TN",
+          "TX"
+        ],
+        "stateCount": 8,
+        "international": false,
+        "description": "27 distributors in AL, FL, GA, NC, OK, SC, TN, and TX"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-13",
+        "reported": "2026-12-09",
+        "updated": "2026-11-30",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100394",
+      "slug": "fda-100394",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100394",
+      "title": "The H.T. Hackney Company recalls Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=The%20H.T.%20Hackney%20Company",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100394",
+      "firm": "The H.T. Hackney Company",
+      "product": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "productCategory": "nuts-and-seeds",
+      "foodKeys": [
+        "flour",
+        "nuts",
+        "baked goods"
+      ],
+      "hazardType": "physical",
+      "agents": [
+        {
+          "name": "Metal",
+          "group": "physical"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "IL",
+          "KY",
+          "MI",
+          "MO"
+        ],
+        "stateCount": 4,
+        "international": false,
+        "description": "MI, IL, KY, MO"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Telephone"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-17",
+        "reported": "2026-12-09",
+        "updated": "2026-11-27",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Foreign object: potential metal shavings",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100437",
+      "slug": "fda-100437",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100437",
+      "title": "Advanced Nutritional Supplements LLC recalls United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, F…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Advanced%20Nutritional%20Supplements%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100437",
+      "firm": "Advanced Nutritional Supplements LLC",
+      "product": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
+      "productCategory": "produce",
+      "foodKeys": [
+        "beverages"
+      ],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": null,
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Nationwide via internet sales. Products were also sold via their retail store."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-24",
+        "reported": "2026-12-09",
+        "updated": null,
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+      "missing": [
+        "classification",
+        "updatedDate",
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100464",
+      "slug": "fda-100464",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100464",
+      "title": "Van-Lang Enterprises, Inc. recalls Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 co…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Van-Lang%20Enterprises%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100464",
+      "firm": "Van-Lang Enterprises, Inc.",
+      "product": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches…",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "eggs",
+        "pork",
+        "dairy",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "IL"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "IL"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-18",
+        "reported": "2026-12-09",
+        "updated": "2026-12-01",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Potential listeria monocytogenes contamination",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-15T14:01:29.408Z",
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fsis:PHA-120222025-001",
       "slug": "fsis-pha-120222025-001",
@@ -3044,14 +3772,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-10-21",
         "reported": "2026-11-11",
         "updated": "2026-11-05",
-        "closed": null
+        "closed": "2026-12-11"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -3068,8 +3796,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-11-17T08:00:23.537Z",
-        "lastChanged": "2026-11-17T08:00:23.537Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -5827,14 +6555,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-09-24",
         "reported": "2026-10-14",
         "updated": "2026-10-06",
-        "closed": null
+        "closed": "2026-12-08"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -5851,8 +6579,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-21T04:56:26.808Z",
-        "lastChanged": "2026-10-21T04:56:26.808Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -8136,14 +8864,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-09-03",
         "reported": "2026-09-30",
         "updated": "2026-09-24",
-        "closed": null
+        "closed": "2026-12-08"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -8160,8 +8888,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-06T06:27:45.972Z",
-        "lastChanged": "2026-10-06T06:27:45.972Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -8370,8 +9098,8 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Completed"
       },
       "dates": {
         "event": "2026-09-15",
@@ -8383,6 +9111,7 @@
       "relatedToOutbreak": null,
       "reasonText": "Product may contain foreign material: small stones and other hard objects.",
       "missing": [
+        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -8394,8 +9123,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-06T06:27:45.972Z",
-        "lastChanged": "2026-10-06T06:27:45.972Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -9479,8 +10208,8 @@
         "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Completed"
       },
       "dates": {
         "event": "2026-08-26",
@@ -9492,6 +10221,7 @@
       "relatedToOutbreak": null,
       "reasonText": "Potential Salmonella contamination",
       "missing": [
+        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -9503,8 +10233,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-29T05:48:55.836Z",
-        "lastChanged": "2026-09-29T05:48:55.836Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -10544,120 +11274,6 @@
         "lastChanged": "2026-09-17T14:29:54.165Z",
         "revisions": 0,
         "backfilled": true
-      }
-    },
-    {
-      "id": "fda:99582",
-      "slug": "fda-99582",
-      "kind": "recall",
-      "source": "FDA",
-      "sourceId": "99582",
-      "title": "Lexunder Inc recalls Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Lexunder%20Inc",
-      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:99582",
-      "firm": "Lexunder Inc",
-      "product": "Food to Live Organic SuperGrass Powder; 6 oz, 12 oz, 1 lb, 4 lb",
-      "productCategory": "other",
-      "foodKeys": [],
-      "hazardType": "biological",
-      "agents": [
-        {
-          "name": "Salmonella",
-          "group": "organism"
-        }
-      ],
-      "classification": "Class I",
-      "geography": {
-        "scope": "multi-state",
-        "states": [
-          "AK",
-          "AR",
-          "AZ",
-          "CA",
-          "CO",
-          "CT",
-          "DE",
-          "FL",
-          "GA",
-          "HI",
-          "IA",
-          "IL",
-          "IN",
-          "KY",
-          "LA",
-          "MA",
-          "MD",
-          "MI",
-          "MN",
-          "MO",
-          "MS",
-          "NC",
-          "NE",
-          "NH",
-          "NJ",
-          "NV",
-          "NY",
-          "OH",
-          "OK",
-          "OR",
-          "PA",
-          "RI",
-          "SC",
-          "TN",
-          "TX",
-          "UT",
-          "VA",
-          "VI",
-          "WA",
-          "WI",
-          "WV"
-        ],
-        "stateCount": 41,
-        "international": false,
-        "description": "AK, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, IL, IN, KY, LA, MA, MD, MI, MN, MO, MS, NC, NE, NH, NJ, NV, NY, OH, OK, OR, PA, RI, SC, TN, TX, UT, VA, VI, WA, WI, WV, and U.S. Virgin Islands."
-      },
-      "rootCause": {
-        "category": "not-stated",
-        "basis": "not-stated",
-        "detail": null
-      },
-      "detection": {
-        "category": "not-stated",
-        "basis": "not-stated",
-        "detail": null
-      },
-      "correctiveAction": {
-        "category": "voluntary-recall",
-        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
-      },
-      "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
-      },
-      "dates": {
-        "event": "2026-08-07",
-        "reported": "2026-09-09",
-        "updated": "2026-08-28",
-        "closed": null
-      },
-      "outbreak": null,
-      "relatedToOutbreak": null,
-      "reasonText": "Contaminated with Salmonella",
-      "missing": [
-        "detection (FDA enforcement reports rarely say how a problem was found)"
-      ],
-      "inferred": [
-        "hazardType",
-        "agents",
-        "productCategory",
-        "geography"
-      ],
-      "rulesVersion": "1.0",
-      "record": {
-        "firstSeen": "2026-11-25T08:43:48.578Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 0,
-        "backfilled": false
       }
     },
     {
@@ -18406,14 +19022,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-06-13",
         "reported": "2026-07-08",
         "updated": "2026-07-01",
-        "closed": null
+        "closed": "2026-12-10"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -18430,8 +19046,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -25169,14 +25785,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-04-20",
         "reported": "2026-05-20",
         "updated": "2026-05-11",
-        "closed": null
+        "closed": "2026-12-11"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -25193,8 +25809,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -27497,14 +28113,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-04-16",
         "reported": "2026-05-06",
         "updated": "2026-04-28",
-        "closed": null
+        "closed": "2026-12-11"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -27521,8 +28137,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -34784,14 +35400,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-02-10",
         "reported": "2026-03-04",
         "updated": "2026-03-04",
-        "closed": null
+        "closed": "2026-12-10"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -34808,8 +35424,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -46791,14 +47407,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2025-10-16",
         "reported": "2025-12-03",
         "updated": "2025-11-21",
-        "closed": null
+        "closed": "2026-12-09"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -46815,8 +47431,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
