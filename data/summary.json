@@ -1,16 +1,24 @@
 {
-  "generatedAt": "2026-12-15T14:02:09.313Z",
+  "generatedAt": "2026-12-16T21:09:51.052Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-08",
-  "windowTo": "2026-12-15",
+  "windowFrom": "2026-12-09",
+  "windowTo": "2026-12-16",
   "paragraphs": [
-    "SK Food Group is recalling Aroma Joe's Sausage Cheddar sandwiches (24-count packages, UPC 1024683900379) distributed in Virginia due to contaminated biscuits supplied by another manufacturer [1]. Pioneer Frozen Foods is recalling buttermilk biscuits sold under the Baker's Source and Conestoga brands distributed in Florida, Tennessee, and Georgia [2]. Buddy's Kitchen is recalling Sausage, Egg and Cheese Biscuits (Item 97007, UPC 10722652970070) distributed in Maine [4]. Armanino Foods is recalling Roasted Garlic Pesto with plastic lids (Armanino Brand) distributed in California, Illinois, and Texas because it contains undeclared tree nuts (pine nuts) [3]. All of these are Class I recalls [1][2][3][4].",
-    "Additional recalls include Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwiches (item #332203, GTIN 00813945024945) in Illinois due to potential Listeria contamination [6], and Family Farmstead Dairy raw cheddar cheese sold in Northeast and Mid-Atlantic states due to potential Listeria contamination [7]. The H.T. Hackney Company is recalling Fresh Location Edible Peanut Butter Cookie Dough Bites (UPC 850036694694) in Michigan, Illinois, Kentucky, and Missouri because of potential metal shavings [5].",
-    "Zenith Foods is recalling improperly eviscerated dried fish products distributed nationwide: \"BAKREU Dried Taranka with Caviar\" (1.13 lb packages) and \"BAKREU Dried Goby\" (250 g packages) [12][13]. San Francisco Herb Company is recalling 226 one-pound packages of imported Yellow Dock Root distributed nationwide due to potential Salmonella contamination [11]. Simplot is recalling Simple Goodness Whole Edamame (40 oz frozen, UPC 071179003239) distributed in eight Southern states because of pesticide residues above tolerance levels [8]."
+    "A Salmonella outbreak linked to raw oysters is now over, according to the CDC [1]. The outbreak affected 39 people across 17 states, resulting in 9 hospitalizations and no deaths [1]. The outbreak was first posted in October and updated this week [1].",
+    "Multiple Class I recalls were issued this week due to Listeria monocytogenes contamination [2][3][5][8]. SK Food Group recalled Aroma Joe's Sausage Cheddar sandwiches distributed in Virginia [2]. Pioneer Frozen Foods recalled buttermilk biscuits distributed in Florida, Tennessee, and Georgia [3]. Buddy's Kitchen recalled Sausage, Egg and Cheese Biscuits distributed in Maine [5]. Family Farmstead Dairy recalled raw cheddar cheese distributed across the Northeast and Mid-Atlantic, including New York, New Jersey, Vermont, and other states [8].",
+    "Armanino Foods recalled Roasted Garlic Pesto due to undeclared tree nuts (pine nuts) distributed in California, Illinois, and Texas [4]. Amy's Kitchen recalled Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, due to undeclared milk [11]. Rize of Hope recalled chocolate bars containing undeclared milk [12]. San Francisco Herb Company recalled Yellow Dock Root distributed nationwide due to potential Salmonella contamination [13]. Zenith Foods recalled two dried fish products—Bakreu Dried Goby and Bakreu Dried Taranka with Caviar—distributed nationwide because they were improperly eviscerated [14][15]. The H.T. Hackney Company issued a Class II recall for Fresh Location Peanut Butter Cookie Dough Bites due to potential metal shavings, distributed in Michigan, Illinois, Kentucky, and Missouri [6]."
   ],
   "sources": [
     {
       "n": 1,
+      "kind": "outbreak",
+      "title": "Salmonella Outbreak Linked to Raw Oysters",
+      "source": "CDC outbreak notice",
+      "url": "https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/index.html",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "n": 2,
       "kind": "recall",
       "title": "SK Food Group recalls Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 co…",
       "source": "FDA enforcement report",
@@ -18,7 +26,7 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "n": 2,
+      "n": 3,
       "kind": "recall",
       "title": "Pioneer Frozen Foods, LLC recalls 120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Sysco) SYSCO READY SPLIT BUTTERMILK B…",
       "source": "FDA enforcement report",
@@ -26,7 +34,7 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "n": 3,
+      "n": 4,
       "kind": "recall",
       "title": "Armanino Foods of Distinction, Inc. recalls Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Ro…",
       "source": "FDA enforcement report",
@@ -34,7 +42,7 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "n": 4,
+      "n": 5,
       "kind": "recall",
       "title": "Buddy's Kitchen Inc recalls Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs. Kee…",
       "source": "FDA enforcement report",
@@ -42,7 +50,7 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "n": 5,
+      "n": 6,
       "kind": "recall",
       "title": "The H.T. Hackney Company recalls Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
       "source": "FDA enforcement report",
@@ -50,15 +58,7 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "n": 6,
-      "kind": "recall",
-      "title": "Van-Lang Enterprises, Inc. recalls Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 co…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Van-Lang%20Enterprises%2C%20Inc.",
-      "publishedAt": "2026-12-09"
-    },
-    {
-      "n": 7,
+      "n": 8,
       "kind": "recall",
       "title": "Family Farmstead Dairy, LLC recalls a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 10…",
       "source": "FDA enforcement report",
@@ -66,15 +66,23 @@
       "publishedAt": "2026-12-09"
     },
     {
-      "n": 8,
-      "kind": "recall",
-      "title": "SIMPLOT GLOBAL FOOD LLC recalls Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly b…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=SIMPLOT%20GLOBAL%20FOOD%20LLC",
-      "publishedAt": "2026-12-09"
+      "n": 11,
+      "kind": "agency-notice",
+      "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "publishedAt": "2026-12-15T16:32:00.000Z"
     },
     {
-      "n": 11,
+      "n": 12,
+      "kind": "agency-notice",
+      "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+      "publishedAt": "2026-12-15T00:41:00.000Z"
+    },
+    {
+      "n": 13,
       "kind": "agency-notice",
       "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
       "source": "FDA recall notice",
@@ -82,26 +90,26 @@
       "publishedAt": "2026-12-11T21:35:00.000Z"
     },
     {
-      "n": 12,
-      "kind": "agency-notice",
-      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-      "publishedAt": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "n": 13,
+      "n": 14,
       "kind": "agency-notice",
       "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED GOBY”",
       "source": "FDA recall notice",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "publishedAt": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "n": 15,
+      "kind": "agency-notice",
+      "title": "ZENITH FOODS LLC ISSUES ALERT ON UNEVISCERATED “BAKREU DRIED TARANKA WITH CAVIAR”",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+      "publishedAt": "2026-12-09T05:00:00.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 8999,
-    "outputTokens": 1000
+    "inputTokens": 4459,
+    "outputTokens": 420
   }
 }

@@ -1,6 +1,43 @@
 {
-  "generatedAt": "2026-12-16T08:39:09.268Z",
+  "generatedAt": "2026-12-16T21:09:17.581Z",
   "entries": [
+    {
+      "at": "2026-12-16T21:09:17.581Z",
+      "change": "closed",
+      "id": "cdc:salmonella/outbreaks/oysters-10-26",
+      "slug": "cdc-salmonella-outbreaks-oysters-10-26",
+      "title": "Salmonella Outbreak Linked to Raw Oysters",
+      "source": "CDC",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Investigation open",
+          "to": "Outbreak over"
+        },
+        {
+          "field": "states",
+          "from": "AZ, CO, CT, FL, IA, IL, IN, KY, MD, MI, NJ, NY, PA, SC, TN, VA",
+          "to": "AZ, CO, CT, FL, IA, IL, IN, KY, MD, MI, MN, NJ, NY, PA, SC, TN, VA"
+        },
+        {
+          "field": "updated date",
+          "from": "2026-12-07",
+          "to": "2026-12-16"
+        },
+        {
+          "field": "cases",
+          "from": "37",
+          "to": "39"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
     {
       "at": "2026-12-15T14:01:29.408Z",
       "change": "added",

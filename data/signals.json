@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T08:39:09.268Z",
+  "generatedAt": "2026-12-16T21:09:17.581Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-16T08:39:09.346Z",
+      "fetchedAt": "2026-12-16T21:09:17.627Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-16T08:39:37.527Z",
+      "fetchedAt": "2026-12-16T21:09:46.098Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-09",
@@ -24,7 +24,7 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-16T08:39:41.608Z",
+      "fetchedAt": "2026-12-16T21:09:49.343Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-04",
@@ -6375,6 +6375,7 @@
           "KY",
           "MD",
           "MI",
+          "MN",
           "NJ",
           "NY",
           "PA",
@@ -6382,9 +6383,9 @@
           "TN",
           "VA"
         ],
-        "stateCount": 16,
+        "stateCount": 17,
         "international": false,
-        "description": "16 states"
+        "description": "17 states"
       },
       "rootCause": {
         "category": "not-stated",
@@ -6401,26 +6402,27 @@
         "detail": "CDC notice: recall issued"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Investigation open"
+        "normalized": "closed",
+        "agency": "Outbreak over"
       },
       "dates": {
         "event": "2026-10-19",
         "reported": "2026-10-19",
-        "updated": "2026-12-07",
+        "updated": "2026-12-16",
         "closed": null
       },
       "outbreak": {
         "pathogen": "Salmonella Telelkebir",
-        "cases": 37,
+        "cases": 39,
         "hospitalizations": 9,
         "deaths": 0,
         "illnessOnsetFrom": "2026-05-29",
-        "illnessOnsetTo": "2026-11-03"
+        "illnessOnsetTo": "2026-11-06"
       },
       "relatedToOutbreak": true,
       "reasonText": null,
       "missing": [
+        "closedDate",
         "rootCause (CDC notices describe the contaminated food, not why it was contaminated)"
       ],
       "inferred": [
@@ -6429,8 +6431,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-10-20T21:41:21.954Z",
-        "lastChanged": "2026-12-08T02:11:40.745Z",
-        "revisions": 2,
+        "lastChanged": "2026-12-16T21:09:17.581Z",
+        "revisions": 3,
         "backfilled": false
       }
     },
