@@ -17,7 +17,10 @@ try {
   check(items.length > 0, "CDC: zero outbreaks for the current year");
   const parsed = items.filter((o) => o.parseWarnings.length === 0);
   check(parsed.length >= Math.ceil(items.length / 2), `CDC: ${items.length - parsed.length} of ${items.length} outbreak pages had parse warnings`);
-  check(items.some((o) => o.status === "active"), "CDC: no outbreak parsed as active (status parsing may be broken)");
+  // Don't require an active outbreak: CDC sometimes has none open (e.g. Dec 2026). A status we
+  // can't read at all is the real sign that CDC changed its page layout.
+  const unknown = items.filter((o) => o.status === "unknown");
+  check(unknown.length === 0, `CDC: ${unknown.length} of ${items.length} outbreaks have no readable status (status parsing may be broken)`);
   check(items.every((o) => o.postedAt), "CDC: some outbreaks have no posted date");
 } catch (e) { problems.push(`CDC outbreaks fetch failed: ${(e as Error).message}`); }
 
