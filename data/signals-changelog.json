@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-18T22:05:56.159Z",
+  "generatedAt": "2026-12-19T05:22:24.038Z",
   "entries": [
+    {
+      "at": "2026-12-19T05:22:24.038Z",
+      "change": "added",
+      "id": "fsis:PHA-12182026-001",
+      "slug": "fsis-pha-12182026-001",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
+      "source": "FSIS",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-19T05:22:24.038Z",
+      "change": "added",
+      "id": "fsis:PHA-120222026-001",
+      "slug": "fsis-pha-120222026-001",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "source": "FSIS",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-19T05:22:24.038Z",
+      "change": "removed",
+      "id": "fsis:PHA-120222025-001",
+      "slug": "fsis-pha-120222025-001",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+      "source": "FSIS",
+      "fields": [],
+      "count": null,
+      "note": "No longer returned by the source"
+    },
     {
       "at": "2026-12-16T21:09:17.581Z",
       "change": "closed",

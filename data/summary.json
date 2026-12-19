@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:11:31.149Z",
+  "generatedAt": "2026-12-19T05:22:48.700Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-10",
-  "windowTo": "2026-12-17",
+  "windowFrom": "2026-12-12",
+  "windowTo": "2026-12-19",
   "paragraphs": [
-    "A Salmonella outbreak linked to raw oysters is now over [11]. The outbreak caused 39 illnesses across 17 states, with 9 hospitalizations and no deaths [1]. Consumers who purchased affected oysters should discard them [1].",
-    "Rize of Hope is recalling three chocolate bar flavors—Shortcake Dream, Cookies and Cream, and a third variety—because they contain undeclared milk, wheat, and soy [2]. Amy's Kitchen is recalling Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, due to undeclared milk [3]. Flowers Foods is recalling multiple products from its Lepage Bakeries facility in Lewiston, Maine, because of potential aluminum fragment contamination [5]. San Francisco Herb Company is recalling 226 one-pound packages of Yellow Dock Root nationwide due to potential Salmonella contamination [6]. Zenith Foods is recalling \"BAKREU Dried Taranka with Caviar\" and \"BAKREU Dried Goby\" because the products were improperly eviscerated, creating a botulism risk [26].",
-    "The FDA will continue testing cucumbers into 2027 due to ongoing Salmonella outbreaks linked to them [21]."
+    "A Salmonella outbreak linked to raw oysters is now over, according to the CDC [1][23]. The outbreak sickened 39 people across 17 states, with 9 hospitalizations and no deaths reported [1][23].",
+    "The USDA issued a public health alert for Trader Joe's Traditional Meatloaf in a Classic Tomato Sauce due to misbranding and undeclared soy allergen [2][10]. The 16-oz. refrigerated trays with \"USE BY\" dates from 11/15/2026 through 12/27/2026 were sold in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas [2]. People with soy allergies should not consume this product [2].",
+    "Flowers Foods recalled 33 bread products from a Maine bakery due to potential aluminum fragments [9][18]. Amy's Kitchen recalled Gluten Free Breakfast Tofu Scramble Wraps (lot code 30I1626J) because they may contain undeclared milk [7][17]. GoMacro recalled select lots of Cherries + Berries MacroBar and Breakfast Variety Packs due to potential cherry pits or fragments [5]. Rize of Hope recalled three chocolate bar flavors for undeclared milk, wheat, and soy [6]. Delicious Food Distribution recalled Ayyub Natural Apricots for undeclared sulfites [16]."
   ],
   "sources": [
     {
@@ -19,6 +19,22 @@
     },
     {
       "n": 2,
+      "kind": "recall",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
+      "source": "USDA FSIS recall notice",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "n": 5,
+      "kind": "agency-notice",
+      "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "publishedAt": "2026-12-17T19:57:00.000Z"
+    },
+    {
+      "n": 6,
       "kind": "agency-notice",
       "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
       "source": "FDA recall notice",
@@ -26,7 +42,7 @@
       "publishedAt": "2026-12-16T22:19:00.000Z"
     },
     {
-      "n": 3,
+      "n": 7,
       "kind": "agency-notice",
       "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
       "source": "FDA recall notice",
@@ -34,7 +50,7 @@
       "publishedAt": "2026-12-15T16:32:00.000Z"
     },
     {
-      "n": 5,
+      "n": 9,
       "kind": "agency-notice",
       "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
       "source": "FDA recall notice",
@@ -42,42 +58,50 @@
       "publishedAt": "2026-12-14T19:58:00.000Z"
     },
     {
-      "n": 6,
-      "kind": "agency-notice",
-      "title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "publishedAt": "2026-12-11T21:35:00.000Z"
+      "n": 10,
+      "kind": "news",
+      "title": "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/usda-issues-alert-about-trader-joes-meatloaf-because-of-undeclared-allergen/",
+      "publishedAt": "2026-12-19T01:40:35.000Z"
     },
     {
-      "n": 11,
+      "n": 16,
+      "kind": "news",
+      "title": "Apricots recalled because of sulfites",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/apricots-recalled-because-of-sulfites/",
+      "publishedAt": "2026-12-18T02:29:04.000Z"
+    },
+    {
+      "n": 17,
+      "kind": "news",
+      "title": "Breakfast wraps recalled because of undeclared milk",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/breakfast-wraps-recalled-because-of-undeclared-milk/",
+      "publishedAt": "2026-12-18T02:20:31.000Z"
+    },
+    {
+      "n": 18,
+      "kind": "news",
+      "title": "33 bread products recalled because of aluminum fragments",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/33-bread-products-recalled-because-of-aluminum-fragments/",
+      "publishedAt": "2026-12-18T02:09:31.000Z"
+    },
+    {
+      "n": 23,
       "kind": "news",
       "title": "CDC reports oyster outbreak is over",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/cdc-reports-oyster-outbreak-is-over/",
       "publishedAt": "2026-12-17T05:02:00.000Z"
-    },
-    {
-      "n": 21,
-      "kind": "news",
-      "title": "FDA plans to continue cucumber tests because of Salmonella outbreaks",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/fda-plans-to-continue-cucumber-tests-because-of-salmonella-outbreaks/",
-      "publishedAt": "2026-12-15T05:03:00.000Z"
-    },
-    {
-      "n": 26,
-      "kind": "news",
-      "title": "Zenith Foods recalls Taranka with caviar because of botulism risk",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/zenith-foods-recalls-taranka-with-caviar-because-of-botulism-risk/",
-      "publishedAt": "2026-12-14T22:35:46.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 5807,
-    "outputTokens": 625
+    "inputTokens": 6912,
+    "outputTokens": 664
   }
 }

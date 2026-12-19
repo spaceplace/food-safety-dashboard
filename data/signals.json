@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T22:05:56.159Z",
+  "generatedAt": "2026-12-19T05:22:24.038Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-18T22:05:56.215Z",
+      "fetchedAt": "2026-12-19T05:22:24.115Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-18T22:06:23.843Z",
+      "fetchedAt": "2026-12-19T05:22:42.699Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-09",
@@ -24,14 +24,101 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-18T22:06:27.374Z",
+      "fetchedAt": "2026-12-19T05:22:46.738Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-04",
-      "itemCount": 506
+      "upstreamUpdated": "2026-12-18",
+      "itemCount": 507
     }
   },
   "items": [
+    {
+      "id": "fsis:PHA-12182026-001",
+      "slug": "fsis-pha-12182026-001",
+      "kind": "public-health-alert",
+      "source": "FSIS",
+      "sourceId": "PHA-12182026-001",
+      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
+      "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+      "firm": "Roth Premium Foods, LLC",
+      "product": "16-oz. Sealed trays of refrigerated “Trader Joe’s Traditional Meatloaf in a Classic Tomato Sauce” with “USE BY” dates of 11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/…",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "tomatoes",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Egg",
+          "group": "allergen"
+        },
+        {
+          "name": "Soy",
+          "group": "allergen"
+        }
+      ],
+      "classification": null,
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AR",
+          "AZ",
+          "CO",
+          "KS",
+          "LA",
+          "NM",
+          "OK",
+          "TX"
+        ],
+        "stateCount": 8,
+        "international": false,
+        "description": "AZ, AR, CO, KS, LA, NM, OK, TX"
+      },
+      "rootCause": {
+        "category": "labeling-or-packaging-error",
+        "basis": "agency-coded",
+        "detail": "Misbranding"
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "public-health-alert",
+        "detail": "FSIS issued a public health alert instead of requesting a recall"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Public Health Alert (active)"
+      },
+      "dates": {
+        "event": "2026-12-18",
+        "reported": "2026-12-18",
+        "updated": "2026-12-18",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": false,
+      "reasonText": "Misbranding; Unreported Allergens",
+      "missing": [
+        "classification"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-19T05:22:24.038Z",
+        "lastChanged": "2026-12-19T05:22:24.038Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fda:100288",
       "slug": "fda-100288",
@@ -761,11 +848,11 @@
       }
     },
     {
-      "id": "fsis:PHA-120222025-001",
-      "slug": "fsis-pha-120222025-001",
+      "id": "fsis:PHA-120222026-001",
+      "slug": "fsis-pha-120222026-001",
       "kind": "public-health-alert",
       "source": "FSIS",
-      "sourceId": "PHA-120222025-001",
+      "sourceId": "PHA-120222026-001",
       "title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
       "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due",
       "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
@@ -836,8 +923,8 @@
       ],
       "rulesVersion": "1.0",
       "record": {
-        "firstSeen": "2026-12-05T07:56:25.745Z",
-        "lastChanged": "2026-12-05T07:56:25.745Z",
+        "firstSeen": "2026-12-19T05:22:24.038Z",
+        "lastChanged": "2026-12-19T05:22:24.038Z",
         "revisions": 0,
         "backfilled": false
       }
