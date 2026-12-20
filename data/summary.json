@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T05:22:48.700Z",
+  "generatedAt": "2026-12-20T12:29:08.991Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-12",
-  "windowTo": "2026-12-19",
+  "windowFrom": "2026-12-13",
+  "windowTo": "2026-12-20",
   "paragraphs": [
-    "A Salmonella outbreak linked to raw oysters is now over, according to the CDC [1][23]. The outbreak sickened 39 people across 17 states, with 9 hospitalizations and no deaths reported [1][23].",
-    "The USDA issued a public health alert for Trader Joe's Traditional Meatloaf in a Classic Tomato Sauce due to misbranding and undeclared soy allergen [2][10]. The 16-oz. refrigerated trays with \"USE BY\" dates from 11/15/2026 through 12/27/2026 were sold in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas [2]. People with soy allergies should not consume this product [2].",
-    "Flowers Foods recalled 33 bread products from a Maine bakery due to potential aluminum fragments [9][18]. Amy's Kitchen recalled Gluten Free Breakfast Tofu Scramble Wraps (lot code 30I1626J) because they may contain undeclared milk [7][17]. GoMacro recalled select lots of Cherries + Berries MacroBar and Breakfast Variety Packs due to potential cherry pits or fragments [5]. Rize of Hope recalled three chocolate bar flavors for undeclared milk, wheat, and soy [6]. Delicious Food Distribution recalled Ayyub Natural Apricots for undeclared sulfites [16]."
+    "A Salmonella outbreak linked to raw oysters is now over [1]. The outbreak affected 39 people across 17 states, resulting in 9 hospitalizations and no deaths [1].",
+    "The USDA issued a public health alert for Trader Joe's Traditional Meatloaf in a Classic Tomato Sauce produced by Roth Premium Foods, LLC, sold in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas [2][14]. The product contains undeclared soy allergen due to misbranding [2][14]. Affected packages have \"USE BY\" dates ranging from 11/15/2026 through 12/27/2026 [2]. GoMacro is recalling Cherries + Berries MacroBar and Breakfast Variety Packs because they may contain cherry pits or pit fragments, creating a choking risk or potential dental damage [5][10].",
+    "Additional recalls include Amy's Kitchen Gluten Free Breakfast Tofu Scramble Wraps (lot code 30I1626J) for undeclared milk [7][20]; Rize of Hope chocolate bars in three flavors for undeclared milk, wheat, and soy [6]; Flowers Foods products from a Maine bakery for potential aluminum fragments [9][21]; organicgirl Baby Spring Mix for Listeria contamination in California, Washington, Oregon, Iowa, Idaho, and Pennsylvania [11]; and Ayyub Natural Apricot with pits for undeclared sulfites [19]."
   ],
   "sources": [
     {
@@ -60,13 +60,29 @@
     {
       "n": 10,
       "kind": "news",
+      "title": "GoMacro recalls granola bars after numerous consumer complaints",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/gomacro-recalls-granola-bars-after-numerous-consumer-complaints/",
+      "publishedAt": "2026-12-20T05:37:38.000Z"
+    },
+    {
+      "n": 11,
+      "kind": "news",
+      "title": "organicgirl bagged salads recalled because of Listeria contamination",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/",
+      "publishedAt": "2026-12-20T05:01:44.000Z"
+    },
+    {
+      "n": 14,
+      "kind": "news",
       "title": "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/usda-issues-alert-about-trader-joes-meatloaf-because-of-undeclared-allergen/",
       "publishedAt": "2026-12-19T01:40:35.000Z"
     },
     {
-      "n": 16,
+      "n": 19,
       "kind": "news",
       "title": "Apricots recalled because of sulfites",
       "source": "Food Safety News",
@@ -74,7 +90,7 @@
       "publishedAt": "2026-12-18T02:29:04.000Z"
     },
     {
-      "n": 17,
+      "n": 20,
       "kind": "news",
       "title": "Breakfast wraps recalled because of undeclared milk",
       "source": "Food Safety News",
@@ -82,26 +98,18 @@
       "publishedAt": "2026-12-18T02:20:31.000Z"
     },
     {
-      "n": 18,
+      "n": 21,
       "kind": "news",
       "title": "33 bread products recalled because of aluminum fragments",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/33-bread-products-recalled-because-of-aluminum-fragments/",
       "publishedAt": "2026-12-18T02:09:31.000Z"
-    },
-    {
-      "n": 23,
-      "kind": "news",
-      "title": "CDC reports oyster outbreak is over",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/cdc-reports-oyster-outbreak-is-over/",
-      "publishedAt": "2026-12-17T05:02:00.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 6912,
-    "outputTokens": 664
+    "inputTokens": 6895,
+    "outputTokens": 698
   }
 }
