@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T21:25:42.880Z",
+  "generatedAt": "2026-12-20T05:11:39.884Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-19T21:25:42.961Z",
+      "fetchedAt": "2026-12-20T05:11:39.991Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-19T21:26:10.341Z",
+      "fetchedAt": "2026-12-20T05:12:05.938Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-09",
@@ -24,7 +24,7 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-19T21:26:13.466Z",
+      "fetchedAt": "2026-12-20T05:12:08.502Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-18",
