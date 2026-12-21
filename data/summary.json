@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T12:29:08.991Z",
+  "generatedAt": "2026-12-21T15:38:17.656Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-13",
-  "windowTo": "2026-12-20",
+  "windowFrom": "2026-12-14",
+  "windowTo": "2026-12-21",
   "paragraphs": [
-    "A Salmonella outbreak linked to raw oysters is now over [1]. The outbreak affected 39 people across 17 states, resulting in 9 hospitalizations and no deaths [1].",
-    "The USDA issued a public health alert for Trader Joe's Traditional Meatloaf in a Classic Tomato Sauce produced by Roth Premium Foods, LLC, sold in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas [2][14]. The product contains undeclared soy allergen due to misbranding [2][14]. Affected packages have \"USE BY\" dates ranging from 11/15/2026 through 12/27/2026 [2]. GoMacro is recalling Cherries + Berries MacroBar and Breakfast Variety Packs because they may contain cherry pits or pit fragments, creating a choking risk or potential dental damage [5][10].",
-    "Additional recalls include Amy's Kitchen Gluten Free Breakfast Tofu Scramble Wraps (lot code 30I1626J) for undeclared milk [7][20]; Rize of Hope chocolate bars in three flavors for undeclared milk, wheat, and soy [6]; Flowers Foods products from a Maine bakery for potential aluminum fragments [9][21]; organicgirl Baby Spring Mix for Listeria contamination in California, Washington, Oregon, Iowa, Idaho, and Pennsylvania [11]; and Ayyub Natural Apricot with pits for undeclared sulfites [19]."
+    "A Salmonella outbreak linked to raw oysters is now over [1]. The outbreak, caused by Salmonella Telelkebir, affected 39 people across 17 states with 9 hospitalizations and no deaths [1].",
+    "The USDA is alerting consumers about Trader Joe's Traditional Meatloaf in a Classic Tomato Sauce from Roth Premium Foods due to misbranding and undeclared allergens, specifically soy [2]. The affected 16-ounce trays have \"USE BY\" dates ranging from 11/15/2026 to 12/27/2026 and were distributed in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas [2]. organicgirl is recalling 400 cases of its 16-ounce Baby Spring Mix because of potential Listeria monocytogenes contamination [3]. Raley's is recalling Raley's Fruit Cocktail in Peach and Pear Juice from one lot due to possible elevated lead levels [6]. GoMacro is recalling select lots of Cherries + Berries MacroBar and Breakfast Variety Packs because they may contain cherry pits or fragments [7].",
+    "Additional recalls involve undeclared allergens: Rize of Hope chocolate bars contain undeclared milk and soy [8], Amy's Kitchen Gluten Free Breakfast Tofu Scramble Wraps contain undeclared milk [9], and Flowers Foods products from a Maine bakery may contain aluminum fragments [11]. Ayyub Natural Apricot with pits are recalled for undeclared sulfites [28]."
   ],
   "sources": [
     {
@@ -26,7 +26,23 @@
       "publishedAt": "2026-12-18"
     },
     {
-      "n": 5,
+      "n": 3,
+      "kind": "agency-notice",
+      "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "publishedAt": "2026-12-19T05:00:00.000Z"
+    },
+    {
+      "n": 6,
+      "kind": "agency-notice",
+      "title": "Raley’s Voluntarily Recalls Raley’s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "publishedAt": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "n": 7,
       "kind": "agency-notice",
       "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
       "source": "FDA recall notice",
@@ -34,7 +50,7 @@
       "publishedAt": "2026-12-17T19:57:00.000Z"
     },
     {
-      "n": 6,
+      "n": 8,
       "kind": "agency-notice",
       "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
       "source": "FDA recall notice",
@@ -42,7 +58,7 @@
       "publishedAt": "2026-12-16T22:19:00.000Z"
     },
     {
-      "n": 7,
+      "n": 9,
       "kind": "agency-notice",
       "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
       "source": "FDA recall notice",
@@ -50,7 +66,7 @@
       "publishedAt": "2026-12-15T16:32:00.000Z"
     },
     {
-      "n": 9,
+      "n": 11,
       "kind": "agency-notice",
       "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
       "source": "FDA recall notice",
@@ -58,58 +74,18 @@
       "publishedAt": "2026-12-14T19:58:00.000Z"
     },
     {
-      "n": 10,
-      "kind": "news",
-      "title": "GoMacro recalls granola bars after numerous consumer complaints",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/gomacro-recalls-granola-bars-after-numerous-consumer-complaints/",
-      "publishedAt": "2026-12-20T05:37:38.000Z"
-    },
-    {
-      "n": 11,
-      "kind": "news",
-      "title": "organicgirl bagged salads recalled because of Listeria contamination",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/",
-      "publishedAt": "2026-12-20T05:01:44.000Z"
-    },
-    {
-      "n": 14,
-      "kind": "news",
-      "title": "USDA issues alert about Trader Joe's meatloaf because of undeclared allergen",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/usda-issues-alert-about-trader-joes-meatloaf-because-of-undeclared-allergen/",
-      "publishedAt": "2026-12-19T01:40:35.000Z"
-    },
-    {
-      "n": 19,
+      "n": 28,
       "kind": "news",
       "title": "Apricots recalled because of sulfites",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/apricots-recalled-because-of-sulfites/",
       "publishedAt": "2026-12-18T02:29:04.000Z"
-    },
-    {
-      "n": 20,
-      "kind": "news",
-      "title": "Breakfast wraps recalled because of undeclared milk",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/breakfast-wraps-recalled-because-of-undeclared-milk/",
-      "publishedAt": "2026-12-18T02:20:31.000Z"
-    },
-    {
-      "n": 21,
-      "kind": "news",
-      "title": "33 bread products recalled because of aluminum fragments",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/33-bread-products-recalled-because-of-aluminum-fragments/",
-      "publishedAt": "2026-12-18T02:09:31.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 6895,
-    "outputTokens": 698
+    "inputTokens": 7233,
+    "outputTokens": 765
   }
 }
