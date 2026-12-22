@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T15:37:48.406Z",
+  "generatedAt": "2026-12-22T00:43:27.702Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-21T15:37:48.475Z",
+      "fetchedAt": "2026-12-22T00:43:27.811Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,16 +15,16 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-21T15:38:12.212Z",
+      "fetchedAt": "2026-12-22T00:43:49.576Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-09",
-      "itemCount": 2755
+      "upstreamUpdated": "2026-12-16",
+      "itemCount": 2766
     },
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-21T15:38:15.468Z",
+      "fetchedAt": "2026-12-22T00:43:52.595Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-18",
@@ -115,6 +115,813 @@
       "record": {
         "firstSeen": "2026-12-19T05:22:24.038Z",
         "lastChanged": "2026-12-19T05:22:24.038Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100244",
+      "slug": "fda-100244",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100244",
+      "title": "Joonsung Trading, Inc. recalls Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declare…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Joonsung%20Trading%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100244",
+      "firm": "Joonsung Trading, Inc.",
+      "product": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, Soy Sauce, Hondash. Contains Milk and Tuna.",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "tomatoes",
+        "peppers",
+        "onions",
+        "chicken",
+        "seafood",
+        "fish",
+        "dairy",
+        "beverages"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Wheat or gluten",
+          "group": "allergen"
+        },
+        {
+          "name": "Soy",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "OR",
+          "WA"
+        ],
+        "stateCount": 2,
+        "international": false,
+        "description": "Distributed in OR and WA."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Telephone"
+      },
+      "status": {
+        "normalized": "closed",
+        "agency": "Completed"
+      },
+      "dates": {
+        "event": "2026-10-27",
+        "reported": "2026-12-16",
+        "updated": "2026-12-04",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared Wheat. Contains statement does not declare soy.",
+      "missing": [
+        "closedDate",
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100291",
+      "slug": "fda-100291",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100291",
+      "title": "Craft Kitchen, LLC recalls Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Wa…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Craft%20Kitchen%2C%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100291",
+      "firm": "Craft Kitchen, LLC",
+      "product": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerated CRAFT KITCHENS MARYLAND HEIGHTS, MO 63043\" UPC 797734418170.",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "chicken",
+        "dairy",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "nationwide",
+        "states": [
+          "IL",
+          "MO"
+        ],
+        "stateCount": 2,
+        "international": false,
+        "description": "57 locations nationwide via wholesale in MO and IL."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-22",
+        "reported": "2026-12-16",
+        "updated": "2026-12-10",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100353",
+      "slug": "fda-100353",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100353",
+      "title": "VESELKA LORIMER COMMISSARY LLC recalls Veselka Classic Potato and Cheese Pierogies",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=VESELKA%20LORIMER%20COMMISSARY%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100353",
+      "firm": "VESELKA LORIMER COMMISSARY LLC",
+      "product": "Veselka Classic Potato and Cheese Pierogies",
+      "productCategory": "dairy",
+      "foodKeys": [
+        "dairy"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CT",
+          "NJ",
+          "NY"
+        ],
+        "stateCount": 3,
+        "international": false,
+        "description": "NY, NJ, CT"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-12",
+        "reported": "2026-12-16",
+        "updated": "2026-12-10",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Contains undeclared beef and celery",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100377",
+      "slug": "fda-100377",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100377",
+      "title": "Naia, Inc. recalls Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Naia%2C%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100377",
+      "firm": "Naia, Inc.",
+      "product": "Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288",
+      "productCategory": "produce",
+      "foodKeys": [
+        "chocolate"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        },
+        {
+          "name": "Egg",
+          "group": "allergen"
+        },
+        {
+          "name": "Tree nuts",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CA",
+          "NV"
+        ],
+        "stateCount": 2,
+        "international": false,
+        "description": "Domestic: CA, NV. Foreign: Not applicable."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Letter"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-11",
+        "reported": "2026-12-16",
+        "updated": "2026-12-07",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared allergens (tree nuts, milk, and egg). Pistachio Bar Gelato bars were packaged in wrappers labeled as Chocolate Banana Bar Sorbetto.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100424",
+      "slug": "fda-100424",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100424",
+      "title": "FRESHPOINT CENTRAL FLORIDA, INC. recalls Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by D…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=FRESHPOINT%20CENTRAL%20FLORIDA%2C%20INC.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100424",
+      "firm": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "product": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by Date 03/25",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "eggs",
+        "chicken",
+        "pork",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Listeria monocytogenes",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "FL",
+          "GA",
+          "TN"
+        ],
+        "stateCount": 3,
+        "international": false,
+        "description": "Florida, Tennessee and Georgia"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-19",
+        "reported": "2026-12-16",
+        "updated": "2026-12-08",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100463",
+      "slug": "fda-100463",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100463",
+      "title": "United Trading Inc. recalls Gazab Sago Fryums, 14oz bag, UPC 841970020267. 20, 14oz retail packages per wholesale cas…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=United%20Trading%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100463",
+      "firm": "United Trading Inc.",
+      "product": "Gazab Sago Fryums, 14oz bag, UPC 841970020267. 20, 14oz retail packages per wholesale case.",
+      "productCategory": "other",
+      "foodKeys": [],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Unspecified allergen",
+          "group": "allergen"
+        },
+        {
+          "name": "Unapproved additive or color",
+          "group": "chemical"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "single-state",
+        "states": [
+          "WI"
+        ],
+        "stateCount": 1,
+        "international": false,
+        "description": "AZ CA CO IA IL IN MI MN MO NY OH PA WI"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-27",
+        "reported": "2026-12-16",
+        "updated": "2026-12-10",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Product contains undeclared nonpermitted color additive Carmoisine (CI 14720, formerly certifiable as Ext D&C Red 10) also known as Acid Red 14",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100476",
+      "slug": "fda-100476",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100476",
+      "title": "Abdallah Incorporated recalls Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g). UPC 7 66684-00635 5. Abdallah Cand…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=Abdallah%20Incorporated",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100476",
+      "firm": "Abdallah Incorporated",
+      "product": "Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g). UPC 7 66684-00635 5. Abdallah Candies, Apple Valley, MN 55124.",
+      "productCategory": "produce",
+      "foodKeys": [
+        "apples",
+        "chocolate"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Tree nuts",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "FL",
+          "KS",
+          "MI",
+          "MN",
+          "MO",
+          "ND",
+          "NH",
+          "NY",
+          "OK",
+          "TX",
+          "WY"
+        ],
+        "stateCount": 15,
+        "international": false,
+        "description": "AZ, CA, CO, CT, FL, KS, MN, MI, MO, ND, NH, NY, OK, TX, WY."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-27",
+        "reported": "2026-12-16",
+        "updated": "2026-12-10",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared allergen (walnuts).",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100482",
+      "slug": "fda-100482",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100482",
+      "title": "HUEL INC recalls Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=HUEL%20INC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100482",
+      "firm": "HUEL INC",
+      "product": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298123",
+      "productCategory": "produce",
+      "foodKeys": [
+        "berries",
+        "chocolate"
+      ],
+      "hazardType": "undetermined",
+      "agents": [],
+      "classification": "Class II",
+      "geography": {
+        "scope": "unspecified",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "US only via website"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-26",
+        "reported": "2026-12-16",
+        "updated": "2026-12-09",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "wheat cross-contact contamination",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:98511",
+      "slug": "fda-98511",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "98511",
+      "title": "USA LESS Inc. recalls Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=USA%20LESS%20Inc.",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:98511",
+      "firm": "USA LESS Inc.",
+      "product": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard box, UPC 724087947668.",
+      "productCategory": "snacks-and-confectionery",
+      "foodKeys": [
+        "chocolate"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Unspecified allergen",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "unspecified",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "The product is promoted and sold for sexual enhancement on the website usaless.com and possibly other websites."
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-02-19",
+        "reported": "2026-12-16",
+        "updated": "2026-12-08",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Presence of undeclared drug ingredient Tadalafil.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100259",
+      "slug": "fda-100259",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100259",
+      "title": "YEHUDA DISTRIBUTION LLC recalls Community Foods, WHITE SPELT FLOUR, JOURNEY END'S FARM; 5 LBS; 7 PEARL STREET, CAMBRIDGE,…",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=YEHUDA%20DISTRIBUTION%20LLC",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100259",
+      "firm": "YEHUDA DISTRIBUTION LLC",
+      "product": "Community Foods, WHITE SPELT FLOUR, JOURNEY END'S FARM; 5 LBS; 7 PEARL STREET, CAMBRIDGE, NY 12816; UPC 0467050004301",
+      "productCategory": "nuts-and-seeds",
+      "foodKeys": [
+        "flour",
+        "seeds"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Wheat or gluten",
+          "group": "allergen"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CA",
+          "MA",
+          "NC",
+          "NH",
+          "NY",
+          "VT"
+        ],
+        "stateCount": 6,
+        "international": false,
+        "description": "VT, CA, NY, NC, MA, NH"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by Letter"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-10-30",
+        "reported": "2026-12-09",
+        "updated": "2026-12-15",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "Undeclared wheat.",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
         "revisions": 0,
         "backfilled": false
       }
@@ -505,8 +1312,8 @@
         "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Completed"
       },
       "dates": {
         "event": "2026-11-11",
@@ -518,6 +1325,7 @@
       "relatedToOutbreak": null,
       "reasonText": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
       "missing": [
+        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -530,8 +1338,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-12-15T14:01:29.408Z",
-        "lastChanged": "2026-12-15T14:01:29.408Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 1,
         "backfilled": false
       }
     },
@@ -612,6 +1420,80 @@
       "record": {
         "firstSeen": "2026-12-15T14:01:29.408Z",
         "lastChanged": "2026-12-15T14:01:29.408Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
+    {
+      "id": "fda:100388",
+      "slug": "fda-100388",
+      "kind": "recall",
+      "source": "FDA",
+      "sourceId": "100388",
+      "title": "LARBI INC HERB TO BODY recalls Herb to Body Yellow Dock Root C/S, 4 oz.",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=LARBI%20INC%20HERB%20TO%20BODY",
+      "sourceRecordUrl": "https://api.fda.gov/food/enforcement.json?search=event_id:100388",
+      "firm": "LARBI INC HERB TO BODY",
+      "product": "Herb to Body Yellow Dock Root C/S, 4 oz.",
+      "productCategory": "produce",
+      "foodKeys": [
+        "herbs"
+      ],
+      "hazardType": "biological",
+      "agents": [
+        {
+          "name": "Salmonella",
+          "group": "organism"
+        }
+      ],
+      "classification": "Class II",
+      "geography": {
+        "scope": "nationwide",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": "Nationwide"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "Voluntary: Firm initiated; customers first notified by E-Mail"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Ongoing"
+      },
+      "dates": {
+        "event": "2026-11-10",
+        "reported": "2026-12-09",
+        "updated": "2026-12-15",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": null,
+      "reasonText": "contaminated with Salmonella",
+      "missing": [
+        "detection (FDA enforcement reports rarely say how a problem was found)"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "geography"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-22T00:43:27.702Z",
+        "lastChanged": "2026-12-22T00:43:27.702Z",
         "revisions": 0,
         "backfilled": false
       }
@@ -10837,19 +11719,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-08-14",
         "reported": "2026-09-16",
         "updated": "2026-09-09",
-        "closed": null
+        "closed": "2026-12-18"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "Undeclared milk and pecans",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -10861,8 +11742,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-22T17:01:02.240Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 2,
         "backfilled": false
       }
     },
@@ -15149,14 +16030,14 @@
         "detail": "Voluntary: Firm initiated; customers first notified by Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
       },
       "status": {
-        "normalized": "open",
-        "agency": "Ongoing"
+        "normalized": "closed",
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-07-01",
         "reported": "2026-08-12",
         "updated": "2026-08-04",
-        "closed": null
+        "closed": "2026-12-14"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
@@ -15173,8 +16054,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-09-17T14:29:54.165Z",
-        "revisions": 0,
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 1,
         "backfilled": true
       }
     },
@@ -20757,19 +21638,18 @@
       },
       "status": {
         "normalized": "closed",
-        "agency": "Completed"
+        "agency": "Terminated"
       },
       "dates": {
         "event": "2026-05-06",
         "reported": "2026-06-24",
         "updated": "2026-06-16",
-        "closed": null
+        "closed": "2026-12-14"
       },
       "outbreak": null,
       "relatedToOutbreak": null,
       "reasonText": "The product contains unapproved colors chlorophyll E140 and E141.",
       "missing": [
-        "closedDate",
         "detection (FDA enforcement reports rarely say how a problem was found)"
       ],
       "inferred": [
@@ -20781,8 +21661,8 @@
       "rulesVersion": "1.0",
       "record": {
         "firstSeen": "2026-09-17T14:29:54.165Z",
-        "lastChanged": "2026-11-25T08:43:48.578Z",
-        "revisions": 1,
+        "lastChanged": "2026-12-22T00:43:27.702Z",
+        "revisions": 2,
         "backfilled": true
       }
     },

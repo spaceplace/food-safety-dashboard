@@ -1,6 +1,220 @@
 {
-  "generatedAt": "2026-12-21T15:37:48.406Z",
+  "generatedAt": "2026-12-22T00:43:27.702Z",
   "entries": [
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100244",
+      "slug": "fda-100244",
+      "title": "Joonsung Trading, Inc. recalls Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declare…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100424",
+      "slug": "fda-100424",
+      "title": "FRESHPOINT CENTRAL FLORIDA, INC. recalls Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by D…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100291",
+      "slug": "fda-100291",
+      "title": "Craft Kitchen, LLC recalls Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Wa…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100482",
+      "slug": "fda-100482",
+      "title": "HUEL INC recalls Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:98511",
+      "slug": "fda-98511",
+      "title": "USA LESS Inc. recalls Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100463",
+      "slug": "fda-100463",
+      "title": "United Trading Inc. recalls Gazab Sago Fryums, 14oz bag, UPC 841970020267. 20, 14oz retail packages per wholesale cas…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100377",
+      "slug": "fda-100377",
+      "title": "Naia, Inc. recalls Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100476",
+      "slug": "fda-100476",
+      "title": "Abdallah Incorporated recalls Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g). UPC 7 66684-00635 5. Abdallah Cand…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100353",
+      "slug": "fda-100353",
+      "title": "VESELKA LORIMER COMMISSARY LLC recalls Veselka Classic Potato and Cheese Pierogies",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "closed",
+      "id": "fda:100349",
+      "slug": "fda-100349",
+      "title": "SK Food Group recalls Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 co…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Completed"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100259",
+      "slug": "fda-100259",
+      "title": "YEHUDA DISTRIBUTION LLC recalls Community Foods, WHITE SPELT FLOUR, JOURNEY END'S FARM; 5 LBS; 7 PEARL STREET, CAMBRIDGE,…",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "added",
+      "id": "fda:100388",
+      "slug": "fda-100388",
+      "title": "LARBI INC HERB TO BODY recalls Herb to Body Yellow Dock Root C/S, 4 oz.",
+      "source": "FDA",
+      "fields": [],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "updated",
+      "id": "fda:99682",
+      "slug": "fda-99682",
+      "title": "Ferrero USA recalls Fannie May & XO Marshmallow Pixie S'mores Collection, 4.47oz",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "agency status",
+          "from": "Completed",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-18"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "closed",
+      "id": "fda:99351",
+      "slug": "fda-99351",
+      "title": "Eunha Fisheries Co., LTD recalls FLOUNDER SASHIMI WITH SAUCE; Keep Frozen; Net WT: 300g; UPC: 8 809342 366186",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        },
+        {
+          "field": "agency status",
+          "from": "Ongoing",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-14"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
+    {
+      "at": "2026-12-22T00:43:27.702Z",
+      "change": "updated",
+      "id": "fda:98926",
+      "slug": "fda-98926",
+      "title": "MID DOLCIARIA SRL recalls .155 CRUNCHY CANNOLI GLUTEN FREE intended use: DESSERT condition: shelf stable shelf life…",
+      "source": "FDA",
+      "fields": [
+        {
+          "field": "agency status",
+          "from": "Completed",
+          "to": "Terminated"
+        },
+        {
+          "field": "closed date",
+          "from": null,
+          "to": "2026-12-14"
+        }
+      ],
+      "count": null,
+      "note": null
+    },
     {
       "at": "2026-12-19T05:22:24.038Z",
       "change": "added",

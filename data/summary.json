@@ -82,7 +82,7 @@
       "publishedAt": "2026-12-18T02:29:04.000Z"
     }
   ],
-  "status": "ok",
+  "status": "cached",
   "note": null,
   "usage": {
     "inputTokens": 7233,
