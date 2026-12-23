@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T23:13:35.502Z",
+  "generatedAt": "2026-12-23T06:09:28.341Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-22T23:13:35.576Z",
+      "fetchedAt": "2026-12-23T06:09:28.391Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-22T23:14:03.591Z",
+      "fetchedAt": "2026-12-23T06:09:56.344Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-16",
@@ -24,14 +24,98 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-22T23:14:06.257Z",
+      "fetchedAt": "2026-12-23T06:09:59.811Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-18",
-      "itemCount": 507
+      "upstreamUpdated": "2026-12-22",
+      "itemCount": 508
     }
   },
   "items": [
+    {
+      "id": "fsis:PHA-12222026-01",
+      "slug": "fsis-pha-12222026-01",
+      "kind": "public-health-alert",
+      "source": "FSIS",
+      "sourceId": "PHA-12222026-01",
+      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-bean-rice-cheese-burrito-product-may-contain-turkey",
+      "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+      "firm": "Not named (public health alert)",
+      "product": "12 oz. plastic wrapped trays of two frozen “TRADER JOE’S BEAN, RICE & CHEESE BURRITOS” with a “BEST IF USED BY” date of 08/24/27 A.",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "turkey",
+        "dairy",
+        "ready-to-eat meals"
+      ],
+      "hazardType": "allergen",
+      "agents": [
+        {
+          "name": "Milk",
+          "group": "allergen"
+        },
+        {
+          "name": "Egg",
+          "group": "allergen"
+        },
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        }
+      ],
+      "classification": null,
+      "geography": {
+        "scope": "unspecified",
+        "states": [],
+        "stateCount": null,
+        "international": false,
+        "description": null
+      },
+      "rootCause": {
+        "category": "labeling-or-packaging-error",
+        "basis": "agency-coded",
+        "detail": "Misbranding"
+      },
+      "detection": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "correctiveAction": {
+        "category": "public-health-alert",
+        "detail": "FSIS issued a public health alert instead of requesting a recall"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Public Health Alert (active)"
+      },
+      "dates": {
+        "event": "2026-12-22",
+        "reported": "2026-12-22",
+        "updated": "2026-12-22",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": false,
+      "reasonText": "Misbranding",
+      "missing": [
+        "classification",
+        "distribution"
+      ],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-23T06:09:28.341Z",
+        "lastChanged": "2026-12-23T06:09:28.341Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fsis:PHA-12182026-001",
       "slug": "fsis-pha-12182026-001",
