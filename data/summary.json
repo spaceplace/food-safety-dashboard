@@ -74,8 +74,8 @@
       "publishedAt": "2026-12-17T19:57:00.000Z"
     }
   ],
-  "status": "cached",
-  "note": null,
+  "status": "failed",
+  "note": "Generated text failed the citation check twice: paragraph 2: uncited sentence: \"Organicgirl is recalling 16 oz.\"",
   "usage": {
     "inputTokens": 10146,
     "outputTokens": 885
