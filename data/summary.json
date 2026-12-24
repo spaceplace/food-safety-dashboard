@@ -1,40 +1,24 @@
 {
-  "generatedAt": "2026-12-22T23:14:08.340Z",
+  "generatedAt": "2026-12-24T23:01:44.398Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-15",
-  "windowTo": "2026-12-22",
+  "windowFrom": "2026-12-17",
+  "windowTo": "2026-12-24",
   "paragraphs": [
-    "A Salmonella outbreak linked to raw oysters is now over [1]. The outbreak, caused by Salmonella Telelkebir, resulted in 39 cases across 17 states with 9 hospitalizations and no deaths [1].",
-    "FRESHPOINT CENTRAL FLORIDA, INC. is recalling Item #010851, 1/40 CT Created Fresh Bulk 40 CT Breakfast Sandwich Sausage Egg with best-by date 03/25 due to possible Listeria monocytogenes contamination from recalled biscuits; this is a Class I recall distributed in Florida, Tennessee, and Georgia [2]. USA LESS Inc. is recalling Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men (UPC 724087947668) in a Class I recall because it contains undeclared drug ingredient Tadalafil and was sold online at usaless.com and possibly other websites [3].",
-    "organicgirl is recalling 400 cases of 16-ounce Baby Spring Mix due to potential Listeria monocytogenes contamination [14]. GoMacro is recalling Cherries + Berries MacroBar (2 oz) and Breakfast Variety Packs because they may contain cherry pits or fragments [18]. Raley's is recalling Fruit Cocktail in Peach and Pear Juice from one lot due to possible elevated lead levels [17]. California Snax is recalling Original Raw Sprouted Hummus and three flavor variants because they may contain undeclared sesame [12]. USDA issued a public health alert for Trader Joe's Traditional Meatloaf in Classic Tomato Sauce with various \"USE BY\" dates due to misbranding and unreported allergens; affected products were distributed in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas [11]."
+    "Multiple frozen burrito and meatloaf products from Trader Joe's are under public health alert for misbranding and undeclared allergens [1][2]. The 12 oz. frozen bean, rice & cheese burritos with a best-if-used-by date of 08/24/27 may contain turkey breakfast burrito filling and an undeclared allergen [1]. Trader Joe's traditional meatloaf in classic tomato sauce (16 oz., sold in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas with various use-by dates through 12/27) contains unreported allergens [2].",
+    "Church Brothers Farms is recalling Little Gems Salad Kit, Champagne due to undeclared egg that may cause serious allergic reactions [3][19]. California Snax recalled four hummus varieties—original, kalamata olive, zattar, and cilantro jalapeno—because they may contain undeclared sesame [5]. Cub Foods recalled two-count filled chocolate croissants from three stores due to undeclared hazelnut [6]. Klein's Naturals is recalling chocolate lentils that may contain traces of milk [7].",
+    "GoMacro recalled select lots of Cherries + Berries MacroBar and Breakfast Variety Packs because they may contain cherry pits or fragments [12]. Raley's recalled fruit cocktail in peach and pear juice from one lot due to possible elevated lead levels [11]. The FDA is investigating a new Salmonella Muenster outbreak that has sickened four people; the agency has not disclosed patient locations or ages [15]. RAWR is recalling one lot of Chicken Eats frozen raw cat food due to possible Salmonella contamination [4]."
   ],
   "sources": [
     {
       "n": 1,
-      "kind": "outbreak",
-      "title": "Salmonella Outbreak Linked to Raw Oysters",
-      "source": "CDC outbreak notice",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/index.html",
-      "publishedAt": "2026-12-16"
+      "kind": "recall",
+      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
+      "source": "USDA FSIS recall notice",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-bean-rice-cheese-burrito-product-may-contain-turkey",
+      "publishedAt": "2026-12-22"
     },
     {
       "n": 2,
-      "kind": "recall",
-      "title": "FRESHPOINT CENTRAL FLORIDA, INC. recalls Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by D…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=FRESHPOINT%20CENTRAL%20FLORIDA%2C%20INC.",
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "n": 3,
-      "kind": "recall",
-      "title": "USA LESS Inc. recalls Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc…",
-      "source": "FDA enforcement report",
-      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts?search_api_views_fulltext=USA%20LESS%20Inc.",
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "n": 11,
       "kind": "recall",
       "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
       "source": "USDA FSIS recall notice",
@@ -42,7 +26,23 @@
       "publishedAt": "2026-12-18"
     },
     {
-      "n": 12,
+      "n": 3,
+      "kind": "agency-notice",
+      "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "publishedAt": "2026-12-22T21:24:00.000Z"
+    },
+    {
+      "n": 4,
+      "kind": "agency-notice",
+      "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "publishedAt": "2026-12-22T21:14:00.000Z"
+    },
+    {
+      "n": 5,
       "kind": "agency-notice",
       "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
       "source": "FDA recall notice",
@@ -50,15 +50,23 @@
       "publishedAt": "2026-12-22T19:06:00.000Z"
     },
     {
-      "n": 14,
+      "n": 6,
       "kind": "agency-notice",
-      "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
+      "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
       "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-      "publishedAt": "2026-12-19T05:00:00.000Z"
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "publishedAt": "2026-12-22T18:22:00.000Z"
     },
     {
-      "n": 17,
+      "n": 7,
+      "kind": "agency-notice",
+      "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "publishedAt": "2026-12-21T22:29:00.000Z"
+    },
+    {
+      "n": 11,
       "kind": "agency-notice",
       "title": "Raley’s Voluntarily Recalls Raley’s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
       "source": "FDA recall notice",
@@ -66,18 +74,34 @@
       "publishedAt": "2026-12-18T05:00:00.000Z"
     },
     {
-      "n": 18,
+      "n": 12,
       "kind": "agency-notice",
       "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
       "source": "FDA recall notice",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
       "publishedAt": "2026-12-17T19:57:00.000Z"
+    },
+    {
+      "n": 15,
+      "kind": "news",
+      "title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues/",
+      "publishedAt": "2026-12-24T05:06:00.000Z"
+    },
+    {
+      "n": 19,
+      "kind": "news",
+      "title": "Church Brothers recalls bagged salad because of undeclared egg",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/",
+      "publishedAt": "2026-12-24T03:50:57.000Z"
     }
   ],
-  "status": "failed",
-  "note": "Generated text failed the citation check twice: paragraph 3: uncited sentence: \"Organicgirl 16 oz.\"",
+  "status": "ok",
+  "note": null,
   "usage": {
-    "inputTokens": 10146,
-    "outputTokens": 885
+    "inputTokens": 7127,
+    "outputTokens": 792
   }
 }
