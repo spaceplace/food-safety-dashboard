@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T06:16:09.936Z",
+  "generatedAt": "2026-12-24T13:59:41.692Z",
   "sources": {
     "news-foodsafetynews": {
       "name": "Food Safety News",
       "url": "https://www.foodsafetynews.com/feed/",
-      "fetchedAt": "2026-12-24T06:16:50.635Z",
+      "fetchedAt": "2026-12-24T14:00:09.827Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -13,7 +13,7 @@
     "news-fda-recalls": {
       "name": "FDA recall notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
-      "fetchedAt": "2026-12-24T06:16:50.637Z",
+      "fetchedAt": "2026-12-24T14:00:09.828Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -22,7 +22,7 @@
     "news-fda-outbreaks": {
       "name": "FDA outbreak notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
-      "fetchedAt": "2026-12-24T06:16:50.637Z",
+      "fetchedAt": "2026-12-24T14:00:09.829Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -31,7 +31,7 @@
     "news-fda-press": {
       "name": "FDA press release",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-      "fetchedAt": "2026-12-24T06:16:50.638Z",
+      "fetchedAt": "2026-12-24T14:00:09.830Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -40,7 +40,7 @@
     "news-google-news": {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=%22foodborne+outbreak%22+OR+%22food+recall%22&hl=en-US&gl=US&ceid=US:en",
-      "fetchedAt": "2026-12-24T06:16:50.638Z",
+      "fetchedAt": "2026-12-24T14:00:09.830Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -48,6 +48,17 @@
     }
   },
   "items": [
+    {
+      "id": "43096eb9176de11a",
+      "feed": "google-news",
+      "source": "Fast Company",
+      "kind": "news",
+      "title": "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDhPeW95QndBazFzYktDVHA3SzRDR3FZRUhJNHE2cUpWdGhIbndvVGhvVE1HcG10V19sREhqd0FKS0I3VzRwVzlpVHdvUUwwZ21jSDJXVldzWGNWLUp2U1BpeEF0alBybTRONmJsWlhuRFVibFpzOXVQTy1VTXV4RWRDNHRNUkVYTnBMUFdvU0R4T2pfbnFtZE11QjRpdURnUVZHY3VhQV8?oc=5",
+      "publishedAt": "2026-12-24T13:38:53.000Z",
+      "excerpt": "",
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
+    },
     {
       "id": "f1f38a4c06dd3a72",
       "feed": "foodsafetynews",
@@ -57,7 +68,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-heres-what-would-have-stopped-the-top-5-recalls-this-year/",
       "publishedAt": "2026-12-24T05:07:00.000Z",
       "excerpt": "None of the fixes is new. Test for the hazard you actually have. Make traceability enforceable. Tell the public when the recall starts, not when the paperwork is done.",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "a28f75fa9c9170df",
@@ -68,7 +79,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues/",
       "publishedAt": "2026-12-24T05:06:00.000Z",
       "excerpt": "The Food and Drug Administration is investigating a new outbreak of infections from Salmonella.The Salmonella Muenster outbreak has sickened four people but the FDA has not reported the patients’ ages or where they live. The agency has initiated traceback, onsite inspection and sample testing but i…",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "aa7dbcdf79e9409d",
@@ -79,7 +90,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/uk-records-one-death-in-mango-salmonella-outbreak/",
       "publishedAt": "2026-12-24T05:04:00.000Z",
       "excerpt": "A Salmonella outbreak earlier this year sickened more than 40 and killed one person in the United Kingdom and Jersey.Fresh pre-cut mango was the most likely vehicle of Salmonella Typhimurium infection.Between July and August 2026, 43 confirmed cases were reported with 36 in England, two each in",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "ef3619be1d9f7e43",
@@ -90,7 +101,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/scientists-show-safety-of-using-human-urine-on-produce/",
       "publishedAt": "2026-12-24T05:03:00.000Z",
       "excerpt": "Other research has looked at the impact of rising temperatures on certain diseases",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "67b9c353fafdbb82",
@@ -101,7 +112,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/proper-cooking-temperature-can-reduce-lasting-foodborne-illnesses/",
       "publishedAt": "2026-12-24T05:02:00.000Z",
       "excerpt": "Other tips: Eggnog is a holiday classic, but homemade recipes often call for raw eggs, which can carry Salmonella.",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "3acbd960b8b5de59",
@@ -112,7 +123,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/",
       "publishedAt": "2026-12-24T03:50:57.000Z",
       "excerpt": "Church Brothers Farms of Salinas, CA, is recalling Little Gems Salad Kit Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reactions if they consume this product.The recalled product was dis…",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "fa6c020a3d9eb778",
@@ -123,7 +134,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/dried-fish-recalled-because-of-botulism-risk-2/",
       "publishedAt": "2026-12-24T01:52:39.000Z",
       "excerpt": "Z2K Inc. of Saint Albans, NY, is recalling its 11-pound packages of “FRESH DRY FISH CALBASU-CALBASU/FISH DRY GHOINNYA” because the product was found to be uneviscerated. The recalled fish was distributed in retail stores in New York. The product comes in a 0.",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "d182c23dd7315735",
@@ -134,7 +145,7 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXFxVmQ2QTNuaEFKaXg2X3ZmZ2pCcTNMZF9kQ0VKaXZhMk5QX2w3QUhRdFJmVVBxQ0Roc1k2RjhtSjNQUXZSSGRlNU8xNHNNekZ0cWlNUjJmNjkxQzlrRlVHX25xNEtod2tNeDRoSFJRc3BuT1hIS0VZOXRpX3B4eVduUEJFb3JXQ3VmVUVneTA0SEXSAZgBQVVfeXFMUHA1RFZaZHZxak1wdDdnbnFQaGRrRlNUNW5tdUlURTJDalRjdkJuLW04MG5tNmNIZk9kbkZJUS1qM1ZTN2FMQWdBTzFadlRxdzVoYjFtUXNsclllNk9VR2syaVhQQW1SdjlBSVJlTFR5cVNRakpUMWk0aE5TS25uQmNrb2F1TFU2TWlTSTFoSXFydVFDd3ZncUU?oc=5",
       "publishedAt": "2026-12-23T09:37:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "6b1c581be3d825cc",
@@ -145,7 +156,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/fda-cdc-and-state-officials-wont-answer-questions-about-e-coli-outbreak/",
       "publishedAt": "2026-12-23T05:05:00.000Z",
       "excerpt": "State and federal public health officials are keeping their mouths shut about the recent outbreak of E. coli infections at Tufts University.As of Nov. 19 there were five confirmed cases of E. coli according to the university health services. The infections are suspected to have stemmed from Fresh at",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "94f61bcd8d2c52c5",
@@ -156,7 +167,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/uk-reveals-impact-of-cereulide-infant-formula-incident/",
       "publishedAt": "2026-12-23T05:03:00.000Z",
       "excerpt": "Four recommendations have been made to improve public health response in reaction to the cereulide contamination incident in the UK.An outbreak investigation was triggered by a national product recall in early 2026 by Nestlé of infant formula and further recalls of Nestlé and Danone infant milk pro…",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "ed34f807d208a48a",
@@ -167,7 +178,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/irish-meat-firm-fined-for-shelf-life-breaches/",
       "publishedAt": "2026-12-23T05:01:00.000Z",
       "excerpt": "Plus: Victim compensation ruling in NFCU case",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "3befed3a61f17fd7",
@@ -178,7 +189,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/fda-extends-comment-period-for-changing-cadmium-levels/",
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "excerpt": "The Food and Drug Administration is extending the public comment period by 60 days for its draft guidance titled “Action Levels for Cadmium in Processed Food Intended for Babies and Young Children.” The new deadline is Feb. 22, 2027.The FDA's draft guidance, released in October,",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "8b33e2af02ae4b81",
@@ -189,7 +200,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/trader-joes-burritos-recalled-because-of-consumer-complaint-about-undeclared-allergen/",
       "publishedAt": "2026-12-22T23:55:11.000Z",
       "excerpt": "The USDA’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for a bean, rice & cheese burrito, sold under the Trader Joe’s brand, because of misbranding and an undeclared allergen.The product labeled as “bean, rice & cheese burritos” may",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "00658193a7bd6fba",
@@ -200,7 +211,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
       "publishedAt": "2026-12-22T21:24:00.000Z",
       "excerpt": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this produ",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "86c880c4489e6897",
@@ -211,7 +222,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
       "publishedAt": "2026-12-22T21:14:00.000Z",
       "excerpt": "Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food and Drug Administration (FDA).",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "a15badcc944f5500",
@@ -222,7 +233,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
       "publishedAt": "2026-12-22T19:06:00.000Z",
       "excerpt": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious o",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "c93e64fd29661288",
@@ -233,7 +244,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
       "publishedAt": "2026-12-22T18:22:00.000Z",
       "excerpt": "EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "00f477c207ab16c8",
@@ -244,7 +255,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-12-days-of-christmas-outbreaks/",
       "publishedAt": "2026-12-22T05:07:00.000Z",
       "excerpt": "Together they account for more than 13,800 confirmed illnesses and three deaths.",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "033bf8142a5b3d2e",
@@ -255,7 +266,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/rare-salmonella-type-behind-outbreak-in-austria/",
       "publishedAt": "2026-12-22T05:05:00.000Z",
       "excerpt": "The number of reported Salmonella Haifa cases in Austria over the past five years has been very low, with only four cases in 2025.",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "4471627c60442e66",
@@ -266,7 +277,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/the-hidden-danger-in-holiday-cookie-dough/",
       "publishedAt": "2026-12-22T05:03:00.000Z",
       "excerpt": "My wife and I are planning to make Christmas cookies with our 1- and 3-year-old sons. I imagine we’ll end up with more flour and sprinkles on the floor than on the cookies. I’m also sure both boys will try to eat some of",
-      "fetchedAt": "2026-12-24T06:16:50.635Z"
+      "fetchedAt": "2026-12-24T14:00:09.827Z"
     },
     {
       "id": "d22e69139c0b4f15",
@@ -277,7 +288,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
       "publishedAt": "2026-12-21T22:29:00.000Z",
       "excerpt": "Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if they consume these products.",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "987cab1c2a30947a",
@@ -288,7 +299,18 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LcVBIQlhlS2l4T0dlbmptNkpzamJ3aFdiLV9QU2RHcEc2MUhPelFuY3JfaXpoRGRjTFlUUGZCSFNGVlBvRllScXV5SjBTbFZ2S3JYbzRidXFsVHow?oc=5",
       "publishedAt": "2026-12-21T22:09:18.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
+    },
+    {
+      "id": "5a761df1de5d3758",
+      "feed": "google-news",
+      "source": "The Argus",
+      "kind": "news",
+      "title": "TK Maxx 'do not eat' warning as food recalled due to health risk",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkM3b0VJbzFLOU9Ba3B5N3hJTXFONTNDVDYwUFhVbmxVVEtCOEg2VUxQTXVMRDUzOC1jQlNaN2NzdmczZE9lQnc2TU9KUEMzVEtpNDNMdUJoa3hiWTVocjhDRm8yc1diekVSNTgxNkxzbm9rRUM4QUQ3Z3NSdDdEN29YREU0Mlh1LWVlWGljX1JGYW1Ralgw?oc=5",
+      "publishedAt": "2026-12-19T09:58:13.000Z",
+      "excerpt": "",
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "457a41d61f56641c",
@@ -299,7 +321,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
       "publishedAt": "2026-12-19T05:00:00.000Z",
       "excerpt": "SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes, an organism that can cause serious and sometimes fatal infections in young children",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "bd6c30d7351c9588",
@@ -310,7 +332,7 @@
       "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
       "publishedAt": "2026-12-18T16:47:26.000Z",
       "excerpt": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "5531ff6f65cee408",
@@ -321,18 +343,7 @@
       "url": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
       "publishedAt": "2026-12-18T14:23:07.000Z",
       "excerpt": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
-    },
-    {
-      "id": "0c44d632ff40affb",
-      "feed": "google-news",
-      "source": "Wharfedale Observer",
-      "kind": "news",
-      "title": "TK Maxx 'do not eat' warning as food recalled due to health risk",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOXllUXJnOU1lamZCSWlIb1ZOY05wYlFjUUtQdF9vN09vaEZ4WTJJeXlBR2hibXphWnlFOHpBamY5YkJZMXBDR2phbW42cG1XaXBHWnc4dXdmUTNRUzMxQXEtSGM5VlQ1b0lqMjhDaHFWdlZ0RE5vYm5rbWlvY0g5TGJURU1DVllybGlBdVlfa3paLTRFekRxY1NnSUpfelZEQ1EwRmZ2QnduYXBXZ0J5NnhCV2s4XzVtSV9VbA?oc=5",
-      "publishedAt": "2026-12-18T08:39:27.000Z",
-      "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "21b5f8d389d91e73",
@@ -343,7 +354,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
       "publishedAt": "2026-12-18T05:00:00.000Z",
       "excerpt": "Raley’s is voluntarily recalling Raley’s Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "e77e8e06a2ca67e2",
@@ -354,7 +365,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
       "publishedAt": "2026-12-17T19:57:00.000Z",
       "excerpt": "December 17, 2026 – GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "6a7cdfea22c94223",
@@ -365,18 +376,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "publishedAt": "2026-12-16T22:19:00.000Z",
       "excerpt": "December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
-    },
-    {
-      "id": "9351b1bfb5cb1006",
-      "feed": "google-news",
-      "source": "KKTV",
-      "kind": "news",
-      "title": "Safety in the food chain: Watchdog raises alarm over food recall process",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGpBNXQ5eFcydWd4VlhCNkdfXzNydzBMSVFFMDVWcHkzMTJTSVAtdEJWOG81elh3bmxLYUM0TEFlQk52dURsczZLQmdPeDF5WXMyQTRUYkJiQ3FtMkQwZFJ2MVp3TGpOckh3OW5NMldCQkp4cWxWNE03NEVDN0t6UHRSVW5OdHNOanY4c3FoVmJ0cnFGek5qYlNVdkxSUl9YY0pBZTRaTFdLVEdSdUxxSXgyZw?oc=5",
-      "publishedAt": "2026-12-16T00:57:04.000Z",
-      "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "e19f91a0e51a6aaf",
@@ -387,7 +387,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "publishedAt": "2026-12-15T16:32:00.000Z",
       "excerpt": "Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consu",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "694c8188a12832c3",
@@ -398,7 +398,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNG9iblVMU2E4d2k2cU1BR0hNdEVPNkd4S1VZczJtdGJHU1lXbmFUZmwxOUc3VlF4WVlHOXdVc3NqYnR0NU84RGRkQzRIckJmY0U0ZHhuYWk1eEFpRVdJM0djTldkY3RTaEJkdDdycl9HbWswcHdONXZTYm43cFB6OHl5djFQWkNxbFA2eWlfLThHRkpSdFdjUldUc1F3WFE?oc=5",
       "publishedAt": "2026-12-15T14:09:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "96d931c1ba8dc48e",
@@ -409,7 +409,7 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wT1luS2FZb1l3alVwWW9mVVVEeS04aWtZMUFRRF95WHlBODVZNzNOZ1FDMk1xUUVkU1Nrci1tckptV3NpeUY1bk5pb251R3IycFc4U0VvNnJ0U2I1eVd2bm0zdDNCNllUMGN3NXdWcWxEZlQyV2ZUcQ?oc=5",
       "publishedAt": "2026-12-15T01:08:05.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "87f2485206c63b30",
@@ -420,7 +420,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
       "publishedAt": "2026-12-15T00:41:00.000Z",
       "excerpt": "December 8, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-t",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "16d5e1ffec71141c",
@@ -431,7 +431,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "publishedAt": "2026-12-14T19:58:00.000Z",
       "excerpt": "THOMASVILLE, GA., December 14, 2026 – Flowers Foods, Inc. (NYSE: FLO) is recalling multiple products produced at Lepage Bakeries – Cedar St. in Lewiston, Maine, due to the potential presence of aluminum fragments.",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "7ff87cad957f45ad",
@@ -442,7 +442,7 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rclVvc2RTekgtTS1hYUYxdGxwX3RLLWV4NlJ3YVhVbHdoVG9PbGZ1dU5HZ1FDY25lVHpNWE00WldQdG81YkJCc1hYUVdlS0poWG9iSlhHYWdZc3MwZVVjZnc5QTZNZFpSc3pOMjNNTy1DRXE4QlE?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "4ae01e97f976495e",
@@ -453,7 +453,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
       "publishedAt": "2026-12-11T21:35:00.000Z",
       "excerpt": "Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "671dfedfb8ed9e5a",
@@ -464,18 +464,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelZ1aDFEMV9YSXZrTzA3bVMyN3BDYzZDSVlySVM3U19CNUxPRlJabU8wYzVLa0FLZ3RMVGtZUFA3bk42TzE4VWFOUFNKR2xoczQ5b0JlWU9Uc1JrQTN0eExJc0V4Uy1kcl9mVlRSVXJLRWdWVjM3aGNBc0ZXc2RkRmtvLUIxbHJRTFVfeE1aRVNRdDBVNTlPMGJEcVJrUQ?oc=5",
       "publishedAt": "2026-12-09T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
-    },
-    {
-      "id": "a415807cbd645305",
-      "feed": "fda-recalls",
-      "source": "FDA recall notice",
-      "kind": "agency-notice",
-      "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "066117d4a2258410",
@@ -486,7 +475,18 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
       "publishedAt": "2026-12-09T05:00:00.000Z",
       "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
+    },
+    {
+      "id": "a415807cbd645305",
+      "feed": "fda-recalls",
+      "source": "FDA recall notice",
+      "kind": "agency-notice",
+      "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "excerpt": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "df2b33e53dd0e599",
@@ -497,7 +497,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejRYT0xQNHAydEptLXA1TURRUENhYW9HdnlDUV9udjJKLVhjUVZwUVdLWFZuZHBCb0UwYkdMbXp0NU91bWNvU3NMWFA4Z0RmRWJhS2JtWFRseUlJWC1vaW12cE8xT21yVEdfdmRYWmZueW5rUmNyU2RFY0dVSVJiQUxycGNEbDJfNWMxaWRpQmZhbnhRdEtTb2JaWEtwT0tRb21sZGVHenJ4ZkJ6NzVtN1hpOWR6VkVDNncyZ1dndnhxQQ?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "b7a63acc6cd28988",
@@ -508,7 +508,7 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2VYandrNi1WQ0VtbnpFbHlYSFEyUmQtZ0tqVnpSU0ZGa3RKQms1UmpLY1JvN2FzSW9XRi1sTUtXV05wT19kX053WWpNNFEtSTc1bjFHamVwNGE4N0xNN2hqT2NiN0JTNVlsQVBHb01DYXFGSmVJOE1LUUpsUTBTVHQwOVM1R1RyVEJqTVA0VDA?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "a8b677116d55c518",
@@ -519,7 +519,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "excerpt": "LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "7b264fd275f8d0b3",
@@ -530,7 +530,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
       "publishedAt": "2026-12-05T05:00:00.000Z",
       "excerpt": "Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "2e0c8c7bab861cc0",
@@ -541,7 +541,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "excerpt": "Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "6b444c3b1ce016d6",
@@ -552,7 +552,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
       "publishedAt": "2026-12-04T05:00:00.000Z",
       "excerpt": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they cons",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "be6db69d63064477",
@@ -563,7 +563,7 @@
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
       "publishedAt": "2026-12-03T21:04:00.000Z",
       "excerpt": "Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning. Amanita muscaria, also known as fly agaric, contains muscimol, iboteni",
-      "fetchedAt": "2026-12-24T06:16:50.637Z"
+      "fetchedAt": "2026-12-24T14:00:09.828Z"
     },
     {
       "id": "3e8506ef298b83ba",
@@ -574,7 +574,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcVEzTTR0YkNZZ1BCOEd2bGhYSHJRM1Z5X0JzOHZ2MFVkYXlXUDRNNnJ6UWhXOTk3VEg5NlBKZ0xtM3pLdzBRNlNUWHNuaGdyRF94b0szWm1XOW95ZGlwM2poOWxYR0JxbEVBa0phQTVHQVJvTEJ4blRrdE05TlQ1MFpKNmN4OWFzZ25iaEFnaVFiT1pSOVV4eVJfUTBrMG95QkRMYWVMNlRYb0lCSzlHU2lYUWZRWWVwbElMRXFUSVE5TnBJNXVYTEU1MHZxWTNQQWk3OVVrUWtGVDFQZUlrR1ZDX1k1ODkxRDMwS2NTeW0wSmVENk1vZUNGSUFZSUx4THNWTW94VWJFd2tIVTZrOVBkVFZTczhKdnZ2d2JVQlF0S2plMkpfS0NDQ1hzdUZDbU9j?oc=5",
       "publishedAt": "2026-12-03T19:42:01.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "00f1b7568d245571",
@@ -585,7 +585,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY01aUEVUWFZVMEswbmtseWE5Q25jNW5HT3hKLU5nTWg0ajRDUGlKS0lpV3B3b0Zid1BMa1NKcWp1LTJyLUlXc3RhMkhacVdudWFCY1VKR2R2ZUtFTGkzRzNGaDNtX0l2Skh3ZEI4UjJKcUdnZmIxaFFPTmV4U1ZvMWZhOUpXcGJyZVlzUmMwNExuaE0wRVl6WVhfUHRfQUYybVRyVW53?oc=5",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "f6d37c17c6b27ec7",
@@ -596,7 +596,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZld3SjFmbmhWeTczLTZoMkRwTFVNd1hNMjFhdFZkNkt3UEVVVUx1cHVWZFJGX29qaHRFQ3BaaVBURGl3ZFdwRTByd3lqZkxJOWN2Uy1EUXhzcjRqbWJ1a2ZDUmRXOTJPUWRHTWxPRER2aTljS0RmRzc1MjV1SmFCMXJXbDFQT3kxdUNJdXRNQi15RDJ0MEdkbHhvZ2NBNHRtYU9ISnJJS2Q?oc=5",
       "publishedAt": "2026-12-01T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     },
     {
       "id": "9e3cd87ea4c8b265",
@@ -607,7 +607,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdTdGV3VUZWt5bWY3VEFRY0E5RWF6RzI4N3JSQURPcGxPYXpQaC1GVVNyMVdBWnJzNGNuZk0wUGJOZ05vZExYMGNONmZyNEpJenpOTUp4dzJOVE9CeTlLY1Nyd3ZheWVVb3lFeUtRVUhLRlFjenJtTXRPSFVvWnlieEdtcGJYQkdaY0t3QW5zdUpwbU9aUEsyazBVcjc0Tmk0NGVqVUxOWnpXVlg1WWVDU1pBUjI5Si1Xekl5NUZyemFFa2M4N2F1Y09HSWFkNzlCVUlrYk9HbFk2S2NINUQ3eUZNOFZUczJrZWxtS1I3WHM0UXlHOF9KWjl3?oc=5",
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-24T06:16:50.638Z"
+      "fetchedAt": "2026-12-24T14:00:09.830Z"
     }
   ]
 }

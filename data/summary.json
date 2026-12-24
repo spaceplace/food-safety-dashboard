@@ -75,7 +75,7 @@
     }
   ],
   "status": "failed",
-  "note": "Generated text failed the citation check twice: paragraph 2: uncited sentence: \"Organicgirl is recalling 16 oz.\"",
+  "note": "Generated text failed the citation check twice: paragraph 3: uncited sentence: \"Organicgirl 16 oz.\"",
   "usage": {
     "inputTokens": 10146,
     "outputTokens": 885
