@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T23:01:13.088Z",
+  "generatedAt": "2026-12-25T06:15:48.205Z",
   "rulesVersion": "1.0",
   "windowStart": "2021-01-01",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-24T23:01:13.157Z",
+      "fetchedAt": "2026-12-25T06:15:48.280Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -15,7 +15,7 @@
     "fda-openfda": {
       "name": "FDA food recalls (openFDA enforcement reports)",
       "url": "https://api.fda.gov/food/enforcement.json",
-      "fetchedAt": "2026-12-24T23:01:39.121Z",
+      "fetchedAt": "2026-12-25T06:16:19.117Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-16",
@@ -24,14 +24,92 @@
     "fsis-recalls": {
       "name": "USDA FSIS recalls (recall API)",
       "url": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
-      "fetchedAt": "2026-12-24T23:01:42.269Z",
+      "fetchedAt": "2026-12-25T06:16:23.131Z",
       "ok": true,
       "error": null,
-      "upstreamUpdated": "2026-12-22",
-      "itemCount": 508
+      "upstreamUpdated": "2026-12-24",
+      "itemCount": 509
     }
   },
   "items": [
+    {
+      "id": "fsis:030-2026",
+      "slug": "fsis-030-2026",
+      "kind": "recall",
+      "source": "FSIS",
+      "sourceId": "030-2026",
+      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
+      "sourceRecordUrl": "https://www.fsis.usda.gov/fsis/api/recall/v/1",
+      "firm": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza",
+      "product": "31-oz. cardboard box packages containing “CHICAGO’s Home Run Inn PREMIUM PIZZERIA SAUSAGE & UNCURED PEPPERONI CLASSIC PIZZA” with UPC “0-31205-05100-9,” lot code “1ABB,” best by date “MAY 05 2027,” a…",
+      "productCategory": "prepared-foods",
+      "foodKeys": [
+        "pork"
+      ],
+      "hazardType": "physical",
+      "agents": [
+        {
+          "name": "Plastic or rubber",
+          "group": "physical"
+        }
+      ],
+      "classification": "Class I",
+      "geography": {
+        "scope": "multi-state",
+        "states": [
+          "CO",
+          "IL",
+          "MN",
+          "NC",
+          "SC"
+        ],
+        "stateCount": 5,
+        "international": false,
+        "description": "CO, IL, MN, NC, SC"
+      },
+      "rootCause": {
+        "category": "not-stated",
+        "basis": "not-stated",
+        "detail": null
+      },
+      "detection": {
+        "category": "consumer-complaint",
+        "basis": "inferred",
+        "detail": "The problem was discovered when the establishment notified FSIS that they received three consumer complaints reporting orange plastic embedded in the pizza product."
+      },
+      "correctiveAction": {
+        "category": "voluntary-recall",
+        "detail": "FSIS recall (all FSIS recalls are voluntary)"
+      },
+      "status": {
+        "normalized": "open",
+        "agency": "Active Recall"
+      },
+      "dates": {
+        "event": "2026-12-24",
+        "reported": "2026-12-24",
+        "updated": "2026-12-24",
+        "closed": null
+      },
+      "outbreak": null,
+      "relatedToOutbreak": false,
+      "reasonText": "Product Contamination",
+      "missing": [],
+      "inferred": [
+        "hazardType",
+        "agents",
+        "productCategory",
+        "detection"
+      ],
+      "rulesVersion": "1.0",
+      "record": {
+        "firstSeen": "2026-12-25T06:15:48.205Z",
+        "lastChanged": "2026-12-25T06:15:48.205Z",
+        "revisions": 0,
+        "backfilled": false
+      }
+    },
     {
       "id": "fsis:PHA-12222026-01",
       "slug": "fsis-pha-12222026-01",
