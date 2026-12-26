@@ -1,16 +1,24 @@
 {
-  "generatedAt": "2026-12-24T23:01:44.398Z",
+  "generatedAt": "2026-12-26T06:03:51.473Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-17",
-  "windowTo": "2026-12-24",
+  "windowFrom": "2026-12-19",
+  "windowTo": "2026-12-26",
   "paragraphs": [
-    "Multiple frozen burrito and meatloaf products from Trader Joe's are under public health alert for misbranding and undeclared allergens [1][2]. The 12 oz. frozen bean, rice & cheese burritos with a best-if-used-by date of 08/24/27 may contain turkey breakfast burrito filling and an undeclared allergen [1]. Trader Joe's traditional meatloaf in classic tomato sauce (16 oz., sold in Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, and Texas with various use-by dates through 12/27) contains unreported allergens [2].",
-    "Church Brothers Farms is recalling Little Gems Salad Kit, Champagne due to undeclared egg that may cause serious allergic reactions [3][19]. California Snax recalled four hummus varieties—original, kalamata olive, zattar, and cilantro jalapeno—because they may contain undeclared sesame [5]. Cub Foods recalled two-count filled chocolate croissants from three stores due to undeclared hazelnut [6]. Klein's Naturals is recalling chocolate lentils that may contain traces of milk [7].",
-    "GoMacro recalled select lots of Cherries + Berries MacroBar and Breakfast Variety Packs because they may contain cherry pits or fragments [12]. Raley's recalled fruit cocktail in peach and pear juice from one lot due to possible elevated lead levels [11]. The FDA is investigating a new Salmonella Muenster outbreak that has sickened four people; the agency has not disclosed patient locations or ages [15]. RAWR is recalling one lot of Chicken Eats frozen raw cat food due to possible Salmonella contamination [4]."
+    "A frozen sausage and pepperoni pizza from Home Run Inn Pizza is being recalled due to possible foreign matter contamination [1][13]. The affected product is a 31-ounce box with UPC 0-31205-05100-9, lot code 1ABB, and best-by date May 05, 2027, sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Consumers should not eat this product [1].",
+    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential contamination with Clostridium botulinum, which can cause life-threatening illness or death [3][15]. Consumers are warned not to use these products [3]. The FDA is also investigating a new Salmonella Muenster outbreak that has sickened four people, though patient ages and locations have not been reported [23].",
+    "Several products are being recalled for undeclared allergens: Trader Joe's Bean, Rice & Cheese Burritos may contain turkey and an undeclared allergen [2]; Church Brothers Farms Little Gems Salad Kit, Champagne may contain undeclared egg [4]; California Snax hummus products may contain undeclared sesame [6]; Cub Foods two-count filled chocolate croissants may contain undeclared hazelnuts [7]; and Klein's Naturals Chocolate Lentil Line may contain traces of milk [8]. Additionally, organicgirl is recalling 16-ounce Baby Spring Mix due to potential Listeria monocytogenes contamination [9], and RAWR is recalling one lot of Chicken Eats frozen raw cat food due to possible Salmonella [5]."
   ],
   "sources": [
     {
       "n": 1,
+      "kind": "recall",
+      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+      "source": "USDA FSIS recall notice",
+      "url": "https://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "n": 2,
       "kind": "recall",
       "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
       "source": "USDA FSIS recall notice",
@@ -18,15 +26,15 @@
       "publishedAt": "2026-12-22"
     },
     {
-      "n": 2,
-      "kind": "recall",
-      "title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
-      "source": "USDA FSIS recall notice",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
-      "publishedAt": "2026-12-18"
+      "n": 3,
+      "kind": "agency-notice",
+      "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+      "publishedAt": "2026-12-25T00:23:00.000Z"
     },
     {
-      "n": 3,
+      "n": 4,
       "kind": "agency-notice",
       "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
       "source": "FDA recall notice",
@@ -34,7 +42,7 @@
       "publishedAt": "2026-12-22T21:24:00.000Z"
     },
     {
-      "n": 4,
+      "n": 5,
       "kind": "agency-notice",
       "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
       "source": "FDA recall notice",
@@ -42,7 +50,7 @@
       "publishedAt": "2026-12-22T21:14:00.000Z"
     },
     {
-      "n": 5,
+      "n": 6,
       "kind": "agency-notice",
       "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
       "source": "FDA recall notice",
@@ -50,7 +58,7 @@
       "publishedAt": "2026-12-22T19:06:00.000Z"
     },
     {
-      "n": 6,
+      "n": 7,
       "kind": "agency-notice",
       "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
       "source": "FDA recall notice",
@@ -58,7 +66,7 @@
       "publishedAt": "2026-12-22T18:22:00.000Z"
     },
     {
-      "n": 7,
+      "n": 8,
       "kind": "agency-notice",
       "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
       "source": "FDA recall notice",
@@ -66,42 +74,42 @@
       "publishedAt": "2026-12-21T22:29:00.000Z"
     },
     {
-      "n": 11,
+      "n": 9,
       "kind": "agency-notice",
-      "title": "Raley’s Voluntarily Recalls Raley’s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
+      "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
       "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "publishedAt": "2026-12-18T05:00:00.000Z"
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "publishedAt": "2026-12-19T05:00:00.000Z"
     },
     {
-      "n": 12,
-      "kind": "agency-notice",
-      "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-      "publishedAt": "2026-12-17T19:57:00.000Z"
+      "n": 13,
+      "kind": "news",
+      "title": "27 tons of frozen pizza recalled after consumer complaints about plastic",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/27-tons-of-frozen-pizza-recalled-after-consumer-complaints-about-plastic/",
+      "publishedAt": "2026-12-26T02:37:29.000Z"
     },
     {
       "n": 15,
+      "kind": "news",
+      "title": "Pear and apple sauce and tomato relish recalled because of botulism risk",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/pear-and-apple-sauce-and-tomato-relish-recalled-because-of-botulism-risk/",
+      "publishedAt": "2026-12-26T02:03:57.000Z"
+    },
+    {
+      "n": 23,
       "kind": "news",
       "title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues/",
       "publishedAt": "2026-12-24T05:06:00.000Z"
-    },
-    {
-      "n": 19,
-      "kind": "news",
-      "title": "Church Brothers recalls bagged salad because of undeclared egg",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/",
-      "publishedAt": "2026-12-24T03:50:57.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 7127,
-    "outputTokens": 792
+    "inputTokens": 3282,
+    "outputTokens": 401
   }
 }
