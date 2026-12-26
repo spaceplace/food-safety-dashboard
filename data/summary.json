@@ -106,7 +106,7 @@
       "publishedAt": "2026-12-24T05:06:00.000Z"
     }
   ],
-  "status": "ok",
+  "status": "cached",
   "note": null,
   "usage": {
     "inputTokens": 3282,
