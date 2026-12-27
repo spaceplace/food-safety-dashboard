@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-26T06:03:51.473Z",
+  "generatedAt": "2026-12-27T13:29:24.627Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-19",
-  "windowTo": "2026-12-26",
+  "windowFrom": "2026-12-20",
+  "windowTo": "2026-12-27",
   "paragraphs": [
-    "A frozen sausage and pepperoni pizza from Home Run Inn Pizza is being recalled due to possible foreign matter contamination [1][13]. The affected product is a 31-ounce box with UPC 0-31205-05100-9, lot code 1ABB, and best-by date May 05, 2027, sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Consumers should not eat this product [1].",
-    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential contamination with Clostridium botulinum, which can cause life-threatening illness or death [3][15]. Consumers are warned not to use these products [3]. The FDA is also investigating a new Salmonella Muenster outbreak that has sickened four people, though patient ages and locations have not been reported [23].",
-    "Several products are being recalled for undeclared allergens: Trader Joe's Bean, Rice & Cheese Burritos may contain turkey and an undeclared allergen [2]; Church Brothers Farms Little Gems Salad Kit, Champagne may contain undeclared egg [4]; California Snax hummus products may contain undeclared sesame [6]; Cub Foods two-count filled chocolate croissants may contain undeclared hazelnuts [7]; and Klein's Naturals Chocolate Lentil Line may contain traces of milk [8]. Additionally, organicgirl is recalling 16-ounce Baby Spring Mix due to potential Listeria monocytogenes contamination [9], and RAWR is recalling one lot of Chicken Eats frozen raw cat food due to possible Salmonella [5]."
+    "A Class I recall is underway for Chicago's Home Run Inn Premium Pizzeria Sausage & Uncased Pepperoni Classic Pizza in 31-ounce boxes with lot code \"1ABB\" and best-by date \"MAY 05 2027\" (UPC 0-31205-05100-9) due to possible foreign matter contamination, specifically orange plastic [1][13]. The affected product was sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Consumers should not eat this pizza and should dispose of it or return it to the store [1].",
+    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential Clostridium botulinum contamination, which can cause life-threatening illness or death [3][15]. Consumers should not use these products [3]. Additionally, Trader Joe's Bean, Rice & Cheese Burritos with a \"BEST IF USED BY\" date of 08/24/27 may contain undeclared allergens and turkey breakfast burrito filling instead of the labeled contents [2].",
+    "Several allergy-related recalls are in effect: Church Brothers Farms' Little Gems Salad Kit, Champagne contains undeclared egg [5]; California Snax hummus varieties (Original Raw Sprouted, Kalamata Olive, Zattar, and Cilantro Jalapeno) may contain undeclared sesame [7]; Cub Foods' two-count filled chocolate croissants sold at three Minnesota locations contain undeclared hazelnuts [8]; and Klein's Naturals Chocolate Lentil Line may contain undeclared milk [9].",
+    "The FDA is investigating a new Salmonella Muenster outbreak that has sickened four people [24]."
   ],
   "sources": [
     {
@@ -34,7 +35,7 @@
       "publishedAt": "2026-12-25T00:23:00.000Z"
     },
     {
-      "n": 4,
+      "n": 5,
       "kind": "agency-notice",
       "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
       "source": "FDA recall notice",
@@ -42,15 +43,7 @@
       "publishedAt": "2026-12-22T21:24:00.000Z"
     },
     {
-      "n": 5,
-      "kind": "agency-notice",
-      "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
-      "publishedAt": "2026-12-22T21:14:00.000Z"
-    },
-    {
-      "n": 6,
+      "n": 7,
       "kind": "agency-notice",
       "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
       "source": "FDA recall notice",
@@ -58,7 +51,7 @@
       "publishedAt": "2026-12-22T19:06:00.000Z"
     },
     {
-      "n": 7,
+      "n": 8,
       "kind": "agency-notice",
       "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
       "source": "FDA recall notice",
@@ -66,20 +59,12 @@
       "publishedAt": "2026-12-22T18:22:00.000Z"
     },
     {
-      "n": 8,
+      "n": 9,
       "kind": "agency-notice",
       "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
       "source": "FDA recall notice",
       "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
       "publishedAt": "2026-12-21T22:29:00.000Z"
-    },
-    {
-      "n": 9,
-      "kind": "agency-notice",
-      "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-      "publishedAt": "2026-12-19T05:00:00.000Z"
     },
     {
       "n": 13,
@@ -98,7 +83,7 @@
       "publishedAt": "2026-12-26T02:03:57.000Z"
     },
     {
-      "n": 23,
+      "n": 24,
       "kind": "news",
       "title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
       "source": "Food Safety News",
@@ -106,10 +91,10 @@
       "publishedAt": "2026-12-24T05:06:00.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 3282,
-    "outputTokens": 401
+    "inputTokens": 3298,
+    "outputTokens": 416
   }
 }
