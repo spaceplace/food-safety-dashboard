@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-27T13:29:24.627Z",
+  "generatedAt": "2026-12-28T22:35:48.715Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-20",
-  "windowTo": "2026-12-27",
+  "windowFrom": "2026-12-21",
+  "windowTo": "2026-12-28",
   "paragraphs": [
-    "A Class I recall is underway for Chicago's Home Run Inn Premium Pizzeria Sausage & Uncased Pepperoni Classic Pizza in 31-ounce boxes with lot code \"1ABB\" and best-by date \"MAY 05 2027\" (UPC 0-31205-05100-9) due to possible foreign matter contamination, specifically orange plastic [1][13]. The affected product was sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Consumers should not eat this pizza and should dispose of it or return it to the store [1].",
-    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential Clostridium botulinum contamination, which can cause life-threatening illness or death [3][15]. Consumers should not use these products [3]. Additionally, Trader Joe's Bean, Rice & Cheese Burritos with a \"BEST IF USED BY\" date of 08/24/27 may contain undeclared allergens and turkey breakfast burrito filling instead of the labeled contents [2].",
-    "Several allergy-related recalls are in effect: Church Brothers Farms' Little Gems Salad Kit, Champagne contains undeclared egg [5]; California Snax hummus varieties (Original Raw Sprouted, Kalamata Olive, Zattar, and Cilantro Jalapeno) may contain undeclared sesame [7]; Cub Foods' two-count filled chocolate croissants sold at three Minnesota locations contain undeclared hazelnuts [8]; and Klein's Naturals Chocolate Lentil Line may contain undeclared milk [9].",
-    "The FDA is investigating a new Salmonella Muenster outbreak that has sickened four people [24]."
+    "A Class I recall of Home Run Inn frozen pizza is underway due to possible orange plastic contamination [20]. The affected product is Chicago's Home Run Inn Premium Pizzeria Sausage & Uncured Pepperoni Classic Pizza in 31-ounce boxes with UPC 0-31205-05100-9, lot code 1ABB, and best-by date May 05 2027, sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Consumers should not eat this product [1].",
+    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential Clostridium botulinum contamination, which can cause life-threatening illness or death [3]. Consumers are warned not to use these products even if unopened [22]. Additionally, Trader Joe's Bean, Rice & Cheese Burritos with a best-if-used-by date of 08/24/27 may contain undeclared allergens because they could have incorrect filling [2].",
+    "Several allergen-related recalls affect consumers this week: Klein's Naturals Chocolate Lentil Line may contain undeclared milk [9], Calif Snax hummus varieties may contain undeclared sesame [7], and Cub Foods two-count chocolate croissants sold at three Cub locations may contain unlabeled hazelnuts [8]. Church Brothers Farms Little Gems Salad Kit, Champagne may contain undeclared egg [5]. The FDA is investigating a new Salmonella Muenster outbreak that has sickened four people [32]."
   ],
   "sources": [
     {
@@ -67,7 +66,7 @@
       "publishedAt": "2026-12-21T22:29:00.000Z"
     },
     {
-      "n": 13,
+      "n": 20,
       "kind": "news",
       "title": "27 tons of frozen pizza recalled after consumer complaints about plastic",
       "source": "Food Safety News",
@@ -75,7 +74,7 @@
       "publishedAt": "2026-12-26T02:37:29.000Z"
     },
     {
-      "n": 15,
+      "n": 22,
       "kind": "news",
       "title": "Pear and apple sauce and tomato relish recalled because of botulism risk",
       "source": "Food Safety News",
@@ -83,7 +82,7 @@
       "publishedAt": "2026-12-26T02:03:57.000Z"
     },
     {
-      "n": 24,
+      "n": 32,
       "kind": "news",
       "title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
       "source": "Food Safety News",
@@ -91,10 +90,10 @@
       "publishedAt": "2026-12-24T05:06:00.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 3298,
-    "outputTokens": 416
+    "inputTokens": 3350,
+    "outputTokens": 373
   }
 }
