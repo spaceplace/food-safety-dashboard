@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-28T22:35:48.715Z",
+  "generatedAt": "2026-12-30T06:41:32.920Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-21",
-  "windowTo": "2026-12-28",
+  "windowFrom": "2026-12-23",
+  "windowTo": "2026-12-30",
   "paragraphs": [
-    "A Class I recall of Home Run Inn frozen pizza is underway due to possible orange plastic contamination [20]. The affected product is Chicago's Home Run Inn Premium Pizzeria Sausage & Uncured Pepperoni Classic Pizza in 31-ounce boxes with UPC 0-31205-05100-9, lot code 1ABB, and best-by date May 05 2027, sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Consumers should not eat this product [1].",
-    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential Clostridium botulinum contamination, which can cause life-threatening illness or death [3]. Consumers are warned not to use these products even if unopened [22]. Additionally, Trader Joe's Bean, Rice & Cheese Burritos with a best-if-used-by date of 08/24/27 may contain undeclared allergens because they could have incorrect filling [2].",
-    "Several allergen-related recalls affect consumers this week: Klein's Naturals Chocolate Lentil Line may contain undeclared milk [9], Calif Snax hummus varieties may contain undeclared sesame [7], and Cub Foods two-count chocolate croissants sold at three Cub locations may contain unlabeled hazelnuts [8]. Church Brothers Farms Little Gems Salad Kit, Champagne may contain undeclared egg [5]. The FDA is investigating a new Salmonella Muenster outbreak that has sickened four people [32]."
+    "A Class I recall affects frozen sausage and pepperoni pizza sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1]. Woodridge 31 Copacking Company LLC and Home Run Inn Pizza are recalling 31-oz. boxes of \"CHICAGO's Home Run Inn PREMIUM PIZZERIA SAUSAGE & UNCURED PEPPERONI CLASSIC PIZZA\" with UPC 0-31205-05100-9, lot code 1ABB, and best-by date May 05 2027 due to possible foreign matter contamination [1].",
+    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce because they may be contaminated with Clostridium botulinum, which can cause life-threatening illness or death [4]. Consumers should not use these products [4]. Novacab S.A.P.I. de C.V. has expanded its recall of cake products to include two additional lot codes, L12086 and L12096, due to potential Listeria monocytogenes contamination [3]. South Asian Food Inc. is recalling 200-gram packages of \"Dry Silver Pomfret\" because the product is uneviscerated [2]. Superior Foods Company is voluntarily recalling Hy-Vee brand Ranch Dip because certain packages contain undeclared egg, which poses a risk to people with egg allergies or sensitivities [10]. Abbott has voluntarily recalled fifty-two lots of select therapeutic nutrition products in 8-fluid-ounce cartons due to potential spoilage, though mass-market retail products are not impacted [5]."
   ],
   "sources": [
     {
@@ -19,14 +18,22 @@
     },
     {
       "n": 2,
-      "kind": "recall",
-      "title": "FSIS Issues Public Health Alert For Bean, Rice & Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
-      "source": "USDA FSIS recall notice",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-bean-rice-cheese-burrito-product-may-contain-turkey",
-      "publishedAt": "2026-12-22"
+      "kind": "agency-notice",
+      "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "publishedAt": "2026-12-28T22:36:00.000Z"
     },
     {
       "n": 3,
+      "kind": "agency-notice",
+      "title": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk",
+      "source": "FDA recall notice",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+      "publishedAt": "2026-12-28T17:47:00.000Z"
+    },
+    {
+      "n": 4,
       "kind": "agency-notice",
       "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
       "source": "FDA recall notice",
@@ -36,64 +43,24 @@
     {
       "n": 5,
       "kind": "agency-notice",
-      "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+      "title": "Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted",
       "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-      "publishedAt": "2026-12-22T21:24:00.000Z"
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+      "publishedAt": "2026-12-23T18:23:00.000Z"
     },
     {
-      "n": 7,
-      "kind": "agency-notice",
-      "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "publishedAt": "2026-12-22T19:06:00.000Z"
-    },
-    {
-      "n": 8,
-      "kind": "agency-notice",
-      "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "publishedAt": "2026-12-22T18:22:00.000Z"
-    },
-    {
-      "n": 9,
-      "kind": "agency-notice",
-      "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
-      "source": "FDA recall notice",
-      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-      "publishedAt": "2026-12-21T22:29:00.000Z"
-    },
-    {
-      "n": 20,
+      "n": 10,
       "kind": "news",
-      "title": "27 tons of frozen pizza recalled after consumer complaints about plastic",
+      "title": "Hy-Vee dip recalled because of undeclared egg",
       "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/27-tons-of-frozen-pizza-recalled-after-consumer-complaints-about-plastic/",
-      "publishedAt": "2026-12-26T02:37:29.000Z"
-    },
-    {
-      "n": 22,
-      "kind": "news",
-      "title": "Pear and apple sauce and tomato relish recalled because of botulism risk",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/pear-and-apple-sauce-and-tomato-relish-recalled-because-of-botulism-risk/",
-      "publishedAt": "2026-12-26T02:03:57.000Z"
-    },
-    {
-      "n": 32,
-      "kind": "news",
-      "title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
-      "source": "Food Safety News",
-      "url": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues/",
-      "publishedAt": "2026-12-24T05:06:00.000Z"
+      "url": "https://www.foodsafetynews.com/2026/12/hy-vee-dip-recalled-because-of-undeclared-egg/",
+      "publishedAt": "2026-12-30T02:28:20.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 3350,
-    "outputTokens": 373
+    "inputTokens": 2484,
+    "outputTokens": 381
   }
 }
