@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T06:36:51.994Z",
+  "generatedAt": "2026-12-31T19:56:13.180Z",
   "sources": {
     "news-foodsafetynews": {
       "name": "Food Safety News",
       "url": "https://www.foodsafetynews.com/feed/",
-      "fetchedAt": "2026-12-31T06:37:13.702Z",
+      "fetchedAt": "2026-12-31T19:56:37.513Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -14,8 +14,8 @@
       "name": "FDA recall notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
       "fetchedAt": "2026-12-31T06:37:13.703Z",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 401 for https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/food-safety-recalls/rss.xml",
       "upstreamUpdated": null,
       "itemCount": 20
     },
@@ -23,8 +23,8 @@
       "name": "FDA outbreak notice",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
       "fetchedAt": "2026-12-31T06:37:13.703Z",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 401 for https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/fda-outbreaks/rss.xml",
       "upstreamUpdated": null,
       "itemCount": 0
     },
@@ -32,19 +32,19 @@
       "name": "FDA press release",
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
       "fetchedAt": "2026-12-31T06:37:13.704Z",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 401 for https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
       "upstreamUpdated": null,
       "itemCount": 2
     },
     "news-google-news": {
       "name": "Google News",
       "url": "https://news.google.com/rss/search?q=%22foodborne+outbreak%22+OR+%22food+recall%22&hl=en-US&gl=US&ceid=US:en",
-      "fetchedAt": "2026-12-31T06:37:13.704Z",
+      "fetchedAt": "2026-12-31T19:56:37.515Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
-      "itemCount": 17
+      "itemCount": 16
     }
   },
   "items": [
@@ -57,7 +57,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-the-outbreaks-of-2026-that-never-got-a-name-from-fda/",
       "publishedAt": "2026-12-31T05:06:00.000Z",
       "excerpt": "A few names did reach the public this year, through other doors.",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "5c4505e99d6ccff3",
@@ -68,7 +68,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/four-jailed-after-deadly-botulism-outbreak-in-russia/",
       "publishedAt": "2026-12-31T05:05:00.000Z",
       "excerpt": "Consumption of a salad product caused a large outbreak of botulism, leading to two deaths and causing varying degrees of harm to the health of 298 individuals.",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "53f6af562b165892",
@@ -79,7 +79,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/listeria-outbreak-traced-to-cheese/",
       "publishedAt": "2026-12-31T05:03:00.000Z",
       "excerpt": "Public health officials are investigating an outbreak of Listeria monocytogenes infections traced to brie cheese.The cheese was produced by Point Reyes Farmstead Cheese Company of Point Reyes Station, CA. Three varieties of the company’s cheese have been recalled — Brie Cheese; Truffle Brie Cheese;…",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "4a4222cf8be73789",
@@ -90,7 +90,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/italian-outbreaks-hit-decade-high/",
       "publishedAt": "2026-12-31T05:01:00.000Z",
       "excerpt": "Italy has seen a rise in outbreaks in 2025 to a decade-high with a quarter of epidemics caused by Salmonella.In total, 238 foodborne outbreaks were reported, 38 more than in 2024. This is the highest number in the past 10 years, according to the Istituto Superiore di Sanit&",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "b81763ff6be7e3fd",
@@ -101,7 +101,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/sandwiches-recalled-because-of-undeclared-sesame-eggs/",
       "publishedAt": "2026-12-31T02:08:45.000Z",
       "excerpt": "\"The Original Sandwich King” is voluntarily recalling its wholesale subs and sandwiches, sold individually, because of undeclared sesame and egg allergens. People who have an allergy or severe sensitivity to sesame or egg run the risk of a serious or life-threatening allergic reaction if they consu…",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "c9b38e2b8e89fe9b",
@@ -123,7 +123,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/nyc-reports-huge-increase-in-listeria-infections/",
       "publishedAt": "2026-12-30T05:05:00.000Z",
       "excerpt": "The health department has not reported a suspected source of the pathogen",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "3083fe0ac2695052",
@@ -134,7 +134,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/eu-rejects-food-irradiation-approval-request/",
       "publishedAt": "2026-12-30T05:01:00.000Z",
       "excerpt": "A food irradiation facility in Turkey requesting European approval does not meet the necessary requirements, according to an audit report.The DG Sante audit in May made eight recommendations. European rules require facilities in non-EU countries to be approved by the EU Commission to export irradia…",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "37fbb29aa1302a1b",
@@ -145,7 +145,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/make-your-new-years-celebration-safe-with-these-simple-tips/",
       "publishedAt": "2026-12-30T05:00:00.000Z",
       "excerpt": "Bourbon is many things. A disinfectant for raw eggs is not one of them.",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "b29f23191d43a21c",
@@ -156,7 +156,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/south-asian-food-inc-recalls-dried-fish-because-it-is-uneviscerated/",
       "publishedAt": "2026-12-30T02:36:04.000Z",
       "excerpt": "South Asian Food Inc. of Maspeth, NY, is recalling its 200-gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.The recalled “Dry Silver Pomfret” were distributed nationwide in retail stores. The product comes in a 200-gm, clear plastic packages",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "fc6c393c467dfc84",
@@ -167,7 +167,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/hy-vee-dip-recalled-because-of-undeclared-egg/",
       "publishedAt": "2026-12-30T02:28:20.000Z",
       "excerpt": "Superior Foods Company is voluntarily recalling Hy-Vee brand Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run the risk of a serious or life-threatening allergic reaction if they consume the affected product.The affected product w…",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "9758245b6496da0d",
@@ -178,7 +178,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/cakes-added-to-recall-for-listeria-risk/",
       "publishedAt": "2026-12-30T02:17:07.000Z",
       "excerpt": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico, is expanding its previously announced recall of 29 cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocytogenes.All affected products were distributed…",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "8c996dac125f6674",
@@ -189,7 +189,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQano3cmdwSVlOODliN21QY2pLbU01Wm10U3BaRGU4WTVKNkpIRUVUS09SZDBLRmdOanMyLUNkUUJVRDFfeFVEaVlNakNVOHUtT0V1T3lzNVRaZHB4WWV1eW9rUk45Vmtjd3JoOVkzcUFHRjVZR2NBNlYzcmlVYUVPWUZQWWUydGVNM203cmZXVVZWZllPd2t3WWhVaEJYN0E3d01tU0N4QlhYbWJIa25aZHdTcw?oc=5",
       "publishedAt": "2026-12-29T20:22:31.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "f4e923b122afe3c4",
@@ -200,7 +200,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-rosemary-mucklow-1932-2026-she-invited-the-lawyer-who-sued-the-meat-industry-to-speak-to-the-meat-industry-and-took-the-heat-for-it/",
       "publishedAt": "2026-12-29T18:24:47.000Z",
       "excerpt": "One of the things about getting older is that you write more columns about people retiring and people passing away. I would rather be writing about something else. But some people ought to be written about, and Rosemary is one of them.",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "7ed9a5c59dda122c",
@@ -222,7 +222,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/top-stories-of-2026/",
       "publishedAt": "2026-12-29T05:06:00.000Z",
       "excerpt": "A roundtable discussion",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "00d96005b8a6c4ca",
@@ -233,7 +233,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/longtime-newsman-friend-and-fsn-editor-headed-for-retirement/",
       "publishedAt": "2026-12-29T05:06:00.000Z",
       "excerpt": "Thank you, Dan Flynn",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "34c053dc0b96808b",
@@ -244,7 +244,7 @@
       "url": "https://www.foodsafetynews.com/2026/12/mother-tells-story-of-her-daughters-botulism-poisoning-asks-byheart-owners-to-take-responsibility/",
       "publishedAt": "2026-12-29T05:05:00.000Z",
       "excerpt": "– OPINION –",
-      "fetchedAt": "2026-12-31T06:37:13.702Z"
+      "fetchedAt": "2026-12-31T19:56:37.513Z"
     },
     {
       "id": "3a61ae7a4a6f6a9d",
@@ -277,7 +277,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGJ6dV8wR1dTUzVFWjhuNmxRdEFBZkVZeWtTei12RVc1VnJXNF9HZG5NSHh5Vmh1ZEJvSjgxYnpWbnVQdWw1YXljbVhRZE00ZnRNN1VsbWlCdHhMR01qOHJtb1dWRVJCQ1hyWmp1Y256cnhIeTdySk9QQVhFS2ZPTUtuNUd2VnJJQXI3Umc2bkctN056YmVBdlR2V3BRUQ?oc=5",
       "publishedAt": "2026-12-27T19:38:24.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "935e22ae6475fafd",
@@ -288,7 +288,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83cEpyaEM2NUdNdFp2b2RLMjZ5bmZrYTNZQlN3ZVVrSGZCMjNpbUxRbjZCbWQyRkRvdE5tM1BaRmdrNmpHZHVTZDhYb09NSjh4ejJZTjRqTktEQk9B?oc=5",
       "publishedAt": "2026-12-25T18:44:38.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "d2fb27dab34f00ba",
@@ -299,7 +299,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwRHpwT3pJeTdVdThraGFvTEZ5a2k5WGN5WXNvNU42TmZ1a2VFc3pIa2tmcWRJNFpBV3Faa2RrRzFUa3cyWnZjSDZUV19GN2s0bVB3cVRfaU04TzNGbnlYZm1ZUWk?oc=5",
       "publishedAt": "2026-12-25T12:50:09.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "b27256293cf2d40a",
@@ -321,7 +321,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHJjRldkODhEU1FTUEl1b2hkUzRZYUJyYlVseE5rQW00WkxGMEdzS3huamkxZEVtT19uV2I1RE9pRmRVZjZzdHZ1ZEJnRmZNWXZ4Z3lUYVc2aXNVajhVLVRUb0dqR1NkZDFXcU9fSGxNY0U0WTB6czZjVTRUSnBZQzM2WDZvNG1TSTNZN1ppejdhWkpacER5bF91cXZ0YWcyRGtqbUJQNNIBrAFBVV95cUxPMVNJLWpwaXlWWmd6X3NhOVl2Y1YyWFUtSzdRNW1IMWpMbDdTMzdKX1FlT1dRSFdRb0VMZENDYmluSmUtb0pNZ2NiN2tzUFF3OGxhR3QzWUtVX0lWeUZCTnpVSWJoNF9wY01ZRnh2Wnp2cU5BbENNcFMzbnpYcUhrdFZxRDVfbm5uY3Qxejh5ZXpyQnNpRUphdmxLUGd3Z2hEc2U4RnRXRmFIejR1?oc=5",
       "publishedAt": "2026-12-24T23:39:02.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "43096eb9176de11a",
@@ -332,7 +332,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDhPeW95QndBazFzYktDVHA3SzRDR3FZRUhJNHE2cUpWdGhIbndvVGhvVE1HcG10V19sREhqd0FKS0I3VzRwVzlpVHdvUUwwZ21jSDJXVldzWGNWLUp2U1BpeEF0alBybTRONmJsWlhuRFVibFpzOXVQTy1VTXV4RWRDNHRNUkVYTnBMUFdvU0R4T2pfbnFtZE11QjRpdURnUVZHY3VhQV8?oc=5",
       "publishedAt": "2026-12-24T13:38:53.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "5d447c7d611de339",
@@ -343,7 +343,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LRlM0Y2M4c0xpUTdrOFg4MGhOX0JOVU85bGpPQkFPbkpMYWVyLXJyaVdpZ0wwNk5vaUxuODU5LThfa3I4ckM3Q1k3MVJjcXN4eU5DaWV0c3hkZkJia25nU1RB?oc=5",
       "publishedAt": "2026-12-24T10:46:08.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "43f11fd33fe66cdf",
@@ -431,7 +431,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LcVBIQlhlS2l4T0dlbmptNkpzamJ3aFdiLV9QU2RHcEc2MUhPelFuY3JfaXpoRGRjTFlUUGZCSFNGVlBvRllScXV5SjBTbFZ2S3JYbzRidXFsVHow?oc=5",
       "publishedAt": "2026-12-21T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "457a41d61f56641c",
@@ -519,18 +519,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNG9iblVMU2E4d2k2cU1BR0hNdEVPNkd4S1VZczJtdGJHU1lXbmFUZmwxOUc3VlF4WVlHOXdVc3NqYnR0NU84RGRkQzRIckJmY0U0ZHhuYWk1eEFpRVdJM0djTldkY3RTaEJkdDdycl9HbWswcHdONXZTYm43cFB6OHl5djFQWkNxbFA2eWlfLThHRkpSdFdjUldUc1F3WFE?oc=5",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
-    },
-    {
-      "id": "96d931c1ba8dc48e",
-      "feed": "google-news",
-      "source": "Government of Nunavut",
-      "kind": "news",
-      "title": "Food recall due to Listeria",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wT1luS2FZb1l3alVwWW9mVVVEeS04aWtZMUFRRF95WHlBODVZNzNOZ1FDMk1xUUVkU1Nrci1tckptV3NpeUY1bk5pb251R3IycFc4U0VvNnJ0U2I1eVd2bm0zdDNCNllUMGN3NXdWcWxEZlQyV2ZUcQ?oc=5",
-      "publishedAt": "2026-12-15T01:08:05.000Z",
-      "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "87f2485206c63b30",
@@ -555,6 +544,17 @@
       "fetchedAt": "2026-12-31T06:37:13.703Z"
     },
     {
+      "id": "96d931c1ba8dc48e",
+      "feed": "google-news",
+      "source": "Government of Nunavut",
+      "kind": "news",
+      "title": "Food recall due to Listeria",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wT1luS2FZb1l3alVwWW9mVVVEeS04aWtZMUFRRF95WHlBODVZNzNOZ1FDMk1xUUVkU1Nrci1tckptV3NpeUY1bk5pb251R3IycFc4U0VvNnJ0U2I1eVd2bm0zdDNCNllUMGN3NXdWcWxEZlQyV2ZUcQ?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "excerpt": "",
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
+    },
+    {
       "id": "7ff87cad957f45ad",
       "feed": "google-news",
       "source": "Reader's Digest",
@@ -563,7 +563,7 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rclVvc2RTekgtTS1hYUYxdGxwX3RLLWV4NlJ3YVhVbHdoVG9PbGZ1dU5HZ1FDY25lVHpNWE00WldQdG81YkJCc1hYUVdlS0poWG9iSlhHYWdZc3MwZVVjZnc5QTZNZFpSc3pOMjNNTy1DRXE4QlE?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "4ae01e97f976495e",
@@ -585,7 +585,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelZ1aDFEMV9YSXZrTzA3bVMyN3BDYzZDSVlySVM3U19CNUxPRlJabU8wYzVLa0FLZ3RMVGtZUFA3bk42TzE4VWFOUFNKR2xoczQ5b0JlWU9Uc1JrQTN0eExJc0V4Uy1kcl9mVlRSVXJLRWdWVjM3aGNBc0ZXc2RkRmtvLUIxbHJRTFVfeE1aRVNRdDBVNTlPMGJEcVJrUQ?oc=5",
       "publishedAt": "2026-12-09T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "df2b33e53dd0e599",
@@ -596,7 +596,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejRYT0xQNHAydEptLXA1TURRUENhYW9HdnlDUV9udjJKLVhjUVZwUVdLWFZuZHBCb0UwYkdMbXp0NU91bWNvU3NMWFA4Z0RmRWJhS2JtWFRseUlJWC1vaW12cE8xT21yVEdfdmRYWmZueW5rUmNyU2RFY0dVSVJiQUxycGNEbDJfNWMxaWRpQmZhbnhRdEtTb2JaWEtwT0tRb21sZGVHenJ4ZkJ6NzVtN1hpOWR6VkVDNncyZ1dndnhxQQ?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "b7a63acc6cd28988",
@@ -607,7 +607,7 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2VYandrNi1WQ0VtbnpFbHlYSFEyUmQtZ0tqVnpSU0ZGa3RKQms1UmpLY1JvN2FzSW9XRi1sTUtXV05wT19kX053WWpNNFEtSTc1bjFHamVwNGE4N0xNN2hqT2NiN0JTNVlsQVBHb01DYXFGSmVJOE1LUUpsUTBTVHQwOVM1R1RyVEJqTVA0VDA?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "00f1b7568d245571",
@@ -618,7 +618,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY01aUEVUWFZVMEswbmtseWE5Q25jNW5HT3hKLU5nTWg0ajRDUGlKS0lpV3B3b0Zid1BMa1NKcWp1LTJyLUlXc3RhMkhacVdudWFCY1VKR2R2ZUtFTGkzRzNGaDNtX0l2Skh3ZEI4UjJKcUdnZmIxaFFPTmV4U1ZvMWZhOUpXcGJyZVlzUmMwNExuaE0wRVl6WVhfUHRfQUYybVRyVW53?oc=5",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     },
     {
       "id": "17c3ba9978ed2e59",
@@ -629,18 +629,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0T29HOWd2RDR1c0lsYmFwbWZJS0dLREJ0Zk42bjFaZV9oVEFhSGhPZTQ1SHlBZnlxMnF3VkRqOHVRXy1uZ1RfSHhPMUVTN1hKNnpnaUFOcVBYS09rUWRRUnpRN1BLY0hhN09V?oc=5",
       "publishedAt": "2026-12-02T02:35:37.000Z",
       "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
-    },
-    {
-      "id": "f6d37c17c6b27ec7",
-      "feed": "google-news",
-      "source": "Canton Repository",
-      "kind": "news",
-      "title": "Class I frozen food recall hits Ohio Giant Eagle, Market District stores",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZld3SjFmbmhWeTczLTZoMkRwTFVNd1hNMjFhdFZkNkt3UEVVVUx1cHVWZFJGX29qaHRFQ3BaaVBURGl3ZFdwRTByd3lqZkxJOWN2Uy1EUXhzcjRqbWJ1a2ZDUmRXOTJPUWRHTWxPRER2aTljS0RmRzc1MjV1SmFCMXJXbDFQT3kxdUNJdXRNQi15RDJ0MEdkbHhvZ2NBNHRtYU9ISnJJS2Q?oc=5",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "excerpt": "",
-      "fetchedAt": "2026-12-31T06:37:13.704Z"
+      "fetchedAt": "2026-12-31T19:56:37.515Z"
     }
   ]
 }
