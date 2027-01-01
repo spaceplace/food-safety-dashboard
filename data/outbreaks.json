@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T19:56:13.180Z",
+  "generatedAt": "2027-01-01T07:05:02.983Z",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -13,7 +13,7 @@
     "cdc-active-counts": {
       "name": "CDC active multistate investigation counts",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2026-12-31T19:56:33.575Z",
+      "fetchedAt": "2027-01-01T07:05:26.502Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-16",
@@ -124,7 +124,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -193,7 +193,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -245,7 +245,7 @@
       "declaredOverAt": "2026-11-04",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -337,7 +337,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -501,7 +501,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -601,7 +601,7 @@
       "declaredOverAt": "2026-09-03",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -713,7 +713,7 @@
       "declaredOverAt": "2026-09-11",
       "recallIssued": null,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -749,7 +749,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -789,7 +789,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -833,7 +833,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -949,7 +949,7 @@
       "declaredOverAt": "2026-07-16",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -990,7 +990,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -1050,7 +1050,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     },
     {
@@ -1230,975 +1230,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/oysters-12-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/oysters-12-25/index.html",
-      "title": "Salmonella Outbreak Linked to Raw Oysters",
-      "food": "Raw Oysters",
-      "foodKeys": [
-        "seafood"
-      ],
-      "pathogen": "Salmonella Telelkebir",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 80,
-      "hospitalizations": 34,
-      "deaths": 0,
-      "stateCount": 23,
-      "states": [
-        {
-          "state": "AZ",
-          "cases": 3
-        },
-        {
-          "state": "CA",
-          "cases": 3
-        },
-        {
-          "state": "CO",
-          "cases": 3
-        },
-        {
-          "state": "CT",
-          "cases": 2
-        },
-        {
-          "state": "DE",
-          "cases": 4
-        },
-        {
-          "state": "FL",
-          "cases": 5
-        },
-        {
-          "state": "GA",
-          "cases": 5
-        },
-        {
-          "state": "IA",
-          "cases": 1
-        },
-        {
-          "state": "IL",
-          "cases": 2
-        },
-        {
-          "state": "KY",
-          "cases": 1
-        },
-        {
-          "state": "MA",
-          "cases": 4
-        },
-        {
-          "state": "MD",
-          "cases": 3
-        },
-        {
-          "state": "ME",
-          "cases": 1
-        },
-        {
-          "state": "MO",
-          "cases": 1
-        },
-        {
-          "state": "NC",
-          "cases": 1
-        },
-        {
-          "state": "NJ",
-          "cases": 7
-        },
-        {
-          "state": "NY",
-          "cases": 10
-        },
-        {
-          "state": "PA",
-          "cases": 11
-        },
-        {
-          "state": "SC",
-          "cases": 3
-        },
-        {
-          "state": "SD",
-          "cases": 1
-        },
-        {
-          "state": "TN",
-          "cases": 1
-        },
-        {
-          "state": "TX",
-          "cases": 2
-        },
-        {
-          "state": "VA",
-          "cases": 6
-        }
-      ],
-      "illnessOnsetFrom": "2025-06-21",
-      "illnessOnsetTo": "2025-12-22",
-      "postedAt": "2025-12-23",
-      "updatedAt": "2026-02-24",
-      "declaredOverAt": "2026-02-24",
-      "recallIssued": false,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:botulism/outbreaks-investigations/infant-formula-nov-2025",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-nov-2025/index.html",
-      "title": "Infant Botulism Outbreak Linked to Infant Formula, November 2025",
-      "food": "Infant Formula",
-      "foodKeys": [
-        "infant formula"
-      ],
-      "pathogen": "Clostridium botulinum",
-      "pathogenFamily": "Botulism",
-      "status": "over",
-      "cases": 48,
-      "hospitalizations": 48,
-      "deaths": 0,
-      "stateCount": 17,
-      "states": [
-        {
-          "state": "AZ",
-          "cases": 5
-        },
-        {
-          "state": "CA",
-          "cases": 12
-        },
-        {
-          "state": "ID",
-          "cases": 2
-        },
-        {
-          "state": "IL",
-          "cases": 2
-        },
-        {
-          "state": "KY",
-          "cases": 1
-        },
-        {
-          "state": "MA",
-          "cases": 2
-        },
-        {
-          "state": "MI",
-          "cases": 1
-        },
-        {
-          "state": "MN",
-          "cases": 3
-        },
-        {
-          "state": "NC",
-          "cases": 2
-        },
-        {
-          "state": "NJ",
-          "cases": 1
-        },
-        {
-          "state": "OR",
-          "cases": 3
-        },
-        {
-          "state": "PA",
-          "cases": 1
-        },
-        {
-          "state": "RI",
-          "cases": 1
-        },
-        {
-          "state": "TX",
-          "cases": 8
-        },
-        {
-          "state": "VA",
-          "cases": 1
-        },
-        {
-          "state": "WA",
-          "cases": 2
-        },
-        {
-          "state": "WI",
-          "cases": 1
-        }
-      ],
-      "illnessOnsetFrom": null,
-      "illnessOnsetTo": null,
-      "postedAt": "2025-11-08",
-      "updatedAt": "2026-03-05",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/supplement-10-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/supplement-10-25/index.html",
-      "title": "Salmonella Outbreak Linked to Moringa Leaf Powder",
-      "food": "Moringa Leaf Powder",
-      "foodKeys": [],
-      "pathogen": "Salmonella Richmond",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 11,
-      "hospitalizations": 3,
-      "deaths": 0,
-      "stateCount": 7,
-      "states": [
-        {
-          "state": "FL",
-          "cases": 2
-        },
-        {
-          "state": "KS",
-          "cases": 2
-        },
-        {
-          "state": "MI",
-          "cases": 1
-        },
-        {
-          "state": "NC",
-          "cases": 1
-        },
-        {
-          "state": "NY",
-          "cases": 1
-        },
-        {
-          "state": "SC",
-          "cases": 1
-        },
-        {
-          "state": "VA",
-          "cases": 3
-        }
-      ],
-      "illnessOnsetFrom": "2025-05-12",
-      "illnessOnsetTo": "2025-09-04",
-      "postedAt": "2025-10-31",
-      "updatedAt": "2025-12-04",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/homedeliverymeals-09-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/homedeliverymeals-09-25/index.html",
-      "title": "Salmonella Outbreak Linked to Home Delivery Meals",
-      "food": "Home Delivery Meals",
-      "foodKeys": [],
-      "pathogen": "Salmonella Enteritidis",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 21,
-      "hospitalizations": 8,
-      "deaths": 0,
-      "stateCount": 13,
-      "states": [
-        {
-          "state": "AR",
-          "cases": 1
-        },
-        {
-          "state": "CA",
-          "cases": 3
-        },
-        {
-          "state": "CT",
-          "cases": 1
-        },
-        {
-          "state": "GA",
-          "cases": 2
-        },
-        {
-          "state": "IL",
-          "cases": 2
-        },
-        {
-          "state": "MN",
-          "cases": 3
-        },
-        {
-          "state": "MO",
-          "cases": 3
-        },
-        {
-          "state": "MS",
-          "cases": 1
-        },
-        {
-          "state": "NY",
-          "cases": 1
-        },
-        {
-          "state": "PA",
-          "cases": 1
-        },
-        {
-          "state": "TX",
-          "cases": 1
-        },
-        {
-          "state": "WA",
-          "cases": 1
-        },
-        {
-          "state": "WI",
-          "cases": 1
-        }
-      ],
-      "illnessOnsetFrom": "2025-07-24",
-      "illnessOnsetTo": "2025-10-03",
-      "postedAt": "2025-09-05",
-      "updatedAt": "2025-11-21",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/eggs-08-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/eggs-08-25/index.html",
-      "title": "Salmonella Outbreak Linked to Eggs",
-      "food": "Eggs",
-      "foodKeys": [
-        "eggs"
-      ],
-      "pathogen": "Salmonella Enteritidis",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 105,
-      "hospitalizations": 19,
-      "deaths": 0,
-      "stateCount": 14,
-      "states": [
-        {
-          "state": "AZ",
-          "cases": 1
-        },
-        {
-          "state": "CA",
-          "cases": 82
-        },
-        {
-          "state": "FL",
-          "cases": 1
-        },
-        {
-          "state": "GA",
-          "cases": 1
-        },
-        {
-          "state": "HI",
-          "cases": 1
-        },
-        {
-          "state": "IA",
-          "cases": 1
-        },
-        {
-          "state": "MN",
-          "cases": 4
-        },
-        {
-          "state": "NC",
-          "cases": 2
-        },
-        {
-          "state": "NE",
-          "cases": 1
-        },
-        {
-          "state": "NM",
-          "cases": 1
-        },
-        {
-          "state": "NV",
-          "cases": 4
-        },
-        {
-          "state": "NY",
-          "cases": 2
-        },
-        {
-          "state": "PA",
-          "cases": 1
-        },
-        {
-          "state": "WA",
-          "cases": 3
-        }
-      ],
-      "illnessOnsetFrom": "2025-01-07",
-      "illnessOnsetTo": "2025-08-14",
-      "postedAt": "2025-08-28",
-      "updatedAt": "2025-11-20",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/sproutedbeans-07-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/sproutedbeans-07-25/index.html",
-      "title": "Salmonella Outbreak Linked to Deep Brand Frozen Foods",
-      "food": "Frozen Sprouted Beans",
-      "foodKeys": [],
-      "pathogen": "Salmonella Anatum",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 12,
-      "hospitalizations": 4,
-      "deaths": 0,
-      "stateCount": 11,
-      "states": [
-        {
-          "state": "CT",
-          "cases": 1
-        },
-        {
-          "state": "FL",
-          "cases": 1
-        },
-        {
-          "state": "IL",
-          "cases": 1
-        },
-        {
-          "state": "MA",
-          "cases": 2
-        },
-        {
-          "state": "MN",
-          "cases": 1
-        },
-        {
-          "state": "NJ",
-          "cases": 1
-        },
-        {
-          "state": "PA",
-          "cases": 1
-        },
-        {
-          "state": "TN",
-          "cases": 1
-        },
-        {
-          "state": "TX",
-          "cases": 1
-        },
-        {
-          "state": "VA",
-          "cases": 1
-        },
-        {
-          "state": "WA",
-          "cases": 1
-        }
-      ],
-      "illnessOnsetFrom": "2024-10-22",
-      "illnessOnsetTo": "2025-06-24",
-      "postedAt": "2025-07-17",
-      "updatedAt": "2025-09-25",
-      "declaredOverAt": "2025-09-25",
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:listeria/outbreaks/chicken-fettuccine-alfredo-06-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/listeria/outbreaks/chicken-fettuccine-alfredo-06-25/index.html",
-      "title": "Listeria Outbreak Linked to Prepared Pasta Meals",
-      "food": "Prepared Pasta Meals",
-      "foodKeys": [],
-      "pathogen": "Listeria monocytogenes",
-      "pathogenFamily": "Listeria",
-      "status": "over",
-      "cases": 28,
-      "hospitalizations": 27,
-      "deaths": 7,
-      "stateCount": 19,
-      "states": [
-        {
-          "state": "AZ",
-          "cases": 1
-        },
-        {
-          "state": "CA",
-          "cases": 3
-        },
-        {
-          "state": "FL",
-          "cases": 1
-        },
-        {
-          "state": "HI",
-          "cases": 2
-        },
-        {
-          "state": "IL",
-          "cases": 1
-        },
-        {
-          "state": "IN",
-          "cases": 1
-        },
-        {
-          "state": "LA",
-          "cases": 2
-        },
-        {
-          "state": "MI",
-          "cases": 2
-        },
-        {
-          "state": "MN",
-          "cases": 1
-        },
-        {
-          "state": "MO",
-          "cases": 1
-        },
-        {
-          "state": "NC",
-          "cases": 1
-        },
-        {
-          "state": "NV",
-          "cases": 1
-        },
-        {
-          "state": "OH",
-          "cases": 1
-        },
-        {
-          "state": "OR",
-          "cases": 3
-        },
-        {
-          "state": "SC",
-          "cases": 1
-        },
-        {
-          "state": "TX",
-          "cases": 3
-        },
-        {
-          "state": "UT",
-          "cases": 1
-        },
-        {
-          "state": "VA",
-          "cases": 1
-        },
-        {
-          "state": "WA",
-          "cases": 1
-        }
-      ],
-      "illnessOnsetFrom": "2024-07-24",
-      "illnessOnsetTo": "2025-05-10",
-      "postedAt": "2025-06-18",
-      "updatedAt": "2026-02-12",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/pistachiocream-06-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/pistachiocream-06-25/index.html",
-      "title": "Salmonella Outbreak Linked to Pistachio Cream",
-      "food": "Pistachio Cream",
-      "foodKeys": [
-        "nuts"
-      ],
-      "pathogen": "Salmonella Oranienburg",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 4,
-      "hospitalizations": 1,
-      "deaths": 0,
-      "stateCount": 2,
-      "states": [
-        {
-          "state": "MN",
-          "cases": 3
-        },
-        {
-          "state": "NJ",
-          "cases": 1
-        }
-      ],
-      "illnessOnsetFrom": "2025-03-10",
-      "illnessOnsetTo": "2025-05-19",
-      "postedAt": "2025-06-13",
-      "updatedAt": "2025-08-21",
-      "declaredOverAt": "2025-08-21",
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/eggs-06-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/eggs-06-25/index.html",
-      "title": "Salmonella Outbreak Linked to Eggs",
-      "food": "Eggs",
-      "foodKeys": [
-        "eggs"
-      ],
-      "pathogen": "Salmonella Enteritidis",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 134,
-      "hospitalizations": 38,
-      "deaths": 1,
-      "stateCount": 10,
-      "states": [
-        {
-          "state": "AZ",
-          "cases": 8
-        },
-        {
-          "state": "CA",
-          "cases": 109
-        },
-        {
-          "state": "CO",
-          "cases": 2
-        },
-        {
-          "state": "KS",
-          "cases": 1
-        },
-        {
-          "state": "KY",
-          "cases": 1
-        },
-        {
-          "state": "NE",
-          "cases": 2
-        },
-        {
-          "state": "NJ",
-          "cases": 2
-        },
-        {
-          "state": "NV",
-          "cases": 4
-        },
-        {
-          "state": "UT",
-          "cases": 1
-        },
-        {
-          "state": "WA",
-          "cases": 4
-        }
-      ],
-      "illnessOnsetFrom": "2025-02-24",
-      "illnessOnsetTo": "2025-06-06",
-      "postedAt": "2025-06-06",
-      "updatedAt": "2025-07-10",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:salmonella/outbreaks/whole-cucumbers-05-25",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/salmonella/outbreaks/whole-cucumbers-05-25/index.html",
-      "title": "Salmonella Outbreak Linked to Whole Cucumbers",
-      "food": "Whole Cucumbers",
-      "foodKeys": [
-        "cucumbers"
-      ],
-      "pathogen": "Salmonella Montevideo",
-      "pathogenFamily": "Salmonella",
-      "status": "over",
-      "cases": 69,
-      "hospitalizations": 22,
-      "deaths": 0,
-      "stateCount": 21,
-      "states": [
-        {
-          "state": "AL",
-          "cases": 1
-        },
-        {
-          "state": "CA",
-          "cases": 1
-        },
-        {
-          "state": "CO",
-          "cases": 1
-        },
-        {
-          "state": "FL",
-          "cases": 7
-        },
-        {
-          "state": "GA",
-          "cases": 10
-        },
-        {
-          "state": "IL",
-          "cases": 5
-        },
-        {
-          "state": "IN",
-          "cases": 1
-        },
-        {
-          "state": "KS",
-          "cases": 1
-        },
-        {
-          "state": "KY",
-          "cases": 1
-        },
-        {
-          "state": "MA",
-          "cases": 3
-        },
-        {
-          "state": "MD",
-          "cases": 1
-        },
-        {
-          "state": "MI",
-          "cases": 2
-        },
-        {
-          "state": "MS",
-          "cases": 1
-        },
-        {
-          "state": "NC",
-          "cases": 4
-        },
-        {
-          "state": "NJ",
-          "cases": 3
-        },
-        {
-          "state": "NY",
-          "cases": 4
-        },
-        {
-          "state": "OH",
-          "cases": 6
-        },
-        {
-          "state": "PA",
-          "cases": 7
-        },
-        {
-          "state": "SC",
-          "cases": 6
-        },
-        {
-          "state": "TN",
-          "cases": 1
-        },
-        {
-          "state": "VA",
-          "cases": 3
-        }
-      ],
-      "illnessOnsetFrom": "2025-04-02",
-      "illnessOnsetTo": "2025-05-29",
-      "postedAt": "2025-05-19",
-      "updatedAt": "2025-06-30",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:listeria/outbreaks/ready-to-eat-foods-may-2025",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/listeria/outbreaks/ready-to-eat-foods-may-2025/index.html",
-      "title": "Listeria Outbreak Linked to Ready-to-Eat Foods",
-      "food": "Ready-to-Eat Foods",
-      "foodKeys": [
-        "ready-to-eat meals"
-      ],
-      "pathogen": "Listeria monocytogenes",
-      "pathogenFamily": "Listeria",
-      "status": "over",
-      "cases": 10,
-      "hospitalizations": 10,
-      "deaths": 1,
-      "stateCount": 2,
-      "states": [
-        {
-          "state": "CA",
-          "cases": 8
-        },
-        {
-          "state": "NV",
-          "cases": 2
-        }
-      ],
-      "illnessOnsetFrom": null,
-      "illnessOnsetTo": null,
-      "postedAt": "2025-05-10",
-      "updatedAt": "2025-07-24",
-      "declaredOverAt": null,
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
-      "parseWarnings": []
-    },
-    {
-      "id": "cdc:listeria/outbreaks/shakes-022025",
-      "agency": "CDC",
-      "url": "https://www.cdc.gov/listeria/outbreaks/shakes-022025/index.html",
-      "title": "Listeria Outbreak Linked to Supplement Shakes",
-      "food": "Supplement Shakes",
-      "foodKeys": [
-        "supplements"
-      ],
-      "pathogen": "Listeria monocytogenes",
-      "pathogenFamily": "Listeria",
-      "status": "over",
-      "cases": 42,
-      "hospitalizations": 41,
-      "deaths": 14,
-      "stateCount": 21,
-      "states": [
-        {
-          "state": "AL",
-          "cases": 1
-        },
-        {
-          "state": "CA",
-          "cases": 4
-        },
-        {
-          "state": "CO",
-          "cases": 1
-        },
-        {
-          "state": "CT",
-          "cases": 2
-        },
-        {
-          "state": "FL",
-          "cases": 2
-        },
-        {
-          "state": "IL",
-          "cases": 5
-        },
-        {
-          "state": "IN",
-          "cases": 3
-        },
-        {
-          "state": "MD",
-          "cases": 1
-        },
-        {
-          "state": "MI",
-          "cases": 2
-        },
-        {
-          "state": "MN",
-          "cases": 1
-        },
-        {
-          "state": "MO",
-          "cases": 1
-        },
-        {
-          "state": "NC",
-          "cases": 2
-        },
-        {
-          "state": "NV",
-          "cases": 1
-        },
-        {
-          "state": "NY",
-          "cases": 3
-        },
-        {
-          "state": "OH",
-          "cases": 1
-        },
-        {
-          "state": "OK",
-          "cases": 1
-        },
-        {
-          "state": "PA",
-          "cases": 1
-        },
-        {
-          "state": "TN",
-          "cases": 2
-        },
-        {
-          "state": "TX",
-          "cases": 6
-        },
-        {
-          "state": "WA",
-          "cases": 1
-        },
-        {
-          "state": "WV",
-          "cases": 1
-        }
-      ],
-      "illnessOnsetFrom": "2018-08-17",
-      "illnessOnsetTo": "2025-03-13",
-      "postedAt": "2025-02-24",
-      "updatedAt": "2025-05-16",
-      "declaredOverAt": "2025-05-16",
-      "recallIssued": true,
-      "year": 2025,
-      "fetchedAt": "2026-12-31T19:56:13.233Z",
+      "fetchedAt": "2027-01-01T07:05:03.040Z",
       "parseWarnings": []
     }
   ]
