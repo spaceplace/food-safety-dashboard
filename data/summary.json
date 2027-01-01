@@ -1,24 +1,16 @@
 {
-  "generatedAt": "2026-12-31T19:56:38.682Z",
+  "generatedAt": "2027-01-01T19:57:20.353Z",
   "model": "claude-haiku-4-5",
-  "windowFrom": "2026-12-24",
-  "windowTo": "2026-12-31",
+  "windowFrom": "2026-12-25",
+  "windowTo": "2027-01-01",
   "paragraphs": [
-    "A Class I recall of Home Run Inn frozen sausage and pepperoni pizza is underway due to possible foreign matter contamination [1]. The affected product is the 31-oz. cardboard box with UPC 0-31205-05100-9, lot code \"1ABB,\" and best by date \"MAY 05 2027,\" sold in Colorado, Illinois, Minnesota, North Carolina, and South Carolina [1].",
-    "Point Reyes Farmstead Cheese Company is recalling all soft-ripened cheese products still within shelf-life because of potential Listeria monocytogenes contamination [2]. An outbreak of Listeria infections has been traced to the company's brie cheese [9]. The Original Sandwich King is voluntarily recalling wholesale subs and sandwiches due to undeclared sesame and egg allergens; people with allergies or severe sensitivities to these ingredients face risk of serious or life-threatening reactions [3][11].",
-    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce because they may be contaminated with Clostridium botulinum, which can cause life-threatening illness or death [6]. Novacab S.A.P.I. de C.V. has expanded its recall of cake products to include two additional lot codes, L12086 and L12096, due to potential Listeria monocytogenes contamination [5]. South Asian Food Inc. is recalling 200-gram packages of Dry Silver Pomfret because the product was found to be uneviscerated [4]."
+    "A Listeria outbreak linked to Point Reyes Farmstead Cheese Company cheese has prompted an investigation in New York City, which reported a huge increase in Listeria infections [13][16]. The company is voluntarily recalling all soft-ripened cheese products still within shelf-life due to potential Listeria monocytogenes contamination [1]. Consumers should not use these products [1].",
+    "Several Class I recalls for undeclared allergens pose serious risks this week [2][20]. The Original Sandwich King is recalling wholesale subs and sandwiches due to undeclared sesame and egg allergens; people with allergies or severe sensitivities to these allergens run the risk of serious or life-threatening allergic reactions [2][15]. Superior Foods Company is recalling Hy-Vee brand Ranch Dip because certain packages contain undeclared egg [20].",
+    "Ballerina Farm is recalling all jars of Tomato Relish and Chunky Pear & Apple Sauce due to potential Clostridium botulinum contamination, which can cause life-threatening illness or death [5]. Consumers are warned not to use these products [5]. An expanded recall from Novacab includes two additional lot codes of cake products—L12086 and L12096—due to potential Listeria monocytogenes contamination [4]. South Asian Food Inc. is recalling 200-gram packages of \"Dry Silver Pomfret\" nationwide because the product was found to be uneviscerated [3][19]."
   ],
   "sources": [
     {
       "n": 1,
-      "kind": "recall",
-      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
-      "source": "USDA FSIS recall notice",
-      "url": "https://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "n": 2,
       "kind": "agency-notice",
       "title": "Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes",
       "source": "FDA recall notice",
@@ -26,7 +18,7 @@
       "publishedAt": "2026-12-31T00:01:00.000Z"
     },
     {
-      "n": 3,
+      "n": 2,
       "kind": "agency-notice",
       "title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
       "source": "FDA recall notice",
@@ -34,7 +26,7 @@
       "publishedAt": "2026-12-29T16:35:00.000Z"
     },
     {
-      "n": 4,
+      "n": 3,
       "kind": "agency-notice",
       "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
       "source": "FDA recall notice",
@@ -42,7 +34,7 @@
       "publishedAt": "2026-12-28T22:36:00.000Z"
     },
     {
-      "n": 5,
+      "n": 4,
       "kind": "agency-notice",
       "title": "Novacab S.A.P.I. de C.V. Expands Recalls of Multiple Cake Products Because of Possible Health Risk",
       "source": "FDA recall notice",
@@ -50,7 +42,7 @@
       "publishedAt": "2026-12-28T17:47:00.000Z"
     },
     {
-      "n": 6,
+      "n": 5,
       "kind": "agency-notice",
       "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
       "source": "FDA recall notice",
@@ -58,7 +50,7 @@
       "publishedAt": "2026-12-25T00:23:00.000Z"
     },
     {
-      "n": 9,
+      "n": 13,
       "kind": "news",
       "title": "Listeria outbreak traced to cheese",
       "source": "Food Safety News",
@@ -66,18 +58,42 @@
       "publishedAt": "2026-12-31T05:03:00.000Z"
     },
     {
-      "n": 11,
+      "n": 15,
       "kind": "news",
       "title": "Sandwiches recalled because of undeclared sesame, eggs",
       "source": "Food Safety News",
       "url": "https://www.foodsafetynews.com/2026/12/sandwiches-recalled-because-of-undeclared-sesame-eggs/",
       "publishedAt": "2026-12-31T02:08:45.000Z"
+    },
+    {
+      "n": 16,
+      "kind": "news",
+      "title": "NYC reports huge increase in Listeria infections",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/nyc-reports-huge-increase-in-listeria-infections/",
+      "publishedAt": "2026-12-30T05:05:00.000Z"
+    },
+    {
+      "n": 19,
+      "kind": "news",
+      "title": "South Asian Food Inc. recalls dried fish because it is uneviscerated",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/south-asian-food-inc-recalls-dried-fish-because-it-is-uneviscerated/",
+      "publishedAt": "2026-12-30T02:36:04.000Z"
+    },
+    {
+      "n": 20,
+      "kind": "news",
+      "title": "Hy-Vee dip recalled because of undeclared egg",
+      "source": "Food Safety News",
+      "url": "https://www.foodsafetynews.com/2026/12/hy-vee-dip-recalled-because-of-undeclared-egg/",
+      "publishedAt": "2026-12-30T02:28:20.000Z"
     }
   ],
-  "status": "cached",
+  "status": "ok",
   "note": null,
   "usage": {
-    "inputTokens": 5674,
-    "outputTokens": 741
+    "inputTokens": 2515,
+    "outputTokens": 347
   }
 }

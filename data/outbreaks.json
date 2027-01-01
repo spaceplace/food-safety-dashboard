@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T07:05:02.983Z",
+  "generatedAt": "2027-01-01T19:56:50.640Z",
   "sources": {
     "cdc-outbreaks": {
       "name": "CDC multistate foodborne outbreak notices",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": null,
@@ -13,7 +13,7 @@
     "cdc-active-counts": {
       "name": "CDC active multistate investigation counts",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "fetchedAt": "2027-01-01T07:05:26.502Z",
+      "fetchedAt": "2027-01-01T19:57:14.293Z",
       "ok": true,
       "error": null,
       "upstreamUpdated": "2026-12-16",
@@ -124,7 +124,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -193,7 +193,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -245,7 +245,7 @@
       "declaredOverAt": "2026-11-04",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -337,7 +337,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -501,7 +501,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -601,7 +601,7 @@
       "declaredOverAt": "2026-09-03",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -713,7 +713,7 @@
       "declaredOverAt": "2026-09-11",
       "recallIssued": null,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -749,7 +749,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -789,7 +789,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -833,7 +833,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -949,7 +949,7 @@
       "declaredOverAt": "2026-07-16",
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -990,7 +990,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -1050,7 +1050,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     },
     {
@@ -1230,7 +1230,7 @@
       "declaredOverAt": null,
       "recallIssued": true,
       "year": 2026,
-      "fetchedAt": "2027-01-01T07:05:03.040Z",
+      "fetchedAt": "2027-01-01T19:56:50.732Z",
       "parseWarnings": []
     }
   ]
